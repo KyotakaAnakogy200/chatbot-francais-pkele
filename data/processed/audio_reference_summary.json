@@ -1,0 +1,360 @@
+{
+  "audio_policy": "reference_only_not_served_to_users",
+  "summary_count": 2,
+  "summaries": [
+    {
+      "file": "data\\processed\\audio_regions.csv",
+      "regions": 89,
+      "recognized_french_regions": 60,
+      "probable_kpele_or_unrecognized_regions": 29,
+      "recognized_french_samples": [
+        {
+          "region_id": 1,
+          "start": 2.1,
+          "end": 2.93,
+          "duration": 0.83,
+          "asr_fr_text": "traduction"
+        },
+        {
+          "region_id": 5,
+          "start": 7.06,
+          "end": 7.82,
+          "duration": 0.76,
+          "asr_fr_text": "bonjour"
+        },
+        {
+          "region_id": 8,
+          "start": 13.43,
+          "end": 14.35,
+          "duration": 0.92,
+          "asr_fr_text": "comment"
+        },
+        {
+          "region_id": 10,
+          "start": 16.51,
+          "end": 17.37,
+          "duration": 0.86,
+          "asr_fr_text": "je"
+        },
+        {
+          "region_id": 11,
+          "start": 18.36,
+          "end": 19.47,
+          "duration": 1.11,
+          "asr_fr_text": "blanc rouge"
+        },
+        {
+          "region_id": 12,
+          "start": 20.37,
+          "end": 21.31,
+          "duration": 0.94,
+          "asr_fr_text": "merci beaucoup"
+        },
+        {
+          "region_id": 15,
+          "start": 26.63,
+          "end": 27.63,
+          "duration": 1.0,
+          "asr_fr_text": "Coutinho"
+        },
+        {
+          "region_id": 16,
+          "start": 27.96,
+          "end": 28.64,
+          "duration": 0.68,
+          "asr_fr_text": "bonne nuit"
+        },
+        {
+          "region_id": 18,
+          "start": 32.4,
+          "end": 33.64,
+          "duration": 1.24,
+          "asr_fr_text": "comment tu t'appelles"
+        },
+        {
+          "region_id": 19,
+          "start": 33.82,
+          "end": 34.66,
+          "duration": 0.84,
+          "asr_fr_text": "el"
+        },
+        {
+          "region_id": 20,
+          "start": 35.9,
+          "end": 37.14,
+          "duration": 1.24,
+          "asr_fr_text": "je m'appelle"
+        },
+        {
+          "region_id": 21,
+          "start": 37.86,
+          "end": 39.3,
+          "duration": 1.44,
+          "asr_fr_text": "Naba Marcel"
+        },
+        {
+          "region_id": 22,
+          "start": 39.91,
+          "end": 41.23,
+          "duration": 1.32,
+          "asr_fr_text": "quel âge as-tu"
+        },
+        {
+          "region_id": 23,
+          "start": 44.36,
+          "end": 45.96,
+          "duration": 1.6,
+          "asr_fr_text": "cou-langue Gael"
+        },
+        {
+          "region_id": 24,
+          "start": 47.68,
+          "end": 48.97,
+          "duration": 1.29,
+          "asr_fr_text": "où habites-tu"
+        },
+        {
+          "region_id": 26,
+          "start": 51.41,
+          "end": 52.95,
+          "duration": 1.54,
+          "asr_fr_text": "je viens du village"
+        },
+        {
+          "region_id": 27,
+          "start": 55.65,
+          "end": 56.68,
+          "duration": 1.03,
+          "asr_fr_text": "mon vill"
+        },
+        {
+          "region_id": 28,
+          "start": 58.26,
+          "end": 59.73,
+          "duration": 1.47,
+          "asr_fr_text": "je suis étudiant"
+        },
+        {
+          "region_id": 29,
+          "start": 62.88,
+          "end": 64.0,
+          "duration": 1.12,
+          "asr_fr_text": "étudiant"
+        },
+        {
+          "region_id": 30,
+          "start": 64.71,
+          "end": 65.72,
+          "duration": 1.01,
+          "asr_fr_text": "je vais à"
+        },
+        {
+          "region_id": 31,
+          "start": 66.43,
+          "end": 68.13,
+          "duration": 1.7,
+          "asr_fr_text": "Galina Koïta"
+        },
+        {
+          "region_id": 32,
+          "start": 69.02,
+          "end": 69.86,
+          "duration": 0.84,
+          "asr_fr_text": "ouvre"
+        },
+        {
+          "region_id": 33,
+          "start": 70.56,
+          "end": 71.69,
+          "duration": 1.13,
+          "asr_fr_text": "livre"
+        },
+        {
+          "region_id": 34,
+          "start": 72.26,
+          "end": 72.96,
+          "duration": 0.7,
+          "asr_fr_text": "ferme"
+        },
+        {
+          "region_id": 35,
+          "start": 74.65,
+          "end": 76.06,
+          "duration": 1.41,
+          "asr_fr_text": "portail la"
+        },
+        {
+          "region_id": 36,
+          "start": 77.02,
+          "end": 77.89,
+          "duration": 0.87,
+          "asr_fr_text": "écr"
+        },
+        {
+          "region_id": 40,
+          "start": 82.48,
+          "end": 83.34,
+          "duration": 0.86,
+          "asr_fr_text": "isab"
+        },
+        {
+          "region_id": 41,
+          "start": 84.35,
+          "end": 85.33,
+          "duration": 0.98,
+          "asr_fr_text": "tu ne comprends"
+        },
+        {
+          "region_id": 42,
+          "start": 86.09,
+          "end": 87.48,
+          "duration": 1.39,
+          "asr_fr_text": "bouffer la pign"
+        },
+        {
+          "region_id": 43,
+          "start": 88.53,
+          "end": 89.66,
+          "duration": 1.13,
+          "asr_fr_text": "répète encore"
+        }
+      ],
+      "note": "Ces audios servent de reference d'analyse et de prononciation. Ils ne sont pas servis dans l'interface et ne sont pas rejoues par le chatbot."
+    },
+    {
+      "file": "data\\processed\\audio_regions_2.csv",
+      "regions": 62,
+      "recognized_french_regions": 18,
+      "probable_kpele_or_unrecognized_regions": 44,
+      "recognized_french_samples": [
+        {
+          "region_id": 1,
+          "start": 0.83,
+          "end": 2.16,
+          "duration": 1.33,
+          "asr_fr_text": "traduction"
+        },
+        {
+          "region_id": 4,
+          "start": 5.52,
+          "end": 6.91,
+          "duration": 1.39,
+          "asr_fr_text": "les mots"
+        },
+        {
+          "region_id": 5,
+          "start": 8.4,
+          "end": 10.05,
+          "duration": 1.65,
+          "asr_fr_text": "je dis une phrase en"
+        },
+        {
+          "region_id": 6,
+          "start": 10.67,
+          "end": 12.27,
+          "duration": 1.6,
+          "asr_fr_text": "pipe à la suite"
+        },
+        {
+          "region_id": 8,
+          "start": 20.25,
+          "end": 21.17,
+          "duration": 0.92,
+          "asr_fr_text": "la colle"
+        },
+        {
+          "region_id": 23,
+          "start": 42.4,
+          "end": 43.84,
+          "duration": 1.44,
+          "asr_fr_text": "une"
+        },
+        {
+          "region_id": 25,
+          "start": 47.86,
+          "end": 48.68,
+          "duration": 0.82,
+          "asr_fr_text": "je suis"
+        },
+        {
+          "region_id": 26,
+          "start": 50.44,
+          "end": 51.54,
+          "duration": 1.1,
+          "asr_fr_text": "golem"
+        },
+        {
+          "region_id": 28,
+          "start": 57.35,
+          "end": 58.29,
+          "duration": 0.94,
+          "asr_fr_text": "donne"
+        },
+        {
+          "region_id": 39,
+          "start": 80.52,
+          "end": 81.83,
+          "duration": 1.31,
+          "asr_fr_text": "je suis"
+        },
+        {
+          "region_id": 41,
+          "start": 93.29,
+          "end": 94.4,
+          "duration": 1.11,
+          "asr_fr_text": "je"
+        },
+        {
+          "region_id": 42,
+          "start": 95.84,
+          "end": 96.94,
+          "duration": 1.1,
+          "asr_fr_text": "gallina"
+        },
+        {
+          "region_id": 47,
+          "start": 106.74,
+          "end": 107.49,
+          "duration": 0.75,
+          "asr_fr_text": "bonjour"
+        },
+        {
+          "region_id": 50,
+          "start": 113.48,
+          "end": 115.26,
+          "duration": 1.78,
+          "asr_fr_text": "bonjour"
+        },
+        {
+          "region_id": 51,
+          "start": 116.53,
+          "end": 117.66,
+          "duration": 1.13,
+          "asr_fr_text": "bonjour"
+        },
+        {
+          "region_id": 57,
+          "start": 128.07,
+          "end": 128.91,
+          "duration": 0.84,
+          "asr_fr_text": "comment"
+        },
+        {
+          "region_id": 59,
+          "start": 133.57,
+          "end": 134.48,
+          "duration": 0.91,
+          "asr_fr_text": "je"
+        },
+        {
+          "region_id": 61,
+          "start": 137.52,
+          "end": 138.37,
+          "duration": 0.85,
+          "asr_fr_text": "je"
+        }
+      ],
+      "note": "Ces audios servent de reference d'analyse et de prononciation. Ils ne sont pas servis dans l'interface et ne sont pas rejoues par le chatbot."
+    }
+  ]
+}

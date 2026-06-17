@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Traducteur français-pkele</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="chat-panel" aria-label="Conversation">
+        <header class="topbar">
+          <div>
+            <h1>Traducteur français-pkele</h1>
+            <p id="status">Modele local charge</p>
+          </div>
+          <div class="header-actions">
+            <button id="clearButton" class="ghost-button" type="button">Nouveau</button>
+            <label class="toggle">
+              <input id="autoSpeak" type="checkbox" checked />
+              <span>Lecture auto</span>
+            </label>
+          </div>
+        </header>
+
+        <div class="controls" role="group" aria-label="Direction">
+          <button class="segment active" data-direction="auto" type="button">Auto</button>
+          <button class="segment" data-direction="fr_to_kpele" type="button">FR -> Pkele</button>
+          <button class="segment" data-direction="kpele_to_fr" type="button">Pkele -> FR</button>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <form id="chatForm" class="composer">
+          <button id="micButton" class="icon-button" type="button" title="Parler">Mic</button>
+          <textarea
+            id="messageInput"
+            rows="2"
+            placeholder="Mot, phrase ou paragraphe à traduire"
+            autocomplete="off"
+          ></textarea>
+          <button class="send-button" type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+    <script src="/static/app.js?v=4"></script>
+  </body>
+</html>

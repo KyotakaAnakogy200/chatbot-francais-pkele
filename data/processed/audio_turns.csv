@@ -1,0 +1,46 @@
+pair_id,french_start,french_end,kpele_start,kpele_end,french_text,kpele_text,context,notes
+1,2.1,2.93,3.15,3.75,traduction,,,auto_detected_fr_then_kpele
+2,4.6,4.98,5.17,5.54,,,,auto_detected_fr_then_kpele
+3,7.06,7.82,8.97,9.6,,,,auto_detected_fr_then_kpele
+4,11.06,11.61,13.43,14.35,,,,auto_detected_fr_then_kpele
+5,14.79,15.36,16.51,17.37,,,,auto_detected_fr_then_kpele
+6,18.36,19.47,20.37,21.31,blanc,,,auto_detected_fr_then_kpele
+7,21.67,22.48,23.72,24.48,,,,auto_detected_fr_then_kpele
+8,26.63,27.63,27.96,28.64,Gucci,,,auto_detected_fr_then_kpele
+9,29.34,30.21,32.4,33.64,,,,auto_detected_fr_then_kpele
+10,33.82,34.66,35.9,37.14,el,,,auto_detected_fr_then_kpele
+11,37.86,39.3,39.91,41.23,Naba,,,auto_detected_fr_then_kpele
+12,44.36,45.96,47.68,48.97,,,,auto_detected_fr_then_kpele
+13,49.82,50.81,51.41,52.95,,,,auto_detected_fr_then_kpele
+14,55.65,56.68,58.26,59.73,mon vill,,,auto_detected_fr_then_kpele
+15,62.88,64.0,64.71,65.72,étudiant,,,auto_detected_fr_then_kpele
+16,66.43,68.13,69.02,69.86,Galina Koïta,,,auto_detected_fr_then_kpele
+17,70.56,71.69,72.26,72.96,livre,,,auto_detected_fr_then_kpele
+18,74.65,76.06,77.02,77.89,portail,,,auto_detected_fr_then_kpele
+19,78.36,79.2,80.25,80.74,,,,auto_detected_fr_then_kpele
+20,80.92,81.27,82.48,83.34,,,,auto_detected_fr_then_kpele
+21,84.35,85.33,86.09,87.48,tu,,,auto_detected_fr_then_kpele
+22,88.53,89.66,90.35,90.98,répète,,,auto_detected_fr_then_kpele
+23,91.97,93.22,94.1,95.6,parle,,,auto_detected_fr_then_kpele
+24,96.34,97.16,97.76,98.67,,,,auto_detected_fr_then_kpele
+25,99.44,100.4,101.3,102.28,,,,auto_detected_fr_then_kpele
+26,103.06,103.83,104.27,105.37,,,,auto_detected_fr_then_kpele
+27,106.47,107.61,109.7,110.7,traduis,,,auto_detected_fr_then_kpele
+28,111.11,111.81,112.42,113.12,,,,auto_detected_fr_then_kpele
+29,113.63,114.55,115.03,115.67,,,,auto_detected_fr_then_kpele
+30,116.44,117.2,117.99,118.94,,,,auto_detected_fr_then_kpele
+31,119.11,120.08,121.03,122.7,GAB,,,auto_detected_fr_then_kpele
+32,123.63,124.85,125.31,126.24,je,,,auto_detected_fr_then_kpele
+33,126.87,128.1,130.29,130.86,le,,,auto_detected_fr_then_kpele
+34,133.56,135.63,138.53,139.23,Baou Konami où,,,auto_detected_fr_then_kpele
+35,139.45,140.47,141.27,142.19,je,,,auto_detected_fr_then_kpele
+36,142.7,143.76,144.45,145.09,non pas rien,,,auto_detected_fr_then_kpele
+37,145.78,146.12,149.93,150.95,,,,auto_detected_fr_then_kpele
+38,152.03,153.35,153.63,154.6,,,,auto_detected_fr_then_kpele
+39,156.63,157.0,157.15,157.62,,,,auto_detected_fr_then_kpele
+40,159.01,159.9,160.65,161.42,,,,auto_detected_fr_then_kpele
+41,162.53,163.2,163.66,164.63,,,,auto_detected_fr_then_kpele
+42,165.85,166.51,167.96,168.75,,,,auto_detected_fr_then_kpele
+43,169.28,170.69,171.58,173.47,le taxi est,,,auto_detected_fr_then_kpele
+44,174.03,175.1,175.61,177.84,je veux,,,auto_detected_fr_then_kpele
+45,178.82,181.65,,,bus alu,,,auto_detected_fr_then_kpele
