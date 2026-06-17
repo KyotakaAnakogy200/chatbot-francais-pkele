@@ -1,0 +1,8 @@
+pypdf
+pandas
+numpy
+scikit-learn
+joblib
+flask
+imageio-ffmpeg
+SpeechRecognition

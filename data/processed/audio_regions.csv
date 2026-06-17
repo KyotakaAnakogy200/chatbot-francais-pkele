@@ -1,0 +1,90 @@
+region_id,start,end,duration,rms,asr_fr_text,notes
+1,2.1,2.93,0.83,0.083024,traduction,auto_detected_speech_region
+2,3.15,3.75,0.6,0.070086,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+3,4.6,4.98,0.38,0.064098,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+4,5.17,5.54,0.37,0.10319,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+5,7.06,7.82,0.76,0.117341,bonjour,auto_detected_speech_region
+6,8.97,9.6,0.63,0.126261,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+7,11.06,11.61,0.55,0.116892,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+8,13.43,14.35,0.92,0.101624,comment,auto_detected_speech_region
+9,14.79,15.36,0.57,0.100867,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+10,16.51,17.37,0.86,0.113669,je,auto_detected_speech_region
+11,18.36,19.47,1.11,0.117682,blanc rouge,auto_detected_speech_region
+12,20.37,21.31,0.94,0.096601,merci beaucoup,auto_detected_speech_region
+13,21.67,22.48,0.81,0.091317,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+14,23.72,24.48,0.76,0.138668,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+15,26.63,27.63,1.0,0.076769,Coutinho,auto_detected_speech_region
+16,27.96,28.64,0.68,0.107301,bonne nuit,auto_detected_speech_region
+17,29.34,30.21,0.87,0.126292,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+18,32.4,33.64,1.24,0.075506,comment tu t'appelles,auto_detected_speech_region
+19,33.82,34.66,0.84,0.134179,el,auto_detected_speech_region
+20,35.9,37.14,1.24,0.096827,je m'appelle,auto_detected_speech_region
+21,37.86,39.3,1.44,0.096566,Naba Marcel,auto_detected_speech_region
+22,39.91,41.23,1.32,0.094173,quel âge as-tu,auto_detected_speech_region
+23,44.36,45.96,1.6,0.100686,cou-langue Gael,auto_detected_speech_region
+24,47.68,48.97,1.29,0.073213,où habites-tu,auto_detected_speech_region
+25,49.82,50.81,0.99,0.124251,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+26,51.41,52.95,1.54,0.079758,je viens du village,auto_detected_speech_region
+27,55.65,56.68,1.03,0.120811,mon vill,auto_detected_speech_region
+28,58.26,59.73,1.47,0.066927,je suis étudiant,auto_detected_speech_region
+29,62.88,64.0,1.12,0.108024,étudiant,auto_detected_speech_region
+30,64.71,65.72,1.01,0.087099,je vais à,auto_detected_speech_region
+31,66.43,68.13,1.7,0.094303,Galina Koïta,auto_detected_speech_region
+32,69.02,69.86,0.84,0.103578,ouvre,auto_detected_speech_region
+33,70.56,71.69,1.13,0.109838,livre,auto_detected_speech_region
+34,72.26,72.96,0.7,0.09401,ferme,auto_detected_speech_region
+35,74.65,76.06,1.41,0.101879,portail la,auto_detected_speech_region
+36,77.02,77.89,0.87,0.091247,écr,auto_detected_speech_region
+37,78.36,79.2,0.84,0.097493,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+38,80.25,80.74,0.49,0.099548,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+39,80.92,81.27,0.35,0.078405,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+40,82.48,83.34,0.86,0.132438,isab,auto_detected_speech_region
+41,84.35,85.33,0.98,0.079793,tu ne comprends,auto_detected_speech_region
+42,86.09,87.48,1.39,0.107232,bouffer la pign,auto_detected_speech_region
+43,88.53,89.66,1.13,0.074498,répète encore,auto_detected_speech_region
+44,90.35,90.98,0.63,0.12591,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+45,91.97,93.22,1.25,0.070477,parle lentement,auto_detected_speech_region
+46,94.1,95.6,1.5,0.096486,waouh,auto_detected_speech_region
+47,96.34,97.16,0.82,0.063572,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+48,97.76,98.67,0.91,0.119287,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+49,99.44,100.4,0.96,0.05802,j'ai pas le,auto_detected_speech_region
+50,101.3,102.28,0.98,0.134905,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+51,103.06,103.83,0.77,0.050563,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+52,104.27,105.37,1.1,0.118731,napol,auto_detected_speech_region
+53,106.47,107.61,1.14,0.066725,traduis cette,auto_detected_speech_region
+54,109.7,110.7,1.0,0.119763,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+55,111.11,111.81,0.7,0.071176,traduis,auto_detected_speech_region
+56,112.42,113.12,0.7,0.072824,j'ai,auto_detected_speech_region
+57,113.63,114.55,0.92,0.089258,polo Camille,auto_detected_speech_region
+58,115.03,115.67,0.64,0.070172,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+59,116.44,117.2,0.76,0.103852,GAB,auto_detected_speech_region
+60,117.99,118.94,0.95,0.09637,je veux boire,auto_detected_speech_region
+61,119.11,120.08,0.97,0.088908,Gabon,auto_detected_speech_region
+62,121.03,122.7,1.67,0.097549,donne-moi de l'eau,auto_detected_speech_region
+63,123.63,124.85,1.22,0.101551,je veux manger,auto_detected_speech_region
+64,125.31,126.24,0.93,0.092284,Gabon kon,auto_detected_speech_region
+65,126.87,128.1,1.23,0.068304,le repas est,auto_detected_speech_region
+66,130.29,130.86,0.57,0.043439,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+67,133.56,135.63,2.07,0.092003,Baou Konami où est le,auto_detected_speech_region
+68,138.53,139.23,0.7,0.124316,marché,auto_detected_speech_region
+69,139.45,140.47,1.02,0.078635,je vais au,auto_detected_speech_region
+70,141.27,142.19,0.92,0.130081,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+71,142.7,143.76,1.06,0.07628,non pas rien,auto_detected_speech_region
+72,144.45,145.09,0.64,0.096551,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+73,145.78,146.12,0.34,0.040883,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+74,149.93,150.95,1.02,0.099271,donne-moi,auto_detected_speech_region
+75,152.03,153.35,1.32,0.088996,mater,auto_detected_speech_region
+76,153.63,154.6,0.97,0.061349,je veux des,auto_detected_speech_region
+77,156.63,157.0,0.37,0.020467,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+78,157.15,157.62,0.47,0.019036,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+79,159.01,159.9,0.89,0.099727,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+80,160.65,161.42,0.77,0.085087,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+81,162.53,163.2,0.67,0.160475,blow,auto_detected_speech_region
+82,163.66,164.63,0.97,0.04862,je cherche,auto_detected_speech_region
+83,165.85,166.51,0.66,0.1273,,auto_detected_speech_region; fr_asr_failed:UnknownValueError
+84,167.96,168.75,0.79,0.102586,KAG,auto_detected_speech_region
+85,169.28,170.69,1.41,0.059521,le taxi est arrivé,auto_detected_speech_region
+86,171.58,173.47,1.89,0.08312,mon blé à part,auto_detected_speech_region
+87,174.03,175.1,1.07,0.083025,je veux aller à,auto_detected_speech_region
+88,175.61,177.84,2.23,0.06736,Gabon le Conakry quand part,auto_detected_speech_region
+89,178.82,181.65,2.83,0.090292,bus la la,auto_detected_speech_region

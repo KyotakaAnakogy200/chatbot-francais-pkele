@@ -1,0 +1,735 @@
+sentence_id,kpele,french,confidence,source_file,source_page,raw_example
+1,é kɔ́ɠɔ ɲɛ́ báibài tíi hé ɠe làa,enlève ton énorme plante du pied,1.0,62konoshenko.pdf,25.0,é kɔ́ɠɔ ɲɛ́ báibài tíi hé ɠe làa enlève ton énorme plante du pied • Dist. +adv
+2,é híle bɔ̀ɔyaai,"ton mari est timide, il manque de courage",1.0,62konoshenko.pdf,26.0,"é híle bɔ̀ɔyaai ton mari est timide, il manque de courage • Dist. -dyn, -subst, +adv"
+3,shíŋgɔ̂ káa làŋánì é màahéɠe ɓà,un chewing gum est collé sur ton habit 2,1.0,62konoshenko.pdf,26.0,"shíŋgɔ̂ káa làŋánì é màahéɠe ɓà un chewing gum est collé sur ton habit 2 [ postposition grammaticalisée de sens abs trait : marque l’affecté, objet de comparaison, des actants de certains verbes intr ansitifs ; quand elle est utilisée au sens non- locatif, elle prend la forme de 3-e personne pluriel dìê après les groupes nominaux au pluriel ]"
+4,Kɔ̀lukɔlu wɛ́li káa Pépèe ɓà,Pépé aime Kolkol,1.0,62konoshenko.pdf,26.0,Kɔ̀lukɔlu wɛ́li káa Pépèe ɓà Pépé aime Kolkol
+5,pùlu káa Hɛ́ni ɓâ,Heni a faim,1.0,62konoshenko.pdf,26.0,pùlu káa Hɛ́ni ɓâ Heni a faim
+6,hìlenú hùwálawalaai dɛ̀ɛ́i nɛ̀ɛnú ɓà,l’homme est plus fort que la femme,1.0,62konoshenko.pdf,26.0,hìlenú hùwálawalaai dɛ̀ɛ́i nɛ̀ɛnú ɓà l’homme est plus fort que la femme
+7,ŋwùlú àa ɓá kpɔ́ tìhatiha,l’arbre a donné beaucoup de fruits,1.0,62konoshenko.pdf,26.0,ŋwùlú àa ɓá kpɔ́ tìhatiha l’arbre a donné beaucoup de fruits
+8,yàá gɛ̀ tíi ɓàa ?,"tu as fait cela, n’est-ce pas ? 2 ou",1.0,62konoshenko.pdf,26.0,"yàá gɛ̀ tíi ɓàa ? tu as fait cela, n’est-ce pas ? 2 ou"
+9,kwíitou ɓé é jèɠéi ɓáa yèletéâ ?,tu prends l’ananas ou la papaye ?,1.0,62konoshenko.pdf,26.0,kwíitou ↓ɓé é jèɠéi ɓáa yèletéâ ? tu prends l’ananas ou la papaye ? • Syn. kpǎa
+10,zèɠé àa kɛ́ ɓàɠaɓaɠa,l’habit est devenu très boueux,1.0,62konoshenko.pdf,27.0,zèɠé àa kɛ́ ɓàɠaɓaɠa l’habit est devenu très boueux • Dist. +adv
+11,gála àa ɓéleeŋ,le notable est mort,1.0,62konoshenko.pdf,28.0,gála àa ɓéleeŋ le notable est mort
+12,pá ɓɛ́ !,viens ici!,0.8625,62konoshenko.pdf,28.0,pá ɓɛ́ ! viens ici!
+13,hwó máahéɠeyà ɓɛ̀la,il ne faut pas déchirer mon habit,1.0,62konoshenko.pdf,28.0,hwó máa↓héɠeyà ɓɛ̀la il ne faut pas déchirer mon habit
+14,Pépèe ŋwùŋ gáa mɛ̀lâi,Pépé a mal à la tête,1.0,62konoshenko.pdf,28.0,Pépèe ŋwùŋ gáa mɛ̀lâi Pépé a mal à la tête
+15,nú ɓɛ̀lɛɛ ká tíi,с’est un homme respectueux,1.0,62konoshenko.pdf,28.0,"nú ɓɛ̀lɛɛ ká tíi с’est un homme respectueux • Dist. +tr, -subst"
+16,ɓɛ̀nɛ́ àá hèé gb ɛ̀á ɓà,le coupe-coupe a été attaqué par la rouille,1.0,62konoshenko.pdf,29.0,ɓɛ̀nɛ́ àá hèé gb ɛ̀á ɓà le coupe-coupe a été attaqué par la rouille
+17,mìliiɓilii káa,mà il est amer,1.0,62konoshenko.pdf,29.0,mìliiɓilii káa mà il est amer
+18,dǐ mɛ̀nii tíi ɓó Pépèe ɓà,ils ont raconté ce problème à Pepe,1.0,62konoshenko.pdf,29.0,dǐ mɛ̀nii tíi ɓó Pépèe ɓà ils ont raconté ce problème à Pepe
+19,ŋàá gwíi kàla ɓó,j’ai épluché la banane,1.0,62konoshenko.pdf,29.0,ŋàá gwíi kàla ɓó j’ai épluché la banane
+20,ŋàá líi ɓó,j’ai défibré le raphia,1.0,62konoshenko.pdf,29.0,ŋàá líi ɓó j’ai défibré le raphia
+21,dì káa dì kéi lɛ̀nɛ ɓôi,ils sont en train de se saluer,1.0,62konoshenko.pdf,29.0,dì káa dì kéi lɛ̀nɛ ɓôi ils sont en train de se saluer
+22,ɓòɠomúŋ gáa tíi,c’est une personne malade / il fait des choses,1.0,62konoshenko.pdf,29.0,ɓòɠomúŋ ↓gáa tíi c’est une personne malade / il fait des choses
+23,hwě ɓòɠoli,il n’est pas fou 2) vt tromper,1.0,62konoshenko.pdf,29.0,hwě ɓòɠoli il n’est pas fou (il est réfléchi) 2) vt tromper • Dist. -subst • Syn. hwèléeŋ
+24,ɓòikpulu màán ɛ̀ɛ́ gèé pɔ́,le troupeau de porcs doit rester toujours ensemble,1.0,62konoshenko.pdf,29.0,ɓòikpulu màán ɛ̀ɛ́ gèé ↓pɔ́ le troupeau de porcs doit rester toujours ensemble (proverbe : les gens doivent rester solidaires)
+25,nòŋdála àa ɓóma,le bébé a beaucoup grandi,1.0,62konoshenko.pdf,30.0,nòŋdála àa ɓóma le bébé a beaucoup grandi
+26,yèlé àa ɓɔ́,le jour a commencé,1.0,62konoshenko.pdf,30.0,yèlé àa ɓɔ́ le jour a commencé
+27,Ɲàmú kwíaa ŋwɔ̀ ɓɔ̀lɔtóŋ gwíâai,le masque long a un bonnet long et pointu,1.0,62konoshenko.pdf,31.0,"Ɲàmú ↓kwíaa ŋwɔ̀ ɓɔ̀lɔtóŋ ↓gwíâai le masque long a un bonnet long et pointu ◘ ~ lɔ́ ŋwùɔ̂ mettre un couvre-chef (chapeau ou perruque, qui ne s’attache pas ) ◘ ~ y ǐli ŋwùŋ mâ attacher un foulard ◘ ~ k ǔlo ŋwùɔ̂ / ŋwùŋ mâ enlever un couvre-chef (chapeau, foulard, perruque)"
+28,àá ɓɔ́lɔɔŋ gɔ́ɠɔ mɛ̌i,il a marché sur mon pied,1.0,62konoshenko.pdf,31.0,àá ɓɔ́lɔɔŋ gɔ́ɠɔ mɛ̌i il a marché sur mon pied
+29,"ɓɔ́lu lɛ́lɛ̂ɛi, hàa ɲɔ́ŋɔ̂ɔi","la vie est bonne, la mort est mauvaise",1.0,62konoshenko.pdf,31.0,"ɓɔ́lu lɛ́lɛ̂ɛi, hàa ɲɔ́ŋɔ̂ɔi la vie est bonne, la mort est mauvaise • Ant. hǎa"
+30,gáa n ɛ̀ɛ hú !Jálik ɔ̀lɛ. yàa ɓɔ́lu !,je vis bien à Nzérékoré ! – Tu es heureux.,1.0,62konoshenko.pdf,31.0,(A :) gáa n ɛ̀ɛ hú !Jálik ɔ̀lɛ. (B :) yàa ɓɔ́lu ! je vis bien à Nzérékoré ! – Tu es heureux. • Dist. +tr
+31,mɔ̀núŋ àá ɓɔ̌ŋ̀,le riz a germé,1.0,62konoshenko.pdf,31.0,"mɔ̀núŋ àá ɓɔ̌ŋ̀ le riz a germé • Syn. kpûŋ, tìlîiŋ"
+32,lì é pɔ́lɔ ɓǔɠo,va piocher la terre,1.0,62konoshenko.pdf,31.0,lì é pɔ́lɔ ɓǔɠo va piocher la terre
+33,Hèhèe dà Pépèe dì pâ,Hehe et Pepe sont venus,1.0,62konoshenko.pdf,32.0,Hèhèe dà Pépèe dì pâ Hehe et Pepe sont venus
+34,ɓákɔɠɔ púɔɔi lɔ́ dánadana beaucoup,de bols de riz sont alignés,1.0,62konoshenko.pdf,32.0,ɓákɔɠɔ ↓púɔɔi ↓lɔ́ dánadana beaucoup de bols de riz sont alignés
+35,é l ɛ́lɛɛi dɛ́Ɂ !,tu es vraiment belle!,1.0,62konoshenko.pdf,32.0,é l ɛ́lɛɛi ↓dɛ́Ɂ ! tu es vraiment belle!
+36,vé gɛ̀i kpɔ́ fɛ́sɛfɛsɛ,je refuse catégoriquement de le faire,1.0,62konoshenko.pdf,33.0,vé gɛ̀i kpɔ́ fɛ́sɛfɛsɛ je refuse catégoriquement de le faire • Syn. kɔ́lɔkɔlɔ
+37,gù káa gàla hù,nous sommes dans la cour,1.0,62konoshenko.pdf,33.0,gù káa gàla hù nous sommes dans la cour
+38,àá gwɛ̀iyíli kɛ́ lɔ́ gáŋagaŋa,il a fait un fagot de bois énorme,1.0,62konoshenko.pdf,33.0,àá gwɛ̀iyíli ↓kɛ́ lɔ́ gáŋagaŋa il a fait un fagot de bois énorme • Syn. kálikali
+39,gɛ́ màí...,je dis...,0.8,62konoshenko.pdf,34.0,gɛ́ màí... je dis...
+40,gɛ́ ŋé gbéle,je veux boire,0.925,62konoshenko.pdf,34.0,gɛ́ ↓ŋé gbéle je veux boire
+41,"kà k ɛ́ kà ŋ́ gíli gílî k ɛ̀ɛhíŋmɛni hù soyez donc prudents, vigilants",pour les labours,1.0,62konoshenko.pdf,34.0,"kà k ɛ́ kà ŋ́ gíli ↓gílî k ɛ̀ɛhíŋmɛni hù soyez donc prudents, vigilants pour les labours"
+42,dàa gbá l ɔ́,mà ils l’ont attaqué de l’affût 2 amende,1.0,62konoshenko.pdf,35.0,dàa gbá l ɔ́ mà ils l’ont attaqué de l’affût 2 amende
+43,dàa gbá píli,mà ils lui ont infligé une amende,1.0,62konoshenko.pdf,35.0,dàa gbá píli mà ils lui ont infligé une amende
+44,gèléŋaai kpɔ́ gbàingbain,c’est très chaud,1.0,62konoshenko.pdf,35.0,gèléŋaai ↓kpɔ́ gbàingbain c’est très chaud
+45,Hèhee àa gbánaa tòo ŋwɛ̀ni ɓâ,Hehee a tiré sur l’oiseau,1.0,62konoshenko.pdf,36.0,Hèhee àa gbánaa tòo ŋwɛ̀ni ɓâ Hehee a tiré sur l’oiseau • Syn. búu
+46,"gbánagbànayìi comportement, attitude ou vie",de malice et de tromperie,0.9,62konoshenko.pdf,36.0,"gbánagbànayìi comportement, attitude ou vie de malice et de tromperie"
+47,gbàŋwóloŋ gɛ́nɛi zù,il y a trop de vieilles feuilles dedans,1.0,62konoshenko.pdf,36.0,gbàŋwóloŋ ↓gɛ́nɛi zù il y a trop de vieilles feuilles dedans (dans la gerbe)
+48,ŋwɔ̀ hèɠeí kpɔ̀luái kpɔ́ gbéletete,son habit est très rouge,1.0,62konoshenko.pdf,36.0,ŋwɔ̀ hèɠeí kpɔ̀luái ↓kpɔ́ gbéletete son habit est très rouge
+49,"gbèlí è gɛ̀á bɛ̀lɛ́ŋnùa, nú kpɛ́akpɛ̀a dɛ̀itɛ́iɠâa lɔ́ ɓé dà kɛ́ làa parfois",il y a seulement quelques notables de la famille qui sont là-bas 2 soit,1.0,62konoshenko.pdf,36.0,"gbèlí è gɛ̀á bɛ̀lɛ́ŋnùa, nú kpɛ́akpɛ̀a dɛ̀itɛ́iɠâa lɔ́ ɓé dà kɛ́ làa parfois il y a seulement quelques notables de la famille qui sont là-bas 2 soit"
+50,"tólootoloo yélê è k ɛ́ lɔ́ gbèlí wáa t ɔ́nɔ̂, gbèlí wáa hvèel ɛ́, gbèlí wáa l ɔ́ɔli auparavant","c’etait seulement soit mille francs, soit deux mille francs, soit 5 milles 3 peut-être",1.0,62konoshenko.pdf,36.0,"tólootoloo yélê è k ɛ́ ↓lɔ́ gbèlí wáa t ɔ́nɔ̂, gbèlí wáa hvèel ɛ́, gbèlí wáa l ɔ́ɔli auparavant c’etait seulement soit mille francs, soit deux mille francs, soit 5 milles 3 peut-être"
+51,gwíi hwèelɛ gbéŋ ɓé ŋé ɲà,j’ai acheté deux bananes seulement,1.0,62konoshenko.pdf,37.0,gwíi hwèelɛ gbéŋ ɓé ŋé ɲà j’ai acheté deux bananes seulement
+52,àá gbɛ̀a kɛ́,c’est déjà fait,1.0,62konoshenko.pdf,37.0,àá gbɛ̀a kɛ́ c’est déjà fait
+53,gbɛ̀ɛ́ lí ?,c’est qui ?,0.925,62konoshenko.pdf,37.0,gbɛ̀ɛ́ ↓lí ? c’est qui ?
+54,gbɛ̀ɛ́ nùŋaa ɓé kɛ́i péle k ɛ̀ gwèli héaìn ? qui,sont ceux qui étaient en train de jouer au milieu de la cour ?,1.0,62konoshenko.pdf,37.0,gbɛ̀ɛ́ nùŋaa ɓé kɛ́i péle k ɛ̀ gwèli héaìn ? qui sont ceux qui étaient en train de jouer au milieu de la cour ?
+55,Màría àa háa túɠɔ kpɔ́ ɓɛ́ gbɛ́lɛtɛtɛ,Maria a passé toute la journée ici,1.0,62konoshenko.pdf,37.0,Màría àa háa ↓túɠɔ ↓kpɔ́ ɓɛ́ gbɛ́lɛtɛtɛ Maria a passé toute la journée ici
+56,yàa kɛ́ gbìgbiŋ,"tu as grandi, tu as grossi",1.0,62konoshenko.pdf,37.0,"yàa kɛ́ gbìgbiŋ tu as grandi, tu as grossi • Dist. -dyn, -subst, +adv"
+57,ŋwɔ̀ŋ gáa lé ŋzi gbìligbili,le feu est en train de faire des flammes qui brillent,1.0,62konoshenko.pdf,37.0,ŋwɔ̀ŋ gáa lé ŋzi gbìligbili le feu est en train de faire des flammes qui brillent
+58,nìí hàáì gwèi,il est faible de caractère,1.0,62konoshenko.pdf,40.0,nìí hàáì gwèi il est faible de caractère
+59,Pépèe háalai ɓé gɛ̀ gɛ́ lí là Kónakri,c’est grâce à Pépé que je suis allé à Conakry,1.0,62konoshenko.pdf,40.0,Pépèe háalai ↓ɓé gɛ̀ gɛ́ lí là Kónakri c’est grâce à Pépé que je suis allé à Conakry
+60,kú pá háan,Macenta nous sommes allés jusqu’à Macenta,1.0,62konoshenko.pdf,40.0,kú pá háan Macenta nous sommes allés jusqu’à Macenta
+61,"kwàá lɛ̀ɛ́ làa háan, dàá kp ɛ̀ɛ́ ŋwɔ́ h ɛ́ɓɛ màakp ɛ́ɛ",nous sommes restés là-bas jusqu’à ce qu’ils aient fini de vérifier mes documents,1.0,62konoshenko.pdf,40.0,"kwàá lɛ̀ɛ́ làa háan, dàá kp ɛ̀ɛ́ ŋwɔ́ h ɛ́ɓɛ màakp ɛ́ɛ nous sommes restés là-bas jusqu’à ce qu’ils aient fini de vérifier mes documents"
+62,ŋwɔ́ hè ɠei àa há ɠa,mon habit est hors d’usage,1.0,62konoshenko.pdf,41.0,ŋwɔ́ hè ɠei àa há ɠa mon habit est hors d’usage
+63,ŋàa háɠa,je suis fatigué,1.0,62konoshenko.pdf,41.0,"ŋàa háɠa je suis fatigué • Dist. +tr, +subst"
+64,ŋàá hàɠa Pépèe ɓà màáhɔ̀lɔɓó àá lɛ̀ɛ púlû,j’ai reproché Pepe d’être en retard,1.0,62konoshenko.pdf,41.0,ŋàá hàɠa Pépèe ɓà màáhɔ̀lɔɓó àá lɛ̀ɛ púlû j’ai reproché Pepe d’être en retard
+65,"bɔ̀lɔí tíi mɔ̀ɓílii è bǔ, zù hála éparpille",la terre que le camion a versée,1.0,62konoshenko.pdf,41.0,"bɔ̀lɔí tíi mɔ̀ɓílii è bǔ, zù hála éparpille la terre que le camion a versée"
+66,"yàa ŋwɔ́ hèɠe hwála, pá é zála","tu as déchiré mon habit, viens me rembourser",1.0,62konoshenko.pdf,41.0,"yàa ŋwɔ́ hèɠe hwála, pá é zála tu as déchiré mon habit, viens me rembourser"
+67,"hálama tèêi, lɛ́lɛ tèêi",la chance est différente de la beauté,1.0,62konoshenko.pdf,41.0,"hálama tèêi, lɛ́lɛ tèêi la chance est différente de la beauté (proverbe : il ne faut pas faire d’amalgames ou se faire des illusions)"
+68,ŋàa Pépèe hǎma,j’ai donné un cadeau à Pépé 2) vi recevoir un cadeau,1.0,62konoshenko.pdf,41.0,ŋàa Pépèe hǎma j’ai donné un cadeau à Pépé 2) vi recevoir un cadeau
+69,lùɠutíɠi !ɓé àá zàŋzú kǔlo,c’est le chef de village qui désigne les remplaçants,1.0,62konoshenko.pdf,42.0,lùɠutíɠi !ɓé àá zàŋzú kǔlo c’est le chef de village qui désigne les remplaçants (pour le tour de travail obligatoire)
+70,Pépèe àá hèé dà ɓáli ɓà,Pépé a touché la table,1.0,62konoshenko.pdf,42.0,Pépèe àá hèé dà ɓáli ɓà Pépé a touché la table
+71,Pépèe àá ɲèé hée dàɓáli ɓà,Pépé a touché la table avec sa main,1.0,62konoshenko.pdf,42.0,Pépèe àá ɲèé hée dàɓáli ɓà Pépé a touché la table avec sa main
+72,héeɓolaa káa ɲèî,il est puissant,1.0,62konoshenko.pdf,42.0,héeɓolaa ↓káa ɲèî il est puissant
+73,Pépèe àá hè ɠé gàátáa hù,Pépé a quitté sa ville natale,1.0,62konoshenko.pdf,43.0,Pépèe àá hè ɠé gàátáa hù Pépé a quitté sa ville natale
+74,é héɠe mí ?,tu es d’où ?,1.0,62konoshenko.pdf,43.0,é héɠe ↓mí ? tu es d’où ?
+75,ŋà héɠe Zálikwɛ̀lɛ,je suis de N’zérkékoré,1.0,62konoshenko.pdf,43.0,ŋà héɠe Zálikwɛ̀lɛ je suis de N’zérkékoré
+76,Pépèe àa hɛ́ɓɛ hèɠé dàɓáli ɲɛ́,Pépé a pris un livre sur la table,1.0,62konoshenko.pdf,43.0,Pépèe àa hɛ́ɓɛ hèɠé dàɓáli ↓ɲɛ́ Pépé a pris un livre sur la table
+77,àá kwɛ̀li héɠeeŋ,il a fondu du fer 2 quasisubst limpide,1.0,62konoshenko.pdf,43.0,àá kwɛ̀li héɠeeŋ il a fondu du fer 2 quasisubst limpide (des liquides)
+78,Pépèè àá hèlí ɲà ɓâ,Pepe est arrivé à la rivière,1.0,62konoshenko.pdf,43.0,Pépèè àá hèlí ɲà ɓâ Pepe est arrivé à la rivière
+79,hèɠé tɔ̀ɔ́nì bèle hɛ́âin quitte,le milieu de la route,1.0,62konoshenko.pdf,43.0,hèɠé tɔ̀ɔ́nì bèle hɛ́âin quitte le milieu de la route
+80,dàa ŋwɔ́ hɛ́ɓɛŋàa màakpɛ́ɛ,ils ont contrôlé mes documents,1.0,62konoshenko.pdf,44.0,dàa ŋwɔ́ hɛ́ɓɛŋàa màakpɛ́ɛ ils ont contrôlé mes documents
+81,Kwɛ́likɔlɔ̂ àa gwíi hɛ́ɠɛ,Kwelikolo a découpé les bananes,1.0,62konoshenko.pdf,44.0,Kwɛ́likɔlɔ̂ àa gwíi ↓hɛ́ɠɛ Kwelikolo a découpé les bananes (pour préparer l’aloko)
+82,gáa gwɛ̀limínɛ màáwàáì ɲà hɛ́ɠɛɛ,je lave la cuillère dans l’aval de la rivière 2 Sud,1.0,62konoshenko.pdf,44.0,gáa gwɛ̀limínɛ màáwàáì ɲà hɛ́ɠɛɛ je lave la cuillère dans l’aval de la rivière 2 Sud
+83,àa hɛ́lɛŋ ɲǎ mɛ̌i,il s’est penché sur l’eau,1.0,62konoshenko.pdf,44.0,àa hɛ́lɛŋ ɲǎ mɛ̌i il s’est penché sur l’eau
+84,àá zɛ̀lí ɓó,il est devenu musulman,1.0,62konoshenko.pdf,44.0,àá zɛ̀lí ↓ɓó il est devenu musulman
+85,nùí tíi tɛ̀ɠiɛ́i kpɔ́ hɛ́nhɛn,cet homme est très noir,1.0,62konoshenko.pdf,45.0,nùí tíi tɛ̀ɠiɛ́i ↓kpɔ́ hɛ́nhɛn cet homme est très noir
+86,gàa yíle hɛ́ŋzíì,il est en train de viser le chien,1.0,62konoshenko.pdf,45.0,gàa yíle ↓hɛ́ŋzíì il est en train de viser le chien
+87,yàá gbɔ̀ŋ zɛ́ŋɛnɛŋ,tu as incliné le bâton,1.0,62konoshenko.pdf,45.0,yàá gbɔ̀ŋ zɛ́ŋɛnɛŋ tu as incliné le bâton • Dist. +tr • Syn. hwíeŋ
+88,hɛ̀ŋgɔ́u káa ɲèî,il a de la richesse,1.0,62konoshenko.pdf,45.0,hɛ̀ŋgɔ́u ↓káa ɲèî il a de la richesse
+89,gáa lìî hìe kwéli pɔ́ kɛ̂i,je vais en promenade,1.0,62konoshenko.pdf,45.0,gáa lìî hìe kwéli pɔ́ kɛ̂i je vais en promenade
+90,gáa lìî hìe ɓâ,je vais en voyage,1.0,62konoshenko.pdf,45.0,gáa lìî hìe ɓâ je vais en voyage ◊ zìe káa léi ? pourquoi es-tu venu ? (litt. La marche est comment ?)
+91,ŋàa wúlo híe mîi,je me suis enduit d’huile,1.0,62konoshenko.pdf,45.0,"ŋàa wúlo híe mîi je me suis enduit d’huile • Syn. l ɔ́, m ǎa-tí ◘ yée ~ mà caresser"
+92,ŋàá mànáŋ zíɠe,j’ai pilé le manioc,1.0,62konoshenko.pdf,45.0,ŋàá mànáŋ zíɠe j’ai pilé le manioc
+93,hìɠihíɠi àá zǒŋ,il s’est arrêté brusquement,1.0,62konoshenko.pdf,45.0,"hìɠihíɠi àá zǒŋ il s’est arrêté brusquement (par exemple, en traversant la route, à cause d’une hesitation) ◘ ŋ̀~ ɓó remuer pour s’amuser"
+94,gáa lìí hìin púlû,je vais à la toilette,1.0,62konoshenko.pdf,46.0,gáa lìí hìin púlû je vais à la toilette
+95,é híle ká,voici ton mari,1.0,62konoshenko.pdf,46.0,é híle ká voici ton mari
+96,"yàa tɔ́nɔ, àá gb ɔ̀lɔŋ g ɛ́, àá gb ɛ̌ɛ, zìmá àá g ǔlo lui seul,","il a fait le nettoyage de son champ , à la suite il en est très épuisé, voir malade",1.0,62konoshenko.pdf,46.0,"yàa tɔ́nɔ, àá gb ɔ̀lɔŋ g ɛ́, àá gb ɛ̌ɛ, zìmá àá g ǔlo lui seul, il a fait le nettoyage de son champ (écobuage : nettoyage des champs après brûlis), à la suite il en est très épuisé, voir malade"
+97,"zìe kwéaa tíi è gùloí, zìmá àá g ǔlo","le très long voyage qu’il a effectué, cela l’a épuisé",1.0,62konoshenko.pdf,46.0,"zìe kwéaa ↓tíi è gùloí, zìmá àá g ǔlo le très long voyage qu’il a effectué, cela l’a épuisé • Syn. túɠû"
+98,àa tíi hímahìma k ɛ́,il a labouré un champ énorme,1.0,62konoshenko.pdf,46.0,àa tíi hímahìma k ɛ́ il a labouré un champ énorme • Dist. -adv
+99,gáa mànáŋ zíŋzî,je plante le manioc,1.0,62konoshenko.pdf,46.0,gáa mànáŋ zíŋzî je plante le manioc
+100,ŋàa ŋwɔ́ hɛ́ɓɛi híŋɛŋ,mà je lui ai prêté mon livre,1.0,62konoshenko.pdf,46.0,ŋàa ŋwɔ́ hɛ́ɓɛi ↓híŋɛŋ mà je lui ai prêté mon livre
+101,Pépèe dà Hɛ́ni dàa hóɠooŋ,Pépé et Heni se sont querellés,1.0,62konoshenko.pdf,46.0,Pépèe dà Hɛ́ni dàa hóɠooŋ Pépé et Heni se sont querellés
+102,àá gbò hólohòlo,"il a déféqué de la façon excessive, en liquide",1.0,62konoshenko.pdf,47.0,"àá gbò hólohòlo il a déféqué de la façon excessive, en liquide • Syn. líe↓líê"
+103,kìéŋ gáa zólui,le piment me pique,0.8625,62konoshenko.pdf,47.0,kìéŋ ↓gáa zólui le piment me pique ◘ nìi ~ énerver qn ◘ nìi ~ bɔ̀ se fâcher contre qn
+104,ŋé hómo nɔ̀ɠɔ́kpalaŋ ɲá,je suis allé tôt au marché,1.0,62konoshenko.pdf,47.0,ŋé hómo nɔ̀ɠɔ́kpalaŋ ↓ɲá je suis allé tôt au marché
+105,àá ŋwɔ̀ yílei h ǒŋ,il a attrapé son chien,1.0,62konoshenko.pdf,47.0,àá ŋwɔ̀ yílei h ǒŋ il a attrapé son chien • Syn. kpàlêŋ
+106,àa hówâ,il a piqué une crise,1.0,62konoshenko.pdf,47.0,àa hówâ il a piqué une crise
+107,"ŋwɔ̀ ɲɔ́ŋ díi àa wálawalâ, àa h ɔ́wâ","sa maladie s’est aggravée, il est dans le coma",1.0,62konoshenko.pdf,47.0,"ŋwɔ̀ ɲɔ́ŋ díi àa wálawalâ, àa h ɔ́wâ sa maladie s’est aggravée, il est dans le coma"
+108,gáa dɛ́ɛn hɔ̀ɠɔ̂i,je suis en train de tresser la paille,1.0,62konoshenko.pdf,47.0,gáa dɛ́ɛn hɔ̀ɠɔ̂i je suis en train de tresser la paille (pour la toiture) • Syn. pǎla
+109,hɔ́ɠɔŋjù támaa làa,il y a beaucoup de couloirs là-bas,1.0,62konoshenko.pdf,47.0,hɔ́ɠɔŋjù támaa làa il y a beaucoup de couloirs là-bas
+110,dì lɔ̂ɔi dì kée mɛ̀i mɔ̀ɓílii hù kpɔ́ hɔ́hɔ,ils sont serrés les uns contre les autres dans une voiture,1.0,62konoshenko.pdf,47.0,dì lɔ̂ɔi dì kée mɛ̀i mɔ̀ɓílii hù kpɔ́ hɔ́hɔ ils sont serrés les uns contre les autres dans une voiture
+111,"mɛ̀nií tíi h ɔ́lɔ gàá mòî, lámana ŋmɛni hó tíi l e problème dont",il est d’ailleurs en train de parler est compliqué,1.0,62konoshenko.pdf,48.0,"mɛ̀nií tíi h ɔ́lɔ gàá mòî, lámana ŋmɛni hó tíi l e problème dont il est d’ailleurs en train de parler est compliqué"
+112,Pépèe àa wáa t ɔ́nɔ h ɔ̀lɔɓó,Hèhee yêi Pépé a gagné mille francs de Hehee,1.0,62konoshenko.pdf,48.0,Pépèe àa wáa t ɔ́nɔ h ɔ̀lɔɓó Hèhee yêi Pépé a gagné mille francs de Hehee
+113,ŋàá hèɠe hɔ́lɔɔŋ,j’ai cousu un habit,1.0,62konoshenko.pdf,48.0,ŋàá hèɠe hɔ́lɔɔŋ j’ai cousu un habit
+114,ŋé hɔ́ŋɔŋ nɔ́,mà è tòo je l’ai à peine touché et il est tombé,1.0,62konoshenko.pdf,48.0,ŋé hɔ́ŋɔŋ ↓nɔ́ mà è tòo je l’ai à peine touché et il est tombé
+115,hɔ̀ŋ gáa,mà il a un mauvais caractère,1.0,62konoshenko.pdf,48.0,hɔ̀ŋ gáa mà il a un mauvais caractère
+116,zɔ́ŋ ní,c’est de ma faute,1.0,62konoshenko.pdf,48.0,zɔ́ŋ ↓ní c’est de ma faute
+117,hɔ́ŋ gáa pûi,la grêle tombe 2 parabole,0.8,62konoshenko.pdf,48.0,hɔ́ŋ gáa pûi la grêle tombe 2 parabole ◘ ~ hɔ̌ɔ raconter une parabole
+118,gàá lìî bɛ̀lɛ́ hɔ́ŋɔŋ zù,il va dans le coin de la maison,1.0,62konoshenko.pdf,48.0,gàá lìî bɛ̀lɛ́ hɔ́ŋɔŋ zù il va dans le coin de la maison
+119,gbɛ̀á tɔ̀ɔ bɛ̀lɛ́ hɔ́ŋɔŋ zù mets,le coupe-coupe dans le coin,1.0,62konoshenko.pdf,48.0,gbɛ̀á tɔ̀ɔ bɛ̀lɛ́ hɔ́ŋɔŋ zù mets le coupe-coupe dans le coin • Syn. kpǒɠo
+120,nèáyà káa yɛ̀ɛ̂i hɔ̀ɔ,sa salive coule tout le temps,1.0,62konoshenko.pdf,48.0,nèáyà ↓káa yɛ̀ɛ̂i hɔ̀ɔ sa salive coule tout le temps
+121,ŋwɔ́ kwèlé ŋ ɓé hè ɠeí è hwílêŋ hwúlu dà hɔ̀uwolo ɓâ,mon conte parle de l’hyène et du lièvre,1.0,62konoshenko.pdf,49.0,ŋwɔ́ kwèlé ŋ ɓé hè ɠeí è hwílêŋ hwúlu dà hɔ̀uwolo ɓâ mon conte parle de l’hyène et du lièvre
+122,gwìíɠàa káa mìí hù,les bananes sont dans le sac,1.0,62konoshenko.pdf,49.0,gwìíɠàa káa mìí hù les bananes sont dans le sac
+123,àa ŋwɔ́ hɛ́ɓɛi hùkáa,il a vérifié mes documents,1.0,62konoshenko.pdf,49.0,àa ŋwɔ́ hɛ́ɓɛi hùkáa il a vérifié mes documents
+124,é hùkɛ́nɛi dɛ́Ɂ !,tu es assez gourmand!,1.0,62konoshenko.pdf,49.0,é hùkɛ́nɛi ↓dɛ́Ɂ ! tu es assez gourmand!
+125,ŋàa é pámɛni hùkɔ́lɔŋ,j’ai su que tu viendrais,1.0,62konoshenko.pdf,49.0,ŋàa é pámɛni hùkɔ́lɔŋ j’ai su que tu viendrais
+126,zǔ àa kwɛ́â ça,fait longtemps,0.925,62konoshenko.pdf,49.0,zǔ àa kwɛ́â ça fait longtemps
+127,húluuŋwóo káa tɔ̀ɔ̂i bèle mɛ̌i,il y a des cris dans la rue,1.0,62konoshenko.pdf,49.0,húluuŋwóo ↓káa tɔ̀ɔ̂i bèle mɛ̌i il y a des cris dans la rue • Syn. kwíilɔ
+128,Hɛ́ni àá hùyó hùté ɠe,Heni a découpé la viande en petits morceaux,1.0,62konoshenko.pdf,50.0,Hɛ́ni àá hùyó hùté ɠe Heni a découpé la viande en petits morceaux
+129,nóŋ jǔtɔ̀ɔ́ì,mon enfant est bien éduqué,1.0,62konoshenko.pdf,50.0,nóŋ jǔtɔ̀ɔ́ì mon enfant est bien éduqué
+130,Kónakri lɛ́apɛ̀lɛɛŋaa dǐ hù hwó t ɔ̀ɔlí,"les enfants de Conakry sont mal éduqués, ils sont impolis",1.0,62konoshenko.pdf,50.0,"Kónakri lɛ́apɛ̀lɛɛŋaa dǐ hù hwó t ɔ̀ɔlí les enfants de Conakry sont mal éduqués, ils sont impolis"
+131,jùwálawalaai yɛ́ nìŋɛ̌,il est fort comme une vache,1.0,62konoshenko.pdf,50.0,jùwálawalaai ↓yɛ́ nìŋɛ̌ il est fort comme une vache
+132,hwáa wɛ́li káa,mà il aime les querelles,1.0,62konoshenko.pdf,50.0,hwáa wɛ́li káa mà il aime les querelles
+133,hwáa wɛ́li káa,"mà il a envie de parler, il aime parler",1.0,62konoshenko.pdf,50.0,"hwáa wɛ́li ↓káa mà il a envie de parler, il aime parler"
+134,hwáa kwɛ́li wɛ́li káa,mà il aime chercher les conflits,1.0,62konoshenko.pdf,50.0,hwáa kwɛ́li wɛ́li ↓káa mà il aime chercher les conflits ◘ ~ tée provoquer (qn – ɓà)
+135,"yà wàla hèe kpɛ́kpɛ, gáa pai hwáɠá hèɠéi yɛ̂","si tu ne t’asseois pas tranquillement, je vais te fouetter",1.0,62konoshenko.pdf,50.0,"yà wàla hèe kpɛ́kpɛ, gáa pai ↓hwáɠá hèɠéi ↓yɛ̂ si tu ne t’asseois pas tranquillement, je vais te fouetter"
+136,dì káa kɛ̀ɛ hwálâi,ils défrichent un champ,1.0,62konoshenko.pdf,51.0,dì káa kɛ̀ɛ hwálâi ils défrichent un champ
+137,kwàá é hwàna ɓó,nous avons préparé ton repas rituel,1.0,62konoshenko.pdf,51.0,kwàá é hwàna ɓó nous avons préparé ton repas rituel
+138,"nàakpála hwàná gèé mɛ̌i pousse, serre",les feuilles ensemble,0.8625,62konoshenko.pdf,51.0,"nàakpála hwàná gèé mɛ̌i pousse, serre les feuilles ensemble"
+139,nɛ̀ɛnú àá ɲèekpúo hwàná nòŋ́ gwànáì,la femme a enfoncé son doigt dans la gorge de son enfant,1.0,62konoshenko.pdf,51.0,nɛ̀ɛnú àá ɲèekpúo hwàná nòŋ́ gwànáì la femme a enfoncé son doigt dans la gorge de son enfant
+140,váŋa kɛ́nɛi yɛ̂,je suis plus fort que toi,1.0,62konoshenko.pdf,51.0,váŋa ↓kɛ́nɛi ↓yɛ̂ je suis plus fort que toi
+141,ŋé pá ŋé ká hwàŋa lɔ́,je suis venu pour vous encourager,1.0,62konoshenko.pdf,51.0,ŋé pá ŋé ká hwàŋa lɔ́ je suis venu pour vous encourager
+142,ɲániŋ gáa hwélêi,la lune brille,0.8,62konoshenko.pdf,51.0,ɲániŋ gáa hwélêi la lune brille
+143,é ɲɛ́i gɔ̀u káa hwélei dɛ́,tes yeux brillent hein!,1.0,62konoshenko.pdf,51.0,é ɲɛ́i gɔ̀u káa hwélei ↓dɛ́ tes yeux brillent hein!
+144,làakpála kpálaa káa hwɛ́ahwɛa,une feuille sèch́e est légère,1.0,62konoshenko.pdf,51.0,"làakpála ↓kpálaa káa hwɛ́ahwɛa une feuille sèch́e est légère • Dist. hybride, +adv"
+145,ŋwùlúkpono káa hwɛ̀âŋ,le tronc d’arbre est léger,1.0,62konoshenko.pdf,51.0,"ŋwùlúkpono ↓káa hwɛ̀âŋ le tronc d’arbre est léger • Dist. hybride, +adv"
+146,ŋàá ɲée hwɛ́ɛ kúlo mù,j’ai fait sortir le pus de ma main enflée,1.0,62konoshenko.pdf,52.0,ŋàá ɲée hwɛ́ɛ kúlo mù j’ai fait sortir le pus de ma main enflée
+147,"dàá dì ɛn hw ɛ́ɛ, dàá d ɛ̌ɠɛ",on a trop rempli son bagage 2) vi être plein,1.0,62konoshenko.pdf,52.0,"dàá dì ɛn hw ɛ́ɛ, dàá d ɛ̌ɠɛ on a trop rempli son bagage 2) vi être plein • Syn. tǒlo 2 vi se gonfler"
+148,Pépèe káa hwɛ̂ɛi Hèhee ɓà,Pépé envie Hehee,1.0,62konoshenko.pdf,52.0,Pépèe káa hwɛ̂ɛi Hèhee ɓà Pépé envie Hehee
+149,gáa pái é lálaŋzi hwɛ́ɛ yà wɔ̀lɔ,je vais t’insulter de telle sorte que tu vas pleurer 2 il faut que,1.0,62konoshenko.pdf,52.0,gáa pái ↓é lálaŋzi ↓hwɛ́ɛ yà wɔ̀lɔ je vais t’insulter de telle sorte que tu vas pleurer 2 il faut que [construction irréelle dans la proposition suivante ]
+150,hwɛ́ɛ yà màna kâa,il faut que tu danses,1.0,62konoshenko.pdf,52.0,"hwɛ́ɛ yà màna kâa il faut que tu danses • Syn. hwókɛli, màánɛ̀ɛ́"
+151,ŋàá kpɛ̀ɛ kpɔ́ hwɛ́ɛhwɛɛ,j’ai fini complètement,1.0,62konoshenko.pdf,52.0,ŋàá kpɛ̀ɛ kpɔ́ hwɛ́ɛhwɛɛ j’ai fini complètement
+152,tɛ́a hwɛ̀ɛkpɛɛ ká,c’est une cuvette légère,1.0,62konoshenko.pdf,52.0,tɛ́a hwɛ̀ɛkpɛɛ ká c’est une cuvette légère • Ant. wǐe 2 paresseux
+153,làakpála hwɛ̀ɛlaa,"une feuille fine, non épaisse, légère",0.8,62konoshenko.pdf,52.0,"làakpála hwɛ̀ɛlaa une feuille fine, non épaisse, légère • Dist. +adv"
+154,"gáa bɔ̀ ŋ́ nɔ́u yíli, kɛ́laa gɛ̀ɛ́ léɠe hwèɠɛ̂ɛi",je veux,1.0,62konoshenko.pdf,52.0,"gáa bɔ̀ ŋ́ nɔ́u yíli, kɛ́laa gɛ̀ɛ́ léɠe hwèɠɛ̂ɛi je veux"
+155,"è lèi lí yá pɔ́, kɛ́laa è hwɛ̀ɠɛ","le matin elle est partie à la pêche, mais elle n’a rien rapporté",1.0,62konoshenko.pdf,52.0,"è lèi lí yá pɔ́, kɛ́laa è hwɛ̀ɠɛ le matin elle est partie à la pêche, mais elle n’a rien rapporté"
+156,"Pépèe è lì m ɔ̀ɓílii hìaa màakwɛ́lîi, kɛ́laa è hwɛ̀ɠɛ",mà Pépé est,1.0,62konoshenko.pdf,52.0,"Pépèe è lì m ɔ̀ɓílii hìaa màakwɛ́lîi, kɛ́laa è hwɛ̀ɠɛ mà Pépé est"
+157,àá hwɛ̀ɠɛ́ mɛ̀ni támaa ɓâ,il a échoué dans beaucoup de choses 2) vr échouer,1.0,62konoshenko.pdf,52.0,"àá hwɛ̀ɠɛ́ mɛ̀ni támaa ɓâ il a échoué dans beaucoup de choses 2) vr échouer (à – ɓà, hù)"
+158,é hwɛ̀ɠɛ̂ɛi,tu es pauvre,1.0,62konoshenko.pdf,52.0,é hwɛ̀ɠɛ̂ɛi tu es pauvre • Dist. -subst
+159,gáa hw ɛ́liwòo m ɛ̀ŋzî,j’entends la musique 2 fête,1.0,62konoshenko.pdf,52.0,gáa hw ɛ́liwòo m ɛ̀ŋzî j’entends la musique 2 fête ◘ ~ pú fêter
+160,"ŋé wáli hwɛ̀li yɛ̂, kɛ́laa hwó gɛ̀lí","je t’ai demandé de l’argent, mais tu ne l’as pas fait",1.0,62konoshenko.pdf,52.0,"ŋé wáli hwɛ̀li yɛ̂, kɛ́laa hwó gɛ̀lí je t’ai demandé de l’argent, mais tu ne l’as pas fait ◘ Yálâ ~ (mà) prier Dieu (pour qn)"
+161,ɲɔ̀ŋ́ vìeɛ ká,son état s'est beaucoup amélioré,1.0,62konoshenko.pdf,53.0,"ɲɔ̀ŋ́ vìeɛ ká son état s'est beaucoup amélioré (litt.: cette maladie s’est beaucoup améliorée) • Dist. +tr, +subst, +adv"
+162,yàá gbɔ̀ŋ víeŋ,tu as incliné le bâton,1.0,62konoshenko.pdf,53.0,yàá gbɔ̀ŋ víeŋ tu as incliné le bâton • Syn. hɛ́ŋɛnɛŋ • Dist. +tr
+163,"ŋwàlâai lɔ́ɠɔ tɔ̀ɔ̂i, kɛ́laa vìâain tíi k ɛ̂i","il est laborieux dans le commerce, mais paresseux dans les travaux champêtres",1.0,62konoshenko.pdf,53.0,"ŋwàlâai lɔ́ɠɔ tɔ̀ɔ̂i, kɛ́laa vìâain tíi k ɛ̂i il est laborieux dans le commerce, mais paresseux dans les travaux champêtres • Ant. wála • Dist. +tr, -subst"
+164,mànáŋ àá hwǐɠe,le manioc est bien cuit,1.0,62konoshenko.pdf,53.0,mànáŋ àá hwǐɠe le manioc est bien cuit
+165,vìín àá kpɛ̌ɛ,il est fatigué,1.0,62konoshenko.pdf,53.0,vìín àá kpɛ̌ɛ il est fatigué
+166,gbèlíŋ vílêŋ ɓɛ́i tíi ŋwɛ̀á è hée mɛ̀i mets,un siège là-bas pour que l’étranger puisse s’asseoir,1.0,62konoshenko.pdf,53.0,gbèlíŋ vílêŋ ɓɛ́i tíi ŋwɛ̀á è hée mɛ̀i mets un siège là-bas pour que l’étranger puisse s’asseoir • Syn. yɛ̌ɛ 2 vi suivre (qn – púlû)
+167,ɲàlée káa hwìlîi,le fleuve mousse,0.8625,62konoshenko.pdf,53.0,ɲàlée ↓káa hwìlîi le fleuve mousse
+168,mǐìhwòɠolo ká,voici un sac vide,1.0,62konoshenko.pdf,54.0,"mǐìhwòɠolo ká voici un sac vide • Dist. -adv hwókɛli 1 il faut que (ordre, plus fort que màán ɛ̀ ɛ́ ) [proposition suivante comporte une construction conditionnelle ou subjonctive ]"
+169,hwókɛli yà k ɔ́nɔŋ mîi,tu dois manger,0.9875,62konoshenko.pdf,54.0,hwókɛli yà k ɔ́nɔŋ mîi tu dois manger
+170,hwókɛli yà pà,tu dois venir,0.925,62konoshenko.pdf,54.0,hwókɛli yà pà tu dois venir
+171,hwókɛli è kúlo,il doit sortir,0.925,62konoshenko.pdf,54.0,"hwókɛli è kúlo il doit sortir • Syn. màán ɛ̀ɛ́ 2 de façon que, jusqu’à ce que [la construction irréelle dans la proposition suivante] • Syn. hwɛ́ɛ"
+172,hwólo àá mìhéɠe,le soleil s’est levé,0.8625,62konoshenko.pdf,54.0,hwólo àá mìhéɠe le soleil s’est levé
+173,hwólo àá tɔ̌ɔ,le soleil s’est couché,0.925,62konoshenko.pdf,54.0,hwólo àá tɔ̌ɔ le soleil s’est couché
+174,hwólo káa hɔ̀ɔ̂i,le soleil est en train de cogner 2 jour,1.0,62konoshenko.pdf,54.0,"hwólo káa hɔ̀ɔ̂i le soleil est en train de cogner 2 jour ◘ ~ kélee toujours ◘ ~ tǎ un jour 3 temps , époque"
+175,màníŋaa dìw ɔ́ hwólo ká ɲɛ́i gù káa mù,nous sommes sous le pouvoir malinké,1.0,62konoshenko.pdf,54.0,màníŋaa dìw ɔ́ hwólo ká ɲɛ́i gù káa mù nous sommes sous le pouvoir malinké
+176,káwɔ hwólo káò,c’est votre temps,0.8,62konoshenko.pdf,54.0,káwɔ hwólo káò c’est votre temps (sous-entendu – on verra bien)
+177,é hwòlɔ̂ɔi,tu es maladroit,1.0,62konoshenko.pdf,54.0,é hwòlɔ̂ɔi tu es maladroit
+178,ɲàalee àá hwòlo ɲínɛ ɓâ,le chat a raté la souris,1.0,62konoshenko.pdf,54.0,ɲàalee àá hwòlo ɲínɛ ɓâ le chat a raté la souris
+179,"mɛ̀nií hwà hwólo nú ɓâ, yà ɓáa hǎa","la seule chose qui ne rate pas l’être humain, c’est la mort",1.0,62konoshenko.pdf,54.0,"mɛ̀nií hwà hwólo ↓nú ɓâ, yà ɓáa hǎa la seule chose qui ne rate pas l’être humain, c’est la mort • Dist. -tr"
+180,mɛ̀láa ŋwɔ̀ yɛ̀li hwóloo ŋ défais,la corde du mouton,1.0,62konoshenko.pdf,54.0,mɛ̀láa ŋwɔ̀ yɛ̀li hwóloo ŋ défais la corde du mouton
+181,kú káa lìí hwúlu lɔ̂i,nous allons au marriage,1.0,62konoshenko.pdf,55.0,kú káa lìí hwúlu lɔ̂i nous allons au marriage
+182,"mɔ̀lúŋ ɲɛ́i kú zèɠèí, vùŋɔ́ kɛ́nɛ̂i",le riz que nous avons,1.0,62konoshenko.pdf,55.0,"mɔ̀lúŋ ɲɛ́i kú zèɠèí, vùŋɔ́ kɛ́nɛ̂i le riz que nous avons"
+183,Hɛ́ni àá gbɔ̀luŋ vúŋɔ,Heni a pilé le poisson sec en poudre,1.0,62konoshenko.pdf,55.0,Hɛ́ni àá gbɔ̀luŋ vúŋɔ Heni a pilé le poisson sec en poudre
+184,ŋé nɛ̀ɛnúi ká,voici ma femme,1.0,62konoshenko.pdf,56.0,ŋé nɛ̀ɛnúi ↓ká voici ma femme
+185,gáa Zálikwɛ̀lɛ,je suis à N’zérékoré,1.0,62konoshenko.pdf,56.0,gáa Zálikwɛ̀lɛ je suis à N’zérékoré
+186,é wɛ́li káa mîi,je t’aime,0.9875,62konoshenko.pdf,56.0,é wɛ́li káa mîi je t’aime ◘ ~ mà il y a
+187,kìéŋ gáa,mà il y a du piment dedans,1.0,62konoshenko.pdf,56.0,"kìéŋ ↓gáa mà il y a du piment dedans ◘ ~ pɔ́ vouloir qch, vouloir faire qch"
+188,Pépèe káa m ɔ̀ɓílii nìnɛ pɔ́,Pépé veut une nouvelle voiture,1.0,62konoshenko.pdf,56.0,Pépèe káa m ɔ̀ɓílii nìnɛ pɔ́ Pépé veut une nouvelle voiture
+189,gáa bɔ̀ Hɛ́ni è lí nɔ̀ɠɔ́kpalaŋ ɲá,je veux que Heni aille au marché,1.0,62konoshenko.pdf,56.0,gáa bɔ̀ Hɛ́ni è lí nɔ̀ɠɔ́kpalaŋ ↓ɲá je veux que Heni aille au marché
+190,gáakwɛlaŋ gáa pǒu,j’ai dix ans,0.925,62konoshenko.pdf,57.0,gáakwɛlaŋ ↓gáa pǒu j’ai dix ans
+191,"dà kɛ̀ wúlu téɠe, dǎ gàba dìé gb ɛ́a pìli","mà pour couper un arbre, on le courbe avant de le frapper avec le coupe-coupe",1.0,62konoshenko.pdf,57.0,"dà kɛ̀ wúlu téɠe, dǎ gàba dìé gb ɛ́a pìli mà pour couper un arbre, on le courbe avant de le frapper avec le coupe-coupe"
+192,"gàla túluuŋ, é b ǐli ramasse",les ordures et jette-les,0.9875,62konoshenko.pdf,57.0,"gàla túluuŋ, é b ǐli ramasse les ordures et jette-les"
+193,ŋwɔ́ mɔ̀ɓílii àá k ǎla,ma voiture s’est gâtée,1.0,62konoshenko.pdf,57.0,ŋwɔ́ mɔ̀ɓílii àá k ǎla ma voiture s’est gâtée
+194,ŋàa ŋwɔ́ mɔ̀ɓílii kála,j’ai gâté mon véhicule,1.0,62konoshenko.pdf,57.0,"ŋàa ŋwɔ́ mɔ̀ɓílii ↓kála j’ai gâté mon véhicule • Dist. +tr, -subst"
+195,Hèhee àá ŋwùŋ gɛ́laaŋ,Hehee a rasé les cheveux,1.0,62konoshenko.pdf,57.0,Hèhee àá ŋwùŋ gɛ́laaŋ Hehee a rasé les cheveux
+196,àá nòŋ zée gàláŋ ɲɛ́,il a mis son enfant sur ses épaules,1.0,62konoshenko.pdf,57.0,àá nòŋ zée gàláŋ ↓ɲɛ́ il a mis son enfant sur ses épaules
+197,gálaŋ!ɲɛ́ káa ŋwánaaì,j’ai mal à l’épaule,1.0,62konoshenko.pdf,57.0,gálaŋ!ɲɛ́ káa ŋwánaaì j’ai mal à l’épaule
+198,dàá zùyo tóo kála ŋ zû,on a encerclé l’animal 2 entrave,1.0,62konoshenko.pdf,58.0,dàá zùyo tóo kála ŋ zû on a encerclé l’animal 2 entrave
+199,dàa kálaŋ dóo gɔ̀ɠɔ́ ɓâ,on lui a mis des entraves aux pieds,1.0,62konoshenko.pdf,58.0,dàa kálaŋ dóo gɔ̀ɠɔ́ ɓâ on lui a mis des entraves aux pieds
+200,àá gwɛ̀iyíli kɛ́ lɔ́ kálikali,il a fait un fagot de bois énorme,1.0,62konoshenko.pdf,58.0,àá gwɛ̀iyíli ↓kɛ́ lɔ́ kálikali il a fait un fagot de bois énorme • Syn. gáŋagaŋa
+201,kànalâa parenté,à plaisanterie,0.9,62konoshenko.pdf,58.0,kànalâa parenté à plaisanterie
+202,ŋàa kánaŋ pɛ́lɛ hɔ́wɔŋ nòwai,je me suis coincé entre les maisons,1.0,62konoshenko.pdf,58.0,ŋàa kánaŋ pɛ́lɛ hɔ́wɔŋ nòwai je me suis coincé entre les maisons
+203,yàa gánaŋ yɛ́ ŋé wáli t ɛ̀ɠɛ é p ɔ́,tu m'as obligé de te donner de l’argent,1.0,62konoshenko.pdf,58.0,"yàa gánaŋ yɛ́ ŋé wáli t ɛ̀ɠɛ é p ɔ́ tu m'as obligé de te donner de l’argent • Syn. kpáa ŋ 2 vi se coller, adhérer (à – ɓà, fortement, au moyen d’une substance comme une colle, plus fortement que láŋaŋ) • Syn. láŋaŋ • Dist. +tr"
+204,lìiɲɛŋwánâ àá gɛ̀ Máamɛɛ àa lí àá hèe gbɔ̀ɔkpɔ́ɔ káŋ jù,la colère a fait que Maamee est allée s’isoler,1.0,62konoshenko.pdf,58.0,lìiɲɛŋwánâ àá gɛ̀ Máamɛɛ àa lí àá hèe gbɔ̀ɔkpɔ́ɔ káŋ jù la colère a fait que Maamee est allée s’isoler
+205,dàá dì kée ɓóŋ,ils se sont blessés l’un l’autre,1.0,62konoshenko.pdf,58.0,dàá dì kée ↓ɓóŋ ils se sont blessés l’un l’autre
+206,nú kélee káa làa tout,le monde est là-bas,1.0,62konoshenko.pdf,59.0,nú kélee káa làa tout le monde est là-bas
+207,ŋàa ɲéi bɛ̀lɛ́ŋ gěle,j’ai nettoyé ma maison,1.0,62konoshenko.pdf,59.0,ŋàa ɲéi bɛ̀lɛ́ŋ gěle j’ai nettoyé ma maison
+208,àa géleeŋ,il m'a dévoilé,0.8,62konoshenko.pdf,59.0,àa géleeŋ (yɛ̂) il m'a dévoilé (devant toi)
+209,é yée híe g ɔ́lɔ ɓà gɛ́ kêŋ caresse-moi,pour que je m’excite,1.0,62konoshenko.pdf,59.0,é yée híe g ɔ́lɔ ɓà gɛ́ kêŋ caresse-moi pour que je m’excite • Dist. +tr
+210,yàí dà kɛ́,"mà cotonnade c’est ce qu’on appelle ""cotonnade""",1.0,62konoshenko.pdf,59.0,"yàí dà kɛ́ mà cotonnade c’est ce qu’on appelle ""cotonnade"""
+211,élɛɛ nìíɓai tíi è nɛ̌ kɛ̀â,il montre cet amour maintenant,1.0,62konoshenko.pdf,60.0,élɛɛ nìíɓai ↓tíi è nɛ̌ kɛ̀â il montre cet amour maintenant
+212,náŋ gɛ̀áaìn,mon père est sévère,1.0,62konoshenko.pdf,60.0,"náŋ gɛ̀áaìn mon père est sévère • Dist. +tr, -subst"
+213,"yà lì tɔ̀ɠɔ péle, é zò ŋ́ kɛ̀ɓɛyée mɛ̌i","si tu vas tout droit, tu le rattraperas par la gauche",1.0,62konoshenko.pdf,60.0,"yà lì tɔ̀ɠɔ péle, é zò ŋ́ kɛ̀ɓɛyée mɛ̌i si tu vas tout droit, tu le rattraperas par la gauche"
+214,"kɛ̀ɓɛyée mɛ̀i púlu nùaa, kà t ɛ̀ɛ́ tɔ̌ɠɔ ceux qui","sont à gauche, passez devant",1.0,62konoshenko.pdf,60.0,"kɛ̀ɓɛyée mɛ̀i púlu nùaa, kà t ɛ̀ɛ́ tɔ̌ɠɔ ceux qui sont à gauche, passez devant"
+215,kɛ́hwii é pá,viens vite,0.925,62konoshenko.pdf,61.0,kɛ́hwii é pá viens vite
+216,lɔ̀ɔ́ àá gɛ̀lɛ̂,le vin l’a soûlé,1.0,62konoshenko.pdf,61.0,lɔ̀ɔ́ àá gɛ̀lɛ̂ le vin l’a soûlé
+217,ɲǎ àa k ɛ́nɛ,l’eau est devenue abondante,1.0,62konoshenko.pdf,61.0,"ɲǎ àa k ɛ́nɛ l’eau est devenue abondante • Syn. táma • Dist. +tr, +subst?"
+218,kwíikwelenɛ̀a dǎ dì ló ŋnii pòmo d ǐ kèŋe ɓâ,les femmes blanches portent leurs enfants sur la poitrine,1.0,62konoshenko.pdf,61.0,kwíikwelenɛ̀a dǎ dì ló ŋnii pòmo d ǐ kèŋe ɓâ les femmes blanches portent leurs enfants sur la poitrine
+219,"é kɛ́tii lí? èe, gɛ́tii lí","c’est ton oeuvre? oui, c’est mon œuvre",1.0,62konoshenko.pdf,61.0,"é kɛ́tii ↓lí? èe, gɛ́tii ↓lí c’est ton oeuvre? oui, c’est mon œuvre"
+220,gàa kíe làánì,il est peut-être couché,1.0,62konoshenko.pdf,61.0,gàa kíe làánì il est peut-être couché
+221,é ná ŋ gáa làání ? kíeò,ton papa est couché ? peut-être,1.0,62konoshenko.pdf,61.0,é ná ŋ ↓gáa làání ? kíeò ton papa est couché ? peut-être
+222,kíle yɛ̀li lí ? ça,fait combien de kilos ? 2 kilomètre,1.0,62konoshenko.pdf,62.0,kíle yɛ̀li lí ? ça fait combien de kilos ? 2 kilomètre
+223,nɛ̀ɛnú àa kíle yɛ̀ lí ǹáŋnì pɔ́ɔli,la femme s’est enfuie chez ses parents,1.0,62konoshenko.pdf,62.0,nɛ̀ɛnú àa kíle yɛ̀ lí ǹáŋnì pɔ́ɔli la femme s’est enfuie chez ses parents
+224,pá kílê !,viens tout de suite 2 il y a longtemps,1.0,62konoshenko.pdf,62.0,pá kílê ! viens tout de suite 2 il y a longtemps
+225,è kìléŋ bìli kwàla ɓâ,il a tiré à l’arc sur le singe,1.0,62konoshenko.pdf,62.0,è kìléŋ bìli kwàla ɓâ il a tiré à l’arc sur le singe
+226,ɲéi gwèlíi kíli káa ɲá,je me souviens de ma famille,1.0,62konoshenko.pdf,62.0,"ɲéi gwèlíi ↓kíli káa ɲá je me souviens de ma famille ◊ dì kíli káa zù ils le savent, ils sont au courant de ça [ proposition suivante est intr oduite par le marqueur quotatif] ◘ ŋ̀~ ɲɛ́ hìě penser (à – ɓà) ◘ ŋ̀~ tɔ̀ɔ̌ avoir confiance (en – ɓà)"
+227,"yɛ́ ɓé, kpìlá kìlíɠìliŋjì nɔ̀i ɓâ toi,",arrête de te rouler par terre,1.0,62konoshenko.pdf,62.0,"yɛ́ ɓé, kpìlá kìlíɠìliŋjì nɔ̀i ɓâ toi, arrête de te rouler par terre • Dist. +tr"
+228,pá é gwìí kòlo m ɛ̌ɛ,"viens, mange un peu de banane 2) vt donner insuffisament",1.0,62konoshenko.pdf,63.0,"pá é gwìí kòlo m ɛ̌ɛ viens, mange un peu de banane 2) vt donner insuffisament (moins qu’attendu)"
+229,yàa ŋwɔ́ɔ ɓái kólo,tu m'as servi une petite portion de riz,1.0,62konoshenko.pdf,63.0,"yàa ŋwɔ́ɔ ɓái kólo tu m'as servi une petite portion de riz • Dist. +tr, +subst"
+230,bɛ̀lɛ́kɔ̀lɛ̀ ɲɛ́ kóloo ŋaaì,la terrasse de la maison est étroite,1.0,62konoshenko.pdf,63.0,bɛ̀lɛ́kɔ̀lɛ̀ ɲɛ́ kóloo ŋaaì la terrasse de la maison est étroite
+231,é yéi ɲɛ́ kólooŋaaì,ta main est étroite,1.0,62konoshenko.pdf,63.0,é yéi ɲɛ́ kólooŋaaì ta main (sa surface) est étroite
+232,ŋàa mɛ́lamù kólooŋ kpɔ̀ŋ jû,j’ai humilié mon ami devant le monde,1.0,62konoshenko.pdf,63.0,ŋàa mɛ́lamù kólooŋ kpɔ̀ŋ jû j’ai humilié mon ami devant le monde
+233,ŋàá mɔ̀nuŋ́ gòlôoŋ,j’ai égrené le riz,1.0,62konoshenko.pdf,63.0,ŋàá mɔ̀nuŋ́ gòlôoŋ j’ai égrené le riz
+234,Ɲàákwɛì kwèí nɛ̀ɛ̂i nòŋ bɔ́ Nyaakwɛi,est content de son fils,1.0,62konoshenko.pdf,63.0,Ɲàákwɛì kwèí nɛ̀ɛ̂i nòŋ bɔ́ Nyaakwɛi est content de son fils
+235,ŋwɛ̌ni káa kòóŋzì,l’oiseau est en train de voler,1.0,62konoshenko.pdf,64.0,ŋwɛ̌ni káa kòóŋzì l’oiseau est en train de voler
+236,ŋàa háli kɔ́,j’ai adoré le gri-gri,1.0,62konoshenko.pdf,64.0,ŋàa háli kɔ́ j’ai adoré le gri-gri
+237,è gɔ̀ɠɔ́ tɔ́ɔ yɛ̀ hɛ́ɓɛ lònoŋ,elle a commencé à lire des livres,1.0,62konoshenko.pdf,64.0,è gɔ̀ɠɔ́ tɔ́ɔ yɛ̀ hɛ́ɓɛ lònoŋ elle a commencé à lire des livres
+238,gɔ̀lɔ́i àá pǒno,il est guéri,1.0,62konoshenko.pdf,64.0,gɔ̀lɔ́i àá pǒno il est guéri
+239,é yée híe gɔ́lɔ ɓà caresse,mon corps avec ta main,1.0,62konoshenko.pdf,64.0,é yée híe gɔ́lɔ ɓà caresse mon corps avec ta main ◘ kɔ̌lɔ ɓó enlever la peau 2 chaussure ◘ kɔ̌lɔ lɔ́ (gwɛ̀án) mettre des chaussures ◘ kɔ̌lɔ kǔlo (gwɛ̀án) se déchausser
+240,vé g ɛ̀i kp ɔ́ kɔ́lɔkɔlɔ,je refuse catégoriquement de le faire,1.0,62konoshenko.pdf,64.0,vé g ɛ̀i kp ɔ́ kɔ́lɔkɔlɔ je refuse catégoriquement de le faire • Syn. fɛ́sɛfɛsɛ
+241,kwà dìení kú kú kéeni kɔ́lɔŋ,nous nous sommes connus avec eux,1.0,62konoshenko.pdf,64.0,kwà dìení kú kú kéeni kɔ́lɔŋ nous nous sommes connus avec eux
+242,ŋàa gɔ́lɔɔŋji láa ŋwɔ́ɔ ɓɛ́laa ɓâ,j’ai marqué mon mouton,1.0,62konoshenko.pdf,64.0,ŋàa gɔ́lɔɔŋji ↓láa ŋwɔ́ɔ ɓɛ́laa ɓâ j’ai marqué mon mouton
+243,ŋàa wúlo kɔ́mɔ,j’ai sucé de l’huile,1.0,62konoshenko.pdf,65.0,ŋàa wúlo kɔ́mɔ j’ai sucé de l’huile
+244,pá gù kɔ́nɔŋ míi,viens manger,0.9875,62konoshenko.pdf,65.0,pá gù kɔ́nɔŋ míi viens manger
+245,ǹókòlo káa kɔ̀ŋɔ̂i,l’enfant est en train de se débattre,1.0,62konoshenko.pdf,65.0,ǹókòlo káa kɔ̀ŋɔ̂i l’enfant est en train de se débattre
+246,ŋé zèɠe gɔ́ŋɔŋ zû,je l’ai apporté dans les mains,1.0,62konoshenko.pdf,65.0,ŋé zèɠe gɔ́ŋɔŋ zû je l’ai apporté dans les mains
+247,gáa hèɠe kɔ̀ɔ́ŋzì gèé ɓà,je suis en train de comparer les habits,1.0,62konoshenko.pdf,65.0,gáa hèɠe kɔ̀ɔ́ŋzì gèé ɓà je suis en train de comparer les habits
+248,Hèhee àá kùló bɛ̀lɛ̂ŋ,Hehee est sorti de la maison 2) vt faire sortir,1.0,62konoshenko.pdf,66.0,Hèhee àá kùló bɛ̀lɛ̂ŋ Hehee est sorti de la maison 2) vt faire sortir
+249,àá ŋwɔ̀ nìŋɛ ɲíni yá kǔlo,elle a trait sa vache,1.0,62konoshenko.pdf,66.0,"àá ŋwɔ̀ nìŋɛ ɲíni yá kǔlo elle a trait sa vache ◊ dà kúlo mà ! baisse le prix ! 2 vt enlever (habits, chaussures) 3 vi ressembler (qn – ɓà) 4 vi trouver par hasard (qn, qch – ɓà)"
+250,ŋàá kùlo wáli ɓà,j’ai trouvé de l’argent par hasard,1.0,62konoshenko.pdf,66.0,ŋàá kùlo wáli ɓà j’ai trouvé de l’argent par hasard
+251,kúnaŋ vé náŋnì dìwɔ́ kwéli ɓâ,la concession de mes pères n’a pas de clôture,1.0,62konoshenko.pdf,66.0,kúnaŋ vé náŋnì dìwɔ́ kwéli ɓâ la concession de mes pères n’a pas de clôture
+252,èsánskùŋ gáa ɲéeɠaa dìê,mes mains sentent l’essence,1.0,62konoshenko.pdf,66.0,èsánskùŋ gáa ɲéeɠaa dìê mes mains sentent l’essence
+253,ɲɛ̀nɛ́ɛmɛni àá g ɛ̀ ŋàá k ǔɔn l e s circonstances,de la vie ont fait que je ne partage plus 2) vt ne pas partager avec quelqu’un,1.0,62konoshenko.pdf,67.0,ɲɛ̀nɛ́ɛmɛni àá g ɛ̀ ŋàá k ǔɔn l e s circonstances de la vie ont fait que je ne partage plus 2) vt ne pas partager avec quelqu’un (qch – à )
+254,yèle káa kùuyɔɔ,le ciel est sombre 2 être malade,1.0,62konoshenko.pdf,67.0,yèle káa kùuyɔɔ le ciel est sombre 2 être malade
+255,dɛ̀ɛ́ àá t ɔ̀ɔ́ kùuy ɔɔ,le poulet a montré les signes de la maladie,1.0,62konoshenko.pdf,67.0,"dɛ̀ɛ́ àá t ɔ̀ɔ́ kùuy ɔɔ le poulet a montré les signes de la maladie • Dist. -dyn, +subst, +adv"
+256,yɛ́ɛ ɓé é gàai kpàa yá ?,tu vois une rivière ou une montagne ?,1.0,62konoshenko.pdf,67.0,yɛ́ɛ ɓé é gàai kpàa yá ? tu vois une rivière ou une montagne ? • Syn. ɓàa
+257,gbáaŋâai ŋé zè ɠeí ɲɛ́i yá,je suis obligé d’acheter cet habit,1.0,62konoshenko.pdf,67.0,gbáaŋâai ŋé zè ɠeí ɲɛ́i yá je suis obligé d’acheter cet habit
+258,ŋàa kpáaŋ é yêi,je me sens obligé envers toi,0.9875,62konoshenko.pdf,67.0,ŋàa kpáaŋ é yêi je me sens obligé envers toi • Syn. kánaŋ 2 vi être gêné
+259,Paul kpáaŋâai gbùómɛni ɓà,Paul se sent gêné à cause de sa petite taille,1.0,62konoshenko.pdf,67.0,Paul kpáaŋâai gbùómɛni ɓà Paul se sent gêné à cause de sa petite taille
+260,nɛ̀lɛ́ɛ kpɔ́ kpáaŋ,c’est très bon,1.0,62konoshenko.pdf,67.0,nɛ̀lɛ́ɛ kpɔ́ kpáaŋ c’est très bon
+261,Yála màáhèɠɛɛi kpɔ́ kpáaŋ,Dieu est très saint,1.0,62konoshenko.pdf,67.0,Yála màáhèɠɛɛi kpɔ́ kpáaŋ Dieu est très saint
+262,ŋwùlúi ɲɛ́i kpàgbalaŋaai,cet arbre est raide,1.0,62konoshenko.pdf,68.0,"ŋwùlúi ɲɛ́i kpàgbalaŋaai cet arbre est raide • Dist. hybride, +adv"
+263,gáa dǐ kpàɠálà kâai,je les comprends,1.0,62konoshenko.pdf,68.0,gáa dǐ kpàɠálà kâai je les comprends ◘ ŋ̀~ káa mà y ɛ̀... savoir que...
+264,gbàɠálà káa máa gɛ́ àa pá,je sais qu’il est venu,1.0,62konoshenko.pdf,68.0,gbàɠálà káa máa ↓gɛ́ àa pá je sais qu’il est venu
+265,"kwɛ́lɛ káa pâi, gáa kpɛ̀líŋjì","il fait froid, je tremble",1.0,62konoshenko.pdf,69.0,"kwɛ́lɛ káa pâi, gáa kpɛ̀líŋjì il fait froid, je tremble • Dist. +tr"
+266,è nɛ̀ŋɛ́ŋ mù kpáni,il a fait un bruit de désapprobation sous le menton,1.0,62konoshenko.pdf,69.0,è nɛ̀ŋɛ́ŋ mù kpáni il a fait un bruit de désapprobation sous le menton
+267,kpìla gbéɠèléŋzì,arrête de me pincer,1.0,62konoshenko.pdf,69.0,kpìla gbéɠèléŋzì arrête de me pincer
+268,zàlí àa kpéɠi,le médicament a été efficace,1.0,62konoshenko.pdf,69.0,"zàlí àa kpéɠi le médicament a été efficace • Dist. -tr, -subst"
+269,gwìí káa pái tínaa kɛ́i,à gbèlee la banane ne sera pas encore mûre demain,1.0,62konoshenko.pdf,70.0,gwìí ↓káa pái ↓tínaa kɛ́i à gbèlee la banane ne sera pas encore mûre demain • Ant. kpɔ̌lu • Dist. -adv
+270,kú káa l ɔ̀ɔ́ kpèlêi,nous sommes en train de boire du vin de palme,1.0,62konoshenko.pdf,70.0,"kú káa l ɔ̀ɔ́ kpèlêi nous sommes en train de boire du vin de palme ◘ mànáŋgelê ~ manger la pâte de manioc ◊ ŋwóo àá kp ěle j’ai perdu ma voix 2) vr boire, se désaltérer"
+271,gɛ́ ŋé gbéle,"je veux boire, j’ai soif",1.0,62konoshenko.pdf,70.0,"gɛ́ ↓ŋé gbéle je veux boire, j’ai soif"
+272,ŋwàlí kpèli ká tíi,voici le reste de l’argent,1.0,62konoshenko.pdf,70.0,ŋwàlí kpèli ká tíi voici le reste de l’argent ◘ nú ~ certaine personne
+273,"nú kpéliɠaa káa ɓɛ́, dǐwɛ̀í ŋwɛ̀í dì lɛ́ɛ kpɔ́ kpòŋ","mâ il y a certains ici, ils sont restés vraiment parmi les derniers",1.0,62konoshenko.pdf,70.0,"nú kpéliɠaa káa ɓɛ́, dǐwɛ̀í ŋwɛ̀í dì lɛ́ɛ kpɔ́ kpòŋ mâ il y a certains ici, ils sont restés vraiment parmi les derniers (par exemple, après un examen, on le dit devant les élèves)"
+274,hèé gbèlíŋ mɛ̌i assieds-toi sur,la chaise,0.9875,62konoshenko.pdf,70.0,hèé gbèlíŋ mɛ̌i assieds-toi sur la chaise
+275,hèé gbèlíŋ jù assieds-toi,dans un fauteil,1.0,62konoshenko.pdf,70.0,hèé gbèlíŋ jù assieds-toi dans un fauteil
+276,ŋàá tòu kpɛ́ŋɛŋ,j’ai vanné la poudre sèche du manioc,1.0,62konoshenko.pdf,70.0,ŋàá tòu kpɛ́ŋɛŋ j’ai vanné la poudre sèche du manioc
+277,gàá mɔ̀núŋ gbéŋeŋzî,elle est en train de trier le riz en secouant,1.0,62konoshenko.pdf,70.0,gàá mɔ̀núŋ gbéŋeŋzî elle est en train de trier le riz en secouant ◘ ŋwǔŋ ~ secouer la tête (pour refuser)
+278,dìikpéi kpɔ́ kpétele,il est tout petit,1.0,62konoshenko.pdf,71.0,dìikpéi kpɔ́ kpétele il est tout petit
+279,àá kpɛ̀áŋ bèlêi,il a barré la route 2) vt barrer,1.0,62konoshenko.pdf,71.0,àá kpɛ̀áŋ bèlêi il a barré la route (avec son corps) 2) vt barrer (avec qch)
+280,àa wúlu kpɛ̀áŋ bèlêi,il a barré la route avec du bois,1.0,62konoshenko.pdf,71.0,"àa wúlu kpɛ̀áŋ bèlêi il a barré la route avec du bois (branche, tronc etc.)"
+281,ŋàá kpɛ̌ɛ,j’ai fini,0.925,62konoshenko.pdf,71.0,"ŋàá kpɛ̌ɛ j’ai fini ◊ víin àá kpɛ̌ɛ je suis fatigué 2) vi finir [de faire qch – à, verbe suivant au gérondif ]"
+282,kpɛ̀ɛ́n káa,mà il a une grave maladie,1.0,62konoshenko.pdf,71.0,kpɛ̀ɛ́n ↓káa mà il a une grave maladie
+283,kpɛ́ɛn káa ɲìŋ,mâ il a du tartre sur ses dents 2 rouille,1.0,62konoshenko.pdf,71.0,kpɛ́ɛn káa ɲìŋ mâ il a du tartre sur ses dents 2 rouille
+284,kpɛ́ɛn káa mòwá ɓâ,il y a de la rouille sur le couteau,1.0,62konoshenko.pdf,71.0,kpɛ́ɛn káa mòwá ɓâ il y a de la rouille sur le couteau
+285,kpìla hwáa ɓâ,arrête la bagarre,1.0,62konoshenko.pdf,71.0,kpìla hwáa ɓâ arrête la bagarre
+286,àá kpɛ̀la wɔ́lɔɔ ɓâ,elle a cessé de pleurer,1.0,62konoshenko.pdf,71.0,àá kpɛ̀la wɔ́lɔɔ ɓâ elle a cessé de pleurer
+287,àá kpɛ̀la wɔ́lɔ̂i,elle a cessé de pleurer,1.0,62konoshenko.pdf,71.0,àá kpɛ̀la wɔ́lɔ̂i elle a cessé de pleurer
+288,Pépèe kwèi káa gbìláaŋzî,Pépé a mal au ventre,1.0,62konoshenko.pdf,71.0,Pépèe kwèi káa gbìláaŋzî Pépé a mal au ventre
+289,é kpɛ̀lɛ́ hèeáì,tu as une barbe,1.0,62konoshenko.pdf,72.0,é kpɛ̀lɛ́ hèeáì tu as une barbe
+290,mɔ̀ɓílii àá zùyó kpɛ̀lɛɠɛ́lɛ̂ŋ,la voiture a écrasé l’animal,1.0,62konoshenko.pdf,72.0,mɔ̀ɓílii àá zùyó kpɛ̀lɛɠɛ́lɛ̂ŋ la voiture a écrasé l’animal
+291,é káa kpɛ́li kɛ̂i,ce que tu fais c’est sans valeur,1.0,62konoshenko.pdf,72.0,é káa kpɛ́li kɛ̂i ce que tu fais c’est sans valeur
+292,é káa kpɛ́li kɛ́lɛ̂i,ton effort est vain,1.0,62konoshenko.pdf,72.0,é káa kpɛ́li kɛ́lɛ̂i ton effort est vain
+293,àa kɛ́ kpɛ́li,il est devenu zéro,1.0,62konoshenko.pdf,72.0,"àa kɛ́ kpɛ́li il est devenu zéro ◘ ~ tǒo mà mettre qn en quarantaine, isoler (pour un criminel qui a commis un meurtre, un inceste ou un viol)"
+294,gàa kpɛ́lîi,il est en train de faire un travail inutile,1.0,62konoshenko.pdf,72.0,"gàa kpɛ́lîi il est en train de faire un travail inutile • Dist. -tr, +subst"
+295,"nú kélee káa ɓɛ́, gùdíɠí yàa kpɛ́li gàa ɓɛ́ tout","le monde est ici, le chef lui aussi est ici",1.0,62konoshenko.pdf,72.0,"nú kélee káa ɓɛ́, gùdíɠí yàa kpɛ́li gàa ɓɛ́ tout le monde est ici, le chef lui aussi est ici"
+296,gbùnɔ́ŋ àa k ɛ́ kpìi,son ventre est devenu gros,1.0,62konoshenko.pdf,73.0,gbùnɔ́ŋ àa k ɛ́ kpìi son ventre est devenu gros (il est rassasié)
+297,nàa àá kpǐli,l’espace est devenu herbeux,1.0,62konoshenko.pdf,73.0,nàa àá kpǐli l’espace est devenu herbeux
+298,mɛ̀ní h ǔ àa kpíni,le problème est devenu difficile,1.0,62konoshenko.pdf,73.0,"mɛ̀ní h ǔ àa kpíni le problème est devenu difficile • Dist. +tr, +subst"
+299,è tòɠolé hèɠe yàa kpínîi,elle a pris la kola elle-même,1.0,62konoshenko.pdf,73.0,è tòɠolé hèɠe yàa kpínîi elle a pris la kola elle-même
+300,ŋàa Mária kpìŋɛ,j’ai porté Maria,1.0,62konoshenko.pdf,73.0,ŋàa Mária kpìŋɛ j’ai porté Maria
+301,bìdón jòŋáai kpɔ́ kpíŋkpiŋ,le bidon est devenu très gonflé,1.0,62konoshenko.pdf,73.0,bìdón jòŋáai ↓kpɔ́ kpíŋkpiŋ le bidon est devenu très gonflé
+302,gáa lìí gbôi,je vais chier,1.0,62konoshenko.pdf,74.0,gáa lìí gbôi je vais chier
+303,tóukpolâaŋ noix,de palme dont la peau a été enlevée,1.0,62konoshenko.pdf,74.0,"tóukpolâaŋ noix de palme dont la peau a été enlevée • Dist. +tr, +subst"
+304,gbɔ̀lɔ́ɔŋ gwɛ́âai,il est de grande taille,1.0,62konoshenko.pdf,74.0,gbɔ̀lɔ́ɔŋ ↓gwɛ́âai il est de grande taille
+305,gbɔ̀lɔ́ɔŋ zù kwɛ́âai,il est long,1.0,62konoshenko.pdf,74.0,gbɔ̀lɔ́ɔŋ zù kwɛ́âai il est long
+306,dàá ŋwùlú kpòlôo ŋ,ils ont arraché un arbre 2) vi s’arracher,1.0,62konoshenko.pdf,74.0,dàá ŋwùlú kpòlôo ŋ ils ont arraché un arbre 2) vi s’arracher
+307,dàá bɛ̀lɛ́ mǔ kpòlôoŋ,ils ont vidé la maison,1.0,62konoshenko.pdf,74.0,dàá bɛ̀lɛ́ mǔ kpòlôoŋ ils ont vidé la maison
+308,núkpolôoŋ quelqu’un qui,"est sans valeur, une personne vide",1.0,62konoshenko.pdf,74.0,"núkpolôoŋ quelqu’un qui est sans valeur, une personne vide"
+309,bɛ̀lɛ́ àá gbòlóoŋ gɛ́,la maison est tombée en ruine,1.0,62konoshenko.pdf,74.0,"bɛ̀lɛ́ àá gbòlóoŋ gɛ́ la maison est tombée en ruine ◘ ~ ɓó vider • Dist. +tr, +subst"
+310,kpìtálikpòŋ jù,le fond de la bouteille,1.0,62konoshenko.pdf,74.0,kpìtálikpòŋ jù le fond de la bouteille
+311,yàlówakpòŋ jù,le fond du puits,0.9625,62konoshenko.pdf,74.0,yàlówakpòŋ jù le fond du puits
+312,yèlekpóŋ jù,le fond du ciel,0.9625,62konoshenko.pdf,74.0,yèlekpóŋ jù le fond du ciel
+313,gáa é kpóyɛli púi é yéi ɲɛ́ kpɔ́lɔ yíihû,je vais verser tes intestins dans tes mains tout de suite,1.0,62konoshenko.pdf,75.0,gáa é kpóyɛli ↓púi ↓é yéi ɲɛ́ kpɔ́lɔ yíihû je vais verser tes intestins dans tes mains tout de suite
+314,gɛ̀nɛ́i kpɔ́ kɛ́nɛ,c’est très grand,1.0,62konoshenko.pdf,75.0,gɛ̀nɛ́i ↓kpɔ́ kɛ́nɛ c’est très grand
+315,ŋé gbɔ́ɠɔ mɔ́ɓili yà,j’ai acheté ma propre voiture,1.0,62konoshenko.pdf,75.0,ŋé gbɔ́ɠɔ mɔ́ɓili yà j’ai acheté ma propre voiture
+316,kpɛ̀lɛɛwoo kpɔ̀kpɔɔ,la vraie langue kpele,0.925,62konoshenko.pdf,75.0,"kpɛ̀lɛɛwoo kpɔ̀kpɔɔ la vraie langue kpele (riche, sans mots empruntés)"
+317,núɲaamàa kpɔ́kpɔ̀ɔ ká tíi,c’est vraiment un homme de valeur,1.0,62konoshenko.pdf,75.0,núɲaamàa kpɔ́kpɔ̀ɔ ká tíi c’est vraiment un homme de valeur • Dist. -adv • Syn. lèelee
+318,mɛ̀lɛ́ àá kp ɔ̌lɔ,l’igname a envahi le terrain,1.0,62konoshenko.pdf,75.0,mɛ̀lɛ́ àá kp ɔ̌lɔ l’igname a envahi le terrain
+319,gwíi kp ɔ̀lu,la banane mûre,0.8,62konoshenko.pdf,75.0,"gwíi kp ɔ̀lu la banane mûre • Ant. kpèlee, tála • Dist. -tr 3 vi être difficile, être pénible 4 vi être sale, +subst"
+320,mɛ̀ní kpɔ̀naa,"un problème qui fait mal, par exemple une maladie, un événement ou une nouvelle triste",1.0,62konoshenko.pdf,75.0,"mɛ̀ní kpɔ̀naa un problème qui fait mal, par exemple une maladie, un événement ou une nouvelle triste"
+321,gɔ́lɔ kpɔ̀naâi mîi,"j’ai mal au corps, j’ai des courbatures",1.0,62konoshenko.pdf,75.0,"gɔ́lɔ kpɔ̀naâi mîi j’ai mal au corps, j’ai des courbatures • Dist. +tr, +subst"
+322,núkpɔŋ gáa ɓɛ́,il y a du monde ici,1.0,62konoshenko.pdf,76.0,núkpɔŋ ↓gáa ɓɛ́ il y a du monde ici
+323,ŋàá nùá kpɔ̀ŋ dì kée ɓà,j’ai réuni les gens,1.0,62konoshenko.pdf,76.0,ŋàá nùá kpɔ̀ŋ dì kée ɓà j’ai réuni les gens
+324,ŋàá kpɔ̀ŋ́,mà je l’ai aidé,1.0,62konoshenko.pdf,76.0,ŋàá kpɔ̀ŋ́ mà je l’ai aidé
+325,gbùɠuluhaɠa màánɛ̀ɛ́ vàŋa tɔ́ɠɔ,le vieux grenier doit être protégé contre le vent,1.0,62konoshenko.pdf,76.0,"gbùɠuluhaɠa màánɛ̀ɛ́ vàŋa tɔ́ɠɔ le vieux grenier doit être protégé contre le vent (proverbe : il est bon de prévenir, il est bien de protéger et de se protéger contre les problèmes)"
+326,gbùlóŋ vé gɛ̀i hwò tɛ́ɠɛ,il y a un nœud qui l’empêche de passer dans le trou,1.0,62konoshenko.pdf,77.0,gbùlóŋ vé gɛ̀i hwò tɛ́ɠɛ il y a un nœud qui l’empêche de passer dans le trou
+327,ŋàá ɓòlu kpúloŋ wúlu ɓâ,j’ai attaché une chèvre à un arbre,1.0,62konoshenko.pdf,77.0,ŋàá ɓòlu kpúloŋ ↓wúlu ɓâ j’ai attaché une chèvre à un arbre
+328,lóŋgbulu káa ɲéi kɛ́nɛ,j ’ a i beaucoup d’enfants,1.0,62konoshenko.pdf,77.0,lóŋgbulu ↓káa ɲéi ↓kɛ́nɛ j ’ a i beaucoup d’enfants
+329,gàa léi gbùn ɔ́ŋ jù k ɛ́nɛi ɲɛ́i r e g,a r d e c o m m e s o n estomac est large,1.0,62konoshenko.pdf,77.0,"gàa léi gbùn ɔ́ŋ jù k ɛ́nɛi ɲɛ́i r e g a r d e c o m m e s o n estomac est large (c’est un gourmand, il mange trop)"
+330,mɔ̀núŋ àá kpû ŋ,le riz a germé,1.0,62konoshenko.pdf,77.0,"mɔ̀núŋ àá kpû ŋ le riz a germé • Syn. ɓɔ̂ŋ, tìlîiŋ"
+331,àá b ɛ̀ɛláa kpúlu kp ɔ́ kpúŋkpuŋ,il a fermé la porte hermétiquement,1.0,62konoshenko.pdf,77.0,àá b ɛ̀ɛláa kpúlu kp ɔ́ kpúŋkpuŋ il a fermé la porte hermétiquement
+332,àá gèlée míi kpɔ́ kpúŋkpuŋ,il a tout,1.0,62konoshenko.pdf,77.0,àá gèlée míi kpɔ́ kpúŋkpuŋ il a tout
+333,wúlukpuô petit tronc,"d’arbre court, un morceau de bois",1.0,62konoshenko.pdf,77.0,"wúlukpuô petit tronc d’arbre court, un morceau de bois • Dist. +tr, +subst"
+334,ɲǎ àa k ɛ́ kpùtukputu,l’eau est devenue trouble,1.0,62konoshenko.pdf,77.0,"ɲǎ àa k ɛ́ kpùtukputu l’eau est devenue trouble • Dist. -dyn, +subst, +adv • Syn. lǔnu"
+335,àá ŋwùlúkpuoi ɲɛ́i tée,à gbùtulu il a coupé ce morceau de bois en gros morceaux,1.0,62konoshenko.pdf,77.0,àá ŋwùlúkpuoi ↓ɲɛ́i tée à gbùtulu il a coupé ce morceau de bois en gros morceaux
+336,àá ŋwùlú hùtée,à gbùtulukputulu il a coupé l’arbre en gros morceaux,1.0,62konoshenko.pdf,77.0,àá ŋwùlú hùtée à gbùtulukputulu il a coupé l’arbre en gros morceaux
+337,wúlu kwéaa ká,c’est un grand arbre,1.0,62konoshenko.pdf,78.0,wúlu kwéaa ↓ká c’est un grand arbre
+338,kwɛ́lɛ káa pái mîi,j’ai froid,0.9875,62konoshenko.pdf,78.0,kwɛ́lɛ káa pái ↓mîi j’ai froid
+339,kwɛ́lɛ ɲɔ̂ŋ gáa Pépèe ɓà,Pépé a la fièvre,1.0,62konoshenko.pdf,78.0,kwɛ́lɛ ɲɔ̂ŋ gáa Pépèe ɓà Pépé a la fièvre
+340,kwɛ́laŋ bòu ɓé ɲêi,j’ai dix ans,0.925,62konoshenko.pdf,79.0,kwɛ́laŋ bòu ɓé ɲêi j’ai dix ans
+341,kwɛ̀laŋmó lí,c’est une promesse,1.0,62konoshenko.pdf,79.0,kwɛ̀laŋmó ↓lí c’est une promesse
+342,àá hèɠe kwɛ́lɛ mâa,il m'a offert un habit,1.0,62konoshenko.pdf,79.0,àá hèɠe kwɛ́lɛ mâa il m'a offert un habit
+343,hálinamu àa kwɛ́lɛɛŋ,un féticheur a disparu,1.0,62konoshenko.pdf,79.0,hálinamu àa kwɛ́lɛɛŋ un féticheur a disparu
+344,é kwɛ́lɛɛŋaaì,tu fais des choses mystiques,1.0,62konoshenko.pdf,79.0,é kwɛ́lɛɛŋaaì tu fais des choses mystiques
+345,é kwɛ́liŋ gáa tíi,c’est ton héritage,1.0,62konoshenko.pdf,79.0,é kwɛ́liŋ ↓gáa tíi c’est ton héritage ◘ ~ hɔ̀lɔɓó gagner l’héritage
+346,lókòlo kíeŋaa ká,voici l’enfant qui présente des signes d’une maladie,1.0,62konoshenko.pdf,80.0,lókòlo kíeŋaa ká voici l’enfant qui présente des signes d’une maladie
+347,ǹókòlo àa kíeŋ,l’enfant est un peu malade,1.0,62konoshenko.pdf,80.0,"ǹókòlo àa kíeŋ l’enfant est un peu malade (géneralement petite fièvre) • Dist. -tr, - subst"
+348,dì kwíilɔ mɛ́i,ils ont crié sur moi,1.0,62konoshenko.pdf,80.0,dì kwíilɔ ↓mɛ́i ils ont crié sur moi • Syn. húluuŋ
+349,lí é láa wáa,va laver l’intérieur de ta bouche,1.0,62konoshenko.pdf,80.0,"lí é láa wáa va laver l’intérieur de ta bouche ◊ é lá kpɔ̀luâi, é lá kéleŋâai ta bouche profère trop d’injures ◘ ~ ɓó ouvrir la bouche"
+350,dàá ǹókòlo láa hée Àlís ɓà,ils ont donné le prénom d’Alice à l’enfant,1.0,62konoshenko.pdf,81.0,dàá ǹókòlo láa hée Àlís ɓà ils ont donné le prénom d’Alice à l’enfant • Syn. lókòlo tǒo mà
+351,láa ɓɛ́ couche-toi ici 2) vt,"faire coucher , m e t t r e",0.8625,62konoshenko.pdf,81.0,"láa ɓɛ́ couche-toi ici 2) vt faire coucher , m e t t r e (horizontalement, par opposition à hěe)"
+352,mòwá láa dàɓáli ɲɛ́ mets,le couteau sur la table,1.0,62konoshenko.pdf,81.0,mòwá láa dàɓáli ↓ɲɛ́ mets le couteau sur la table
+353,"náa nà Kólkolo ŋwɛ̀í, kàhwé ɓé è gbèle","je crois que quant à Kolkolo, elle a pris du café",1.0,62konoshenko.pdf,81.0,"náa nà Kólkolo ŋwɛ̀í, kàhwé ɓé è gbèle je crois que quant à Kolkolo, elle a pris du café"
+354,zɛ̀ɓɛ́yìli láaɓo,ouvre le livre,1.0,62konoshenko.pdf,81.0,zɛ̀ɓɛ́yìli ↓láaɓo ouvre le livre
+355,gbǒŋ náaɓó,ouvre la porte,1.0,62konoshenko.pdf,81.0,gbǒŋ ↓náaɓó ouvre la porte
+356,dàá kùloy ɛ́nɛɛmɛni láaheli mîi,ils m'ont annoncé un baptême,1.0,62konoshenko.pdf,81.0,dàá kùloy ɛ́nɛɛmɛni ↓láaheli mîi ils m'ont annoncé un baptême (ils m’invitent)
+357,gɔ̀ɠɔ láahwɛɛ remplis,la calebasse!,0.8,62konoshenko.pdf,81.0,gɔ̀ɠɔ láahwɛɛ remplis la calebasse!
+358,é káa náakàlâi m ɛ́lamùŋ ɓa,tu es en train de me calomnier devant mon ami,1.0,62konoshenko.pdf,81.0,é káa náakàlâi m ɛ́lamùŋ ɓa tu es en train de me calomnier devant mon ami
+359,zɛ̀ɓɛ́yìli láakpulu,ferme le livre,0.9625,62konoshenko.pdf,81.0,zɛ̀ɓɛ́yìli láakpulu ferme le livre
+360,gɔ̀ɠɔ láapɛlɛ nɔ̀i ɓâ place,la calebasse à terre en la renversant,1.0,62konoshenko.pdf,81.0,gɔ̀ɠɔ láapɛlɛ nɔ̀i ɓâ place la calebasse à terre en la renversant
+361,ŋwɔ̀ là ɓáli kɛ́nɛ̂i,"il est malin, il est capable de créer des problèmes",1.0,62konoshenko.pdf,81.0,"ŋwɔ̀ là ɓáli ↓kɛ́nɛ̂i il est malin, il est capable de créer des problèmes"
+362,ŋàa é lée lálaŋ,j’ai insulté ta mère,1.0,62konoshenko.pdf,82.0,ŋàa é lée ↓lálaŋ j’ai insulté ta mère
+363,yàa láŋ,tu t’es trompé,0.8625,62konoshenko.pdf,82.0,yàa láŋ tu t’es trompé
+364,hwó láŋ bèle ɓâ,ne te perds pas en chemin 2) vt tromper,1.0,62konoshenko.pdf,82.0,hwó láŋ bèle ɓâ ne te perds pas en chemin 2) vt tromper
+365,yàa náŋ,tu m'as trompé,0.8625,62konoshenko.pdf,82.0,yàa náŋ tu m'as trompé
+366,àa lá ŋ ɲɛ̀lí mɛ̌i,il a sauté par-dessus une corde,1.0,62konoshenko.pdf,82.0,àa lá ŋ ɲɛ̀lí mɛ̌i il a sauté par-dessus une corde • Dist. +tr • Syn. téɠêŋ
+367,àa ná ŋaŋ zé ɠe,"mà il l’a offensé, il a péché contre lui",1.0,62konoshenko.pdf,82.0,"àa ná ŋaŋ zé ɠe mà il l’a offensé, il a péché contre lui"
+368,ŋàa láŋaŋ kwíikɔnɔŋ,mà je me suis habitué à la nourriture des Blancs,1.0,62konoshenko.pdf,82.0,ŋàa láŋaŋ kwíikɔnɔŋ mà je me suis habitué à la nourriture des Blancs
+369,yàa láŋaŋ ŋwúɔ kɛ́ɛ ɓâ,tu t’es habitué au vol,1.0,62konoshenko.pdf,82.0,yàa láŋaŋ ŋwúɔ kɛ́ɛ ɓâ tu t’es habitué au vol
+370,jɛ̀ɓɛ́ŋàa láŋaŋaai gèénì mɛ̌i,les papiers se sont collés,1.0,62konoshenko.pdf,82.0,jɛ̀ɓɛ́ŋàa láŋaŋaai gèénì mɛ̌i les papiers se sont collés
+371,kà ŋwùlúɓɛla láŋaŋ gèé ɓà collez,les planches l’une contre l’autre,1.0,62konoshenko.pdf,82.0,"kà ŋwùlúɓɛla ↓láŋaŋ gèé ɓà collez les planches l’une contre l’autre • Dist. +tr • Syn. kánaŋ 2 vi poursuivre, rattraper (qn – ɓà)"
+372,kà láŋaŋ dìê poursuivez-les 3 vi céder,"le passage, laisser passer",0.925,62konoshenko.pdf,82.0,"kà láŋaŋ dìê poursuivez-les 3 vi céder le passage, laisser passer (qn – tɔ̌ ɠɔ)"
+373,láŋaŋ dɔ̌ɠɔ,laisse- le passer,1.0,62konoshenko.pdf,82.0,láŋaŋ dɔ̌ɠɔ laisse- le passer
+374,lé lí ?,qu’est-ce que c’est ?,1.0,62konoshenko.pdf,83.0,lé lí ? qu’est-ce que c’est ?
+375,kpɛ̀lɛɛwoo lèelee,la vraie langue kpelle,0.8625,62konoshenko.pdf,83.0,"kpɛ̀lɛɛwoo lèelee la vraie langue kpelle (riche, sans mots empruntés)"
+376,àa tɛ́ kpɔ́ léɠeleɠe,il est monté très haut,1.0,62konoshenko.pdf,83.0,àa tɛ́ kpɔ́ léɠeleɠe il est monté très haut
+377,nèéŋ vé,mà il n’a pas de goût,1.0,62konoshenko.pdf,83.0,nèéŋ vé mà il n’a pas de goût
+378,gwìítowi tíi léɠeŋâai,cet ananas est très sucré,1.0,62konoshenko.pdf,83.0,"gwìítowi ↓tíi léɠeŋâai cet ananas est très sucré • Dist. +tr, +subst"
+379,dǎ mò léi kp ɛ̀lɛɛwoo hù ? comment,on dit cela en kpele ?,1.0,62konoshenko.pdf,83.0,dǎ mò léi kp ɛ̀lɛɛwoo hù ? comment on dit cela en kpele ?
+380,ŋwɔ̀ŋ néŋ allume,la lumière,0.8625,62konoshenko.pdf,83.0,ŋwɔ̀ŋ néŋ allume la lumière
+381,dì káa tóulèŋâŋ / léŋaŋ gwɛ́lii dòuwúlu mù,il sont en train de chercher des fibres de noix de palme sous le palmier,1.0,62konoshenko.pdf,83.0,dì káa tóulèŋâŋ / léŋaŋ ↓gwɛ́lii dòuwúlu mù il sont en train de chercher des fibres de noix de palme sous le palmier
+382,lɔ̀ɔléŋâŋ le nouveau vin,de palme,0.8,62konoshenko.pdf,84.0,lɔ̀ɔléŋâŋ le nouveau vin de palme • Dist. -adv
+383,àá ŋwɔ̀ pɛ́lɛ lɛ́ mîi,il m'a montré sa maison,1.0,62konoshenko.pdf,84.0,àá ŋwɔ̀ pɛ́lɛ lɛ́ mîi il m'a montré sa maison
+384,àá lɛ̀á gwèli ɓá bɛ̀lɛ̂ŋ,il a oublié la clef à la maison,1.0,62konoshenko.pdf,84.0,àá lɛ̀á gwèli ɓá bɛ̀lɛ̂ŋ il a oublié la clef à la maison
+385,hwáŋa àá mɔ̀núŋ nɛ́aŋ,le vent a couché le riz,1.0,62konoshenko.pdf,84.0,hwáŋa àá mɔ̀núŋ nɛ́aŋ le vent a couché le riz
+386,lɛ̀ɛ́ bɛ̀lɛ láalèe reste,pour garder la maison,1.0,62konoshenko.pdf,84.0,lɛ̀ɛ́ bɛ̀lɛ láalèe reste pour garder la maison (à la porte de la maison) ◘ ~ púlû être en retard 2) vt laisser
+387,ŋé lɛ́ɛlɛ hwèelɛ́ kɛ́ làa,j’ai passé deux heures là-bas,1.0,62konoshenko.pdf,84.0,ŋé lɛ́ɛlɛ hwèelɛ́ kɛ́ làa j’ai passé deux heures là-bas
+388,lɛ̀ɠɛ mîi approche-toi,de moi,0.8625,62konoshenko.pdf,84.0,lɛ̀ɠɛ mîi approche-toi de moi
+389,é lɛ́lɛɛi kɛ́nɛ,tu es très jolie,1.0,62konoshenko.pdf,85.0,"é lɛ́lɛɛi ↓kɛ́nɛ tu es très jolie • Dist. +tr, -subst • Ant. ɲɔ́ŋɔ"
+390,nɛ̀ɛnú zìlé àá lèné ɲèí kɔ̀nɔŋ,mà le mari de la femme a refusé son repas,1.0,62konoshenko.pdf,85.0,nɛ̀ɛnú zìlé àá lèné ɲèí kɔ̀nɔŋ mà le mari de la femme a refusé son repas
+391,nèŋɛ́ɛì il,est propre,0.9625,62konoshenko.pdf,85.0,nèŋɛ́ɛì il est propre
+392,nú lèŋeɛ́ ká ɲɛ́i : màáhèɠeɛ́ lɔ́ hwólo kélee,"c’est une personne propre, il est toujours propre",1.0,62konoshenko.pdf,85.0,"nú lèŋeɛ́ ká ɲɛ́i : màáhèɠeɛ́ lɔ́ hwólo kélee c’est une personne propre, il est toujours propre • Dist. +tr, -subst • Syn. mǎa-hěɠe 2 vi être étroit au milieu (de la taille féminine ou un arbre entaillé)"
+393,ŋwùlúi ɲɛ́i lèŋéaì,cet arbre est étroit au milieu,1.0,62konoshenko.pdf,85.0,ŋwùlúi ɲɛ́i lèŋéaì cet arbre est étroit au milieu • Dist. +tr
+394,gáa lìí nɔ̀ɠɔ́kpalaŋ ɲá,je vais au marché,1.0,62konoshenko.pdf,85.0,gáa lìí nɔ̀ɠɔ́kpalaŋ ↓ɲá je vais au marché
+395,"àa kɔ́nɔŋ míi kɛ́nɛ, yíli ɓé gɛ̀í àá gbò lɔ́ líeliê","elle mange beaucoup, c’est pour cela qu’elle chie beaucoup",1.0,62konoshenko.pdf,86.0,"àa kɔ́nɔŋ míi kɛ́nɛ, yíli ɓé gɛ̀í àá gbò lɔ́ líe↓liê elle mange beaucoup, c’est pour cela qu’elle chie beaucoup • Syn. hólohòlo"
+396,gàá tɔ̀ɔ́nì níi,lá il est en face de moi,1.0,62konoshenko.pdf,86.0,gàá tɔ̀ɔ́nì níi lá il est en face de moi
+397,é líi lɛ́lɛɛi é kwèi,tu es gentil,1.0,62konoshenko.pdf,86.0,é líi lɛ́lɛɛi ↓é kwèi tu es gentil
+398,é líi ɲɔ́ŋɔɔi é kwèi,tu es méchant,1.0,62konoshenko.pdf,86.0,é líi ɲɔ́ŋɔɔi ↓é kwèi tu es méchant
+399,níiɓa lí,"c’est ce que je veux, c’est ce qui me plaît",1.0,62konoshenko.pdf,86.0,"níiɓa ↓lí c’est ce que je veux, c’est ce qui me plaît ◘ ŋ̀~ kɛ́ satisfaire le désir de 2 souci"
+400,"mɛ̀nií gǔ mǒ, nòlo ɓó !","ce que nous avons dit, annoncez-le!",1.0,62konoshenko.pdf,86.0,"mɛ̀nií gǔ mǒ, nòlo ɓó ! ce que nous avons dit, annoncez-le!"
+401,gáa zɛ̀ɓɛ́ lónoŋzî,je suis en train de lire le livre,1.0,62konoshenko.pdf,87.0,gáa zɛ̀ɓɛ́ ↓lónoŋzî je suis en train de lire le livre
+402,Hèhee dà Hɛ́ni dǐ lòwai káa léi ?,c’est comment entre Hehee et Heni ? 2 à,1.0,62konoshenko.pdf,87.0,Hèhee dà Hɛ́ni dǐ lòwai káa léi ? c’est comment entre Hehee et Heni ? 2 à (des heures)
+403,kú lɔ́ kɛ̀â àbíjâŋ 21 heures lòwai yèlewílii pɔ́,nous sommes arrivés à Abidjan à 21 heures,1.0,62konoshenko.pdf,87.0,kú lɔ́ kɛ̀â àbíjâŋ 21 heures lòwai yèlewílii ↓pɔ́ nous sommes arrivés à Abidjan à 21 heures
+404,Hɛ́ni àa lɔ́ bɛ̀lɛ̂ŋ,Heni est entrée dans la maison,1.0,62konoshenko.pdf,88.0,"Hɛ́ni àa lɔ́ bɛ̀lɛ̂ŋ Heni est entrée dans la maison • Dist. +tr 2 vt enduire (qn, qch – ɓà)"
+405,è wée lɔ́,mà il l’enduisit de kaolin,1.0,62konoshenko.pdf,88.0,"è wée lɔ́ mà il l’enduisit de kaolin • Syn. hǐe, mǎa-tí"
+406,ŋàá gàáni k ɛ́ lɔ̀ɠɔlɔɠɔ,j’ai rendu l’orange molle,1.0,62konoshenko.pdf,88.0,"ŋàá gàáni k ɛ́ lɔ̀ɠɔlɔɠɔ j’ai rendu l’orange molle (en la pressant) • Dist. -dyn, +subst, +adv"
+407,hɛ̀ŋgɔ́u káa kúwɔ lɔ̀i hû notre pays,est riche,1.0,62konoshenko.pdf,88.0,hɛ̀ŋgɔ́u ↓káa kúwɔ lɔ̀i hû notre pays est riche
+408,"mɛ̀nií lɔ́pe yà mò mâa, ŋà láa lɔ́ nà",je croirai en tout ce que tu me diras,1.0,62konoshenko.pdf,88.0,"mɛ̀nií lɔ́pe yà mò mâa, ŋà láa ↓lɔ́ nà je croirai en tout ce que tu me diras"
+409,gáa hèɠe lówai,je suis en train de tordre l’habit,1.0,62konoshenko.pdf,88.0,gáa hèɠe lówai je suis en train de tordre l’habit
+410,kɔ̀ŋɔ́lèe káa ɲìní lówâi é gɛ̀ ɲìníya è kúlo,la nourisse presse son sein pour que le lait sorte,1.0,62konoshenko.pdf,88.0,kɔ̀ŋɔ́lèe káa ɲìní lówâi é gɛ̀ ɲìníya è kúlo la nourisse presse son sein pour que le lait sorte
+411,hùyo àá lúɠuuŋ,la viande est pourrie,1.0,62konoshenko.pdf,89.0,hùyo àá lúɠuuŋ la viande est pourrie • Syn. lúlô
+412,ŋwòŋ́ àa lúɠuuŋ,le feu s’est éteint,0.925,62konoshenko.pdf,89.0,ŋwòŋ́ àa lúɠuuŋ le feu s’est éteint • Dist. +tr
+413,màgɔ́lɔŋ àa lúlo ŋwùlú ɲɛ́,la mangue a pourri sur l’arbre,1.0,62konoshenko.pdf,89.0,"màgɔ́lɔŋ àa lúlo ŋwùlú ɲɛ́ la mangue a pourri sur l’arbre • Dist. -tr, +subst • Syn. lúɠuuŋ"
+414,nú màáhèɠɛ̌ɛ,un saint,0.8,62konoshenko.pdf,90.0,"nú màáhèɠɛ̌ɛ un saint • Dist. +tr, -subst • Syn. lěŋe"
+415,ɲàí ɲɛ́i màahé ɠeeŋaaì c e t t e e,a u e s t p r o p r e 2) vt rincer,1.0,62konoshenko.pdf,90.0,"ɲàí ɲɛ́i màahé ɠeeŋaaì c e t t e e a u e s t p r o p r e 2) vt rincer (les habits, la vaisselle )"
+416,gɔ̀wɔkpaŋaa tíi màahéɠeeŋ rince,les bols-là,0.8625,62konoshenko.pdf,90.0,gɔ̀wɔkpaŋaa tíi màahéɠeeŋ rince les bols-là
+417,Tòkpà káa n ɛ̀á màáh ɛ̀ŋjî,Tokpa est en train d’espionner sa femme,1.0,62konoshenko.pdf,90.0,Tòkpà káa n ɛ̀á màáh ɛ̀ŋjî Tokpa est en train d’espionner sa femme
+418,éwɔ hèɠeí dà gɔ̀lɔ́bɛ̀lɛŋ dàá dì kée màahóŋ,ton habit et ton pantalon vont bien ensemble,1.0,62konoshenko.pdf,90.0,éwɔ hèɠeí dà gɔ̀lɔ́bɛ̀lɛŋ dàá dì kée màahóŋ ton habit et ton pantalon vont bien ensemble
+419,dàá dì kée màahóŋ,ils se sont engagés pour le mariage,1.0,62konoshenko.pdf,90.0,dàá dì kée màahóŋ ils se sont engagés pour le mariage
+420,àá ŋwàlí màahwáliŋ,il a échangé de l’argent,1.0,62konoshenko.pdf,90.0,àá ŋwàlí màahwáliŋ il a échangé de l’argent
+421,é màahwúl ɔɔì,tu es rapide 2) vt faire vite,1.0,62konoshenko.pdf,90.0,é màahwúl ɔɔì tu es rapide 2) vt faire vite
+422,é màahwúlo ɓá yílîi,prépare le riz rapidement,1.0,62konoshenko.pdf,90.0,é màahwúlo ɓá yílîi prépare le riz rapidement
+423,ŋé nóŋ màakɔ́ŋɔ mɔ̀tɔ́ tɔ̌ɠɔ,j’ai protégé mon enfant contre la moto,1.0,62konoshenko.pdf,90.0,ŋé nóŋ màakɔ́ŋɔ mɔ̀tɔ́ tɔ̌ɠɔ j’ai protégé mon enfant contre la moto
+424,wálimàakpáaŋ !gáa mîi,j’ai besoin d’’argent,1.0,62konoshenko.pdf,90.0,wálimàakpáaŋ !gáa mîi j’ai besoin d’’argent
+425,gwè lí kèlée y ɔ̀wɔtɔ́lɔpɛ̀lɛ lá é g ɛ̀ dì máakpɛ́ɛ,nous sommes allés à l’hôpital aujourd’hui pour une consultation,1.0,62konoshenko.pdf,90.0,gwè lí kèlée y ɔ̀wɔtɔ́lɔpɛ̀lɛ lá é g ɛ̀ dì máa↓kpɛ́ɛ nous sommes allés à l’hôpital aujourd’hui pour une consultation
+426,gáa Hèhee màákpɔ̀ŋzî,j’attends Hehee,0.9125,62konoshenko.pdf,90.0,gáa Hèhee màákpɔ̀ŋzî j’attends Hehee
+427,Zálikwɛ̀lɛ màakwéâai,Nzérékoré est loin,1.0,62konoshenko.pdf,90.0,Zálikwɛ̀lɛ màakwéâai Nzérékoré est loin
+428,gùú màakwéâai,la date fixée est encore loin,1.0,62konoshenko.pdf,90.0,gùú màakwéâai la date fixée est encore loin
+429,gáa kpɛ̀lɛɛwoo màakw ɛ́lîi,j’apprends le kpele 2) vt enseigner,1.0,62konoshenko.pdf,91.0,gáa kpɛ̀lɛɛwoo màakw ɛ́lîi j’apprends le kpele 2) vt enseigner (qch – ɓà)
+430,gáa lɛ́apɛ̀lɛɛ màakwɛ́lii kpɛ̀lɛɛwoo ɓà,j’enseigne le kpele aux enfants,1.0,62konoshenko.pdf,91.0,gáa lɛ́apɛ̀lɛɛ màakwɛ́lii kpɛ̀lɛɛwoo ɓà j’enseigne le kpele aux enfants
+431,é ɲɛ́ilaalèe màaláɠiâi,ton visage est dégoûtant,1.0,62konoshenko.pdf,91.0,é ɲɛ́ilaalèe màaláɠiâi ton visage est dégoûtant
+432,é màalíihɛ̀lɛŋ gáa mîi,j’ai du souci pour toi,1.0,62konoshenko.pdf,91.0,é màalíihɛ̀lɛŋ gáa mîi j’ai du souci pour toi
+433,màánɛ̀ɛ́ è kúlo,il faut qu’il sorte,1.0,62konoshenko.pdf,91.0,"màánɛ̀ɛ́ è kúlo il faut qu’il sorte • Syn. hwókɛli, hwɛ́ɛ"
+434,dì káa dǐ kwèdíɠi màánɛ̀ɛ̂i,ils sont en train de supplier leur patron,1.0,62konoshenko.pdf,91.0,dì káa dǐ kwèdíɠi màánɛ̀ɛ̂i ils sont en train de supplier leur patron
+435,yɛ́nɛɛ màáɲɔ̀wíâi,la vie est dangereuse,1.0,62konoshenko.pdf,91.0,yɛ́nɛɛ màáɲɔ̀wíâi la vie est dangereuse
+436,hwàŋá àá ŋwùlú màapɛ́lɛ,le vent a courbé l’arbre 2) vr se courber,1.0,62konoshenko.pdf,91.0,hwàŋá àá ŋwùlú màapɛ́lɛ le vent a courbé l’arbre 2) vr se courber
+437,"é màapɛ́lɛ, é tɛlɛfon tíi héɠe, é dɛ̀ɛ bɔ́ penche-toi,",prends le téléphone et donne-le à moi,1.0,62konoshenko.pdf,91.0,"é màapɛ́lɛ, é tɛlɛfon tíi héɠe, é dɛ̀ɛ bɔ́ penche-toi, prends le téléphone et donne-le à moi • Dist. +tr"
+438,máatɛɠa lí,c’est mon interdit,1.0,62konoshenko.pdf,92.0,"máatɛɠa ↓lí c’est mon interdit (si je suis allergique ou si cela me re nd malade etc., mais pas dans le sens du totem de la famille)"
+439,gáa Hɛ́ni màátɛ̀nɛ̂i,je flatte Heni,0.975,62konoshenko.pdf,92.0,gáa Hɛ́ni màátɛ̀nɛ̂i je flatte Heni
+440,ŋàa ɲéi màatí,j’ai enduit ma main,1.0,62konoshenko.pdf,92.0,ŋàa ɲéi màatí j’ai enduit ma main
+441,é màatíŋɛŋâai,tu es lente à te préparer,1.0,62konoshenko.pdf,92.0,é màatíŋɛŋâai tu es lente à te préparer
+442,Pépèe màatíŋ àá tòo ɓɛ́,"Pépé a eu du renom ici, il est devenu connu",1.0,62konoshenko.pdf,92.0,"Pépèe màatíŋ àá tòo ɓɛ́ Pépé a eu du renom ici, il est devenu connu"
+443,é màawɛ́li káa mîi,j’ai pitié de toi,1.0,62konoshenko.pdf,92.0,é màawɛ́li ↓káa mîi j’ai pitié de toi
+444,Zálikwɛ̀lɛlɔ́ɠɔ màayîi,la veille du jour de marché de Nzérékoré,1.0,62konoshenko.pdf,92.0,Zálikwɛ̀lɛlɔ́ɠɔ màayîi la veille du jour de marché de Nzérékoré
+445,"gàale àá gɔ̀nɔ́ŋ màayɔ́lɔɔŋ, yɛ̌ gbèle",le serpent a ramolli sa proie et il l’a avalée,1.0,62konoshenko.pdf,92.0,"gàale àá gɔ̀nɔ́ŋ màayɔ́lɔɔŋ, yɛ̌ gbèle le serpent a ramolli sa proie et il l’a avalée"
+446,ká máma ! merci,à vous,1.0,62konoshenko.pdf,92.0,ká máma ! merci à vous
+447,zɛ̀ɓɛ́kpàu káa làánì zɛ̀ɓɛ́ mɛ̌i,le bic est sur le cahier,1.0,62konoshenko.pdf,93.0,zɛ̀ɓɛ́kpàu káa làánì zɛ̀ɓɛ́ mɛ̌i le bic est sur le cahier
+448,gáa hèénì mɔ̀tɔ́ mɛ̌i,je suis assis sur la moto,1.0,62konoshenko.pdf,93.0,gáa hèénì mɔ̀tɔ́ mɛ̌i je suis assis sur la moto
+449,hɛ́ɓɛmɛ̀naaŋ colle,à papier,0.9625,62konoshenko.pdf,94.0,hɛ́ɓɛmɛ̀naaŋ colle à papier
+450,gàa léi mɛ́niê ? comment ça,"va, mon ami ?",1.0,62konoshenko.pdf,94.0,"gàa léi mɛ́niê ? comment ça va, mon ami ?"
+451,é héɠe mí ?,tu viens d’où ?,1.0,62konoshenko.pdf,94.0,é héɠe ↓mí ? tu viens d’où ?
+452,ɲàaleei tíi àá t ɛ̀ɛ kp ɔ́ mìaa,le chat est en train de passer très doucement,1.0,62konoshenko.pdf,94.0,ɲàaleei tíi àá t ɛ̀ɛ kp ɔ́ mìaa le chat est en train de passer très doucement
+453,ŋé míhèɠe 7h lǒwai,je me suis levé à 7 heures,1.0,62konoshenko.pdf,94.0,ŋé míhèɠe 7h lǒwai je me suis levé à 7 heures • Dist. +tr
+454,tínaa mìhé ɠenìnɛŋaa kélee kpɔ́ kpúŋ dì tóluai ɲàakpɔ́ŋ gɛ́nɛ ɓâ demain tous,les jeunes sont appelés à une grande réunion,1.0,62konoshenko.pdf,94.0,tínaa mìhé ɠenìnɛŋaa kélee kpɔ́ kpúŋ dì tóluai ɲàakpɔ́ŋ ↓gɛ́nɛ ɓâ demain tous les jeunes sont appelés à une grande réunion
+455,pá gù k ɔ́nɔŋ míi,viens manger,0.925,62konoshenko.pdf,94.0,pá gù k ɔ́nɔŋ míi viens manger
+456,kú kɔ́nɔŋ dà wólo m ɛ̀ɛ,nous avons mangé un peu,1.0,62konoshenko.pdf,94.0,kú kɔ́nɔŋ dà wólo m ɛ̀ɛ nous avons mangé un peu
+457,hàá dà mɔ́nɔ dì wɔ́ɔ hó kèá jù,la mort et la souffrance ne sont pas là,1.0,62konoshenko.pdf,95.0,hàá dà mɔ́nɔ dì wɔ́ɔ hó kèá jù la mort et la souffrance ne sont pas là ◘ ŋ̀~ ɓó condamner (un criminel)
+458,gàá mɔ́nuŋzì,il me regarde avec désapprobation,1.0,62konoshenko.pdf,95.0,gàá mɔ́nuŋzì il me regarde avec désapprobation
+459,ɓá àa m ɔ́ŋ,le riz est cuit,1.0,62konoshenko.pdf,95.0,"ɓá àa m ɔ́ŋ le riz est cuit • Dist. -tr, +subst"
+460,àá hɔ̀ŋɔlee mɔ́ŋ,elle a fait cuire le poisson à la braise,1.0,62konoshenko.pdf,95.0,àá hɔ̀ŋɔlee mɔ́ŋ elle a fait cuire le poisson à la braise
+461,gwìíɠàa káa mìí mù,les bananes sont sous le sac,1.0,62konoshenko.pdf,95.0,gwìíɠàa káa mìí mù les bananes sont sous le sac
+462,gáa lɔ̀ɠɔ mû,je suis dans la forêt,1.0,62konoshenko.pdf,95.0,"gáa lɔ̀ɠɔ mû je suis dans la forêt ◊ ɲée káa mù j’accepte (la reponse à une proposition, ex. un repas pour l’etranger)"
+463,ŋàa éwɔ kɛ̀ɛmaaníwòo mùkúlo,j’ai répondu à ta question,1.0,62konoshenko.pdf,96.0,ŋàa éwɔ kɛ̀ɛmaaníwòo mùkúlo j’ai répondu à ta question
+464,hwàŋa káa mùlúuŋŋwéléeŋ tɛ́ì,le vent est en train de soulever la poussière,1.0,62konoshenko.pdf,96.0,hwàŋa káa mùlúuŋŋwéléeŋ ↓tɛ́ì le vent est en train de soulever la poussière
+465,éwɔ mùŋɔ mǔ-tɔ̀ɔ̂i,ton furoncle est à maturité,1.0,62konoshenko.pdf,96.0,éwɔ mùŋɔ mǔ-tɔ̀ɔ̂i ton furoncle est à maturité
+466,nɔ̀i ɲɛ́i káa mùunɛɛ,"la terre-là est molle, c'est-à-dire facilement cultivable",1.0,62konoshenko.pdf,96.0,"nɔ̀i ɲɛ́i káa mùunɛɛ la terre-là est molle, c'est-à-dire facilement cultivable"
+467,yɛ̀lí àa k ɛ́ nàbaŋ,"la corde est devenue souple 2 être fragile, faible",1.0,62konoshenko.pdf,96.0,"yɛ̀lí àa k ɛ́ nàbaŋ la corde est devenue souple 2 être fragile, faible (d’un homme) • Dist. -dyn, -subst, +adv"
+468,lókòlo nàlaaŋáa ká,voici un enfant capricieux,1.0,62konoshenko.pdf,97.0,"lókòlo nàlaaŋáa ká voici un enfant capricieux • Dist. -dyn, -subst, -adv"
+469,kwà zìlénòŋ́ ɲɛ́i kú nɛ̀ɛ̂i,nous sommes amis avec ce jeune homme,1.0,62konoshenko.pdf,97.0,kwà zìlénòŋ́ ɲɛ́i kú nɛ̀ɛ̂i nous sommes amis avec ce jeune homme • Dist. -subst
+470,nɛ̀ɛláa káa gǔ lǒwai,nous sommes amis,1.0,62konoshenko.pdf,97.0,nɛ̀ɛláa ↓káa gǔ lǒwai nous sommes amis
+471,nɛ̀ɛnúhùɠu nɛ̀lɛ́ ɓé é káa bɔ̀ ? quel genre,de femme veux-tu ?,1.0,62konoshenko.pdf,97.0,nɛ̀ɛnúhùɠu nɛ̀lɛ́ ↓ɓé é káa bɔ̀ ? quel genre de femme veux-tu ?
+472,"kú kɛ́i lì kú yéi ɲɛ̀â, kú tɛ́ɠɛ nɛ̀ɲa hù","en allant dans notre champ, nous sommes passés dans la rosée",1.0,62konoshenko.pdf,98.0,"kú kɛ́i lì kú yéi ɲɛ̀â, kú tɛ́ɠɛ nɛ̀ɲa hù en allant dans notre champ, nous sommes passés dans la rosée"
+473,é nɛ́ŋ dɛ́ làa caresse,cela avec la langue,1.0,62konoshenko.pdf,98.0,é nɛ́ŋ dɛ́ làa caresse cela avec la langue
+474,é nɛ́ŋ jíe,mà caresse cela avec la langue,1.0,62konoshenko.pdf,98.0,é nɛ́ŋ jíe mà caresse cela avec la langue
+475,ɲǎ àa nɛ́ŋ,l’eau est bouillie,1.0,62konoshenko.pdf,98.0,ɲǎ àa nɛ́ŋ l’eau est bouillie
+476,gàá nìŋá làánì,il est encore couché,1.0,62konoshenko.pdf,98.0,gàá nìŋá làánì il est encore couché ◊ gàa
+477,nìí àá k ǔlo,il est mort,1.0,62konoshenko.pdf,98.0,nìí àá k ǔlo il est mort
+478,àá nìí t ɛ̀ɛ́ ɓìlihí pɔ́,il a donné son âme au diable,1.0,62konoshenko.pdf,98.0,àá nìí t ɛ̀ɛ́ ɓìlihí ↓pɔ́ il a donné son âme au diable
+479,gáa bɔ̀ ŋé lɛ́ɛ nìníŋ mù,je veux rester à l’ombre,1.0,62konoshenko.pdf,98.0,gáa bɔ̀ ŋé lɛ́ɛ nìníŋ mù je veux rester à l’ombre
+480,kúuniŋɛ̂ vache qui doit être abattue,pour une fête,1.0,62konoshenko.pdf,98.0,kúuniŋɛ̂ vache qui doit être abattue pour une fête
+481,wálinàmu àá nɔ̀ŋɔ́ lɔ́ màawɛ́limùŋ ɓà,le richard s’est moqué du pauvre,1.0,62konoshenko.pdf,98.0,wálinàmu àá nɔ̀ŋɔ́ lɔ́ màawɛ́limùŋ ɓà le richard s’est moqué du pauvre
+482,yàa é nɔ́ŋɔ lɔ́ mîi,tu t’es moqué de moi,1.0,62konoshenko.pdf,98.0,yàa é nɔ́ŋɔ lɔ́ mîi tu t’es moqué de moi
+483,"yà ɓàɠa ɓó màí, yà pɛ́li é nɔ́ŋɔ lɔ́i","mà si tu offenses ou accuses quelqu’un, tu l’humilies",1.0,62konoshenko.pdf,98.0,"yà ɓàɠa ɓó màí, yà pɛ́li é nɔ́ŋɔ lɔ́i mà si tu offenses ou accuses quelqu’un, tu l’humilies"
+484,gáa lɔ̀pɛ́ɛn nɔ̀ŋɔnɔŋɔ pɔ́,je veux du pain mou,1.0,62konoshenko.pdf,99.0,"gáa lɔ̀pɛ́ɛn nɔ̀ŋɔnɔŋɔ pɔ́ je veux du pain mou • Dist. -dyn, +subst"
+485,nɔ̀ɔ́ àá kùló zù,il ne respire plus 2 air,1.0,62konoshenko.pdf,99.0,nɔ̀ɔ́ àá kùló zù il ne respire plus (il est mort) 2 air
+486,bàlóŋ nɔ̀ɔ́ àá kùló zù,l’air est sorti d’un ballon,1.0,62konoshenko.pdf,99.0,bàlóŋ nɔ̀ɔ́ àá kùló zù l’air est sorti d’un ballon
+487,núkaŋ nɛ́lɛɛ ká tíi,c’est une bonne personne,1.0,62konoshenko.pdf,99.0,núkaŋ ↓nɛ́lɛɛ ká tíi c’est une bonne personne
+488,éwɔ ɓàí káa dàɓáli ɲɛ́,ton repas est sur la table,1.0,62konoshenko.pdf,99.0,éwɔ ɓàí káa dàɓáli ↓ɲɛ́ ton repas est sur la table
+489,ŋàá mòwá ɲáahaa,j’ai émoussé le couteau,1.0,62konoshenko.pdf,99.0,ŋàá mòwá ɲáahaa j’ai émoussé le couteau
+490,mɛ̀lámùŋnɛɛnu àá zìle ɲáahɛŋ àá kòo hèɠé,mà sa copine a séduit son mari et elle est tombée enceinte de lui,1.0,62konoshenko.pdf,99.0,mɛ̀lámùŋnɛɛnu àá zìle ɲáahɛŋ àá kòo hèɠé mà sa copine a séduit son mari et elle est tombée enceinte de lui
+491,ŋàá ɲàakáa,j’ai compris,0.8625,62konoshenko.pdf,99.0,ŋàá ɲàakáa j’ai compris
+492,"Yála káa ɲèléi, núkaŋàa káa ɲàakpɛ́lâa, lɔ̀í mɛ̌i","Dieu est en haut, les êtres humains sont en bas sur la terre",1.0,62konoshenko.pdf,99.0,"Yála ↓káa ɲèléi, núkaŋàa káa ɲàakpɛ́lâa, lɔ̀í mɛ̌i Dieu est en haut, les êtres humains sont en bas sur la terre"
+493,dǐ dì ɲáakpɔ́ŋ,ils se sont réunis,1.0,62konoshenko.pdf,99.0,dǐ dì ɲáakpɔ́ŋ ils se sont réunis
+494,ɓówa ɲáale aiguise,un couteau,0.8625,62konoshenko.pdf,99.0,ɓówa ɲáale aiguise un couteau
+495,núi ɲáamàa ká tíi,"c’est un homme de valeur, un homme gentil",1.0,62konoshenko.pdf,100.0,"núi ɲáamàa ká tíi c’est un homme de valeur, un homme gentil"
+496,ɲàánɛ̀ɛ́i kpɔ́,c’est très agréable,1.0,62konoshenko.pdf,100.0,ɲàánɛ̀ɛ́i ↓kpɔ́ c’est très agréable • Dist. +tr
+497,gáa ɲàánɛ̀nɛ́ŋzìi ŋé ŋwɔ̀ bɔ̀ŋbɔ́ŋ kùló ɲèî,je veux le tromper pour lui retirer son bonbon,1.0,62konoshenko.pdf,100.0,gáa ɲàánɛ̀nɛ́ŋzìi ŋé ŋwɔ̀ bɔ̀ŋbɔ́ŋ kùló ɲèî je veux le tromper pour lui retirer son bonbon
+498,ŋwɔ́ wáli ɲáapúlâai,mon argent n’est pas au complet,1.0,62konoshenko.pdf,100.0,ŋwɔ́ wáli ↓ɲáapúlâai mon argent n’est pas au complet
+499,mɔ̀ɓílii ɲáatɛ allume,le moteur,0.8625,62konoshenko.pdf,100.0,"mɔ̀ɓílii ↓ɲáatɛ allume le moteur • Ant. ɲáa-yɛ̌ɛ, ɲáa-yǐi"
+500,yàa éwɔ yíle ɲáatɔɔ mîi,tu as dressé ton chien contre moi,1.0,62konoshenko.pdf,100.0,yàa éwɔ yíle ↓ɲáatɔɔ mîi tu as dressé ton chien contre moi
+501,mɔ̀ɓílii ɲáayɛɛ éteins,le moteur,0.8625,62konoshenko.pdf,100.0,mɔ̀ɓílii ↓ɲáayɛɛ éteins le moteur • Syn. ɲáa-yǐi • Ant. ɲáa-tɛ́
+502,mɔ̀ɓílii ɲáayii éteins,le moteur,0.8625,62konoshenko.pdf,100.0,mɔ̀ɓílii ↓ɲáayii éteins le moteur • Syn. ɲáa-yɛ̌ɛ • Ant. ɲáa-tɛ́
+503,é ɲániâai,tu es sadique,1.0,62konoshenko.pdf,100.0,é ɲániâai tu es sadique
+504,ŋwùló àa ɲániŋ,l’huile a coagulé,1.0,62konoshenko.pdf,100.0,ŋwùló àa ɲániŋ l’huile a coagulé
+505,nɛ̀ɛnú ɲàŋaa ká tíi,voici une femme propre,1.0,62konoshenko.pdf,101.0,"nɛ̀ɛnú ɲàŋaa ká tíi voici une femme propre • Dist. -dyn, -subst"
+506,àá ŋwɔ̀ tìɛín tɛ́ kpɔ́ ɲáŋaɲaŋa,il a beaucoup rempli son bagage,1.0,62konoshenko.pdf,101.0,àá ŋwɔ̀ tìɛín tɛ́ kpɔ́ ɲáŋaɲaŋa il a beaucoup rempli son bagage
+507,è láa gùó ɲɛ̀a kwèleɛ hù,qu’il repose dans le sable blanc pour nous,1.0,62konoshenko.pdf,101.0,è láa gùó ɲɛ̀a kwèleɛ hù qu’il repose dans le sable blanc pour nous [dit d’une personne morte]
+508,é ɲɛ́i héɠe mîi,arrête de me regarder,1.0,62konoshenko.pdf,101.0,é ɲɛ́i héɠe mîi arrête de me regarder
+509,gáa bɔ̀ ŋé lí ŋé ɲɛ́i tɔ́ɔ yɛ̂,je veux aller te voir,1.0,62konoshenko.pdf,101.0,gáa bɔ̀ ŋé lí ŋé ɲɛ́i tɔ́ɔ yɛ̂ je veux aller te voir (je suis nostalgique de toi)
+510,mɔ̀ɓílii ɲɛ́i tɔ́ɠɔ ɲɔ́ŋɔ̂ɔi,le devant de la voiture est sale,1.0,62konoshenko.pdf,101.0,mɔ̀ɓílii ↓ɲɛ́i tɔ́ɠɔ ↓ɲɔ́ŋɔ̂ɔi le devant de la voiture est sale
+511,Pépèe ɲɛ́i àá kùlo Hɛ́ni pɔ́,Pépé est tombé amoureux de Heni,1.0,62konoshenko.pdf,101.0,Pépèe ɲɛ́i àá kùlo Hɛ́ni pɔ́ Pépé est tombé amoureux de Heni
+512,bɛ̀lɛŋgwíaai !ɲɛ́i wɛ́li káa Yàlakwɛ́li ɓà,ce pantalon plaît à Yalakweli,1.0,62konoshenko.pdf,101.0,bɛ̀lɛŋgwíaai !ɲɛ́i wɛ́li káa Yàlakwɛ́li ɓà ce pantalon plaît à Yalakweli
+513,nɔ̀iɲɛ́ŋ gá,voicì la frontière du pays,1.0,62konoshenko.pdf,101.0,nɔ̀iɲɛ́ŋ ↓gá voicì la frontière du pays
+514,gù ɲɛ́ŋ gá,voici notre limite,0.925,62konoshenko.pdf,101.0,gù ɲɛ́ŋ ↓gá voici notre limite (de notre champ)
+515,ŋwùló àá ɲǐi,l’huile a figé,1.0,62konoshenko.pdf,101.0,ŋwùló àá ɲǐi l’huile a figé • Ant. héɠeeŋ
+516,ɲɔ́ŋ gáa mâa,je suis malade,1.0,62konoshenko.pdf,102.0,ɲɔ́ŋ gáa mâa je suis malade
+517,é ɲɔ́ŋɔma káa ɲêi,j’ai ton semblable,1.0,62konoshenko.pdf,103.0,"é ɲɔ́ŋɔma káa ɲêi j’ai ton semblable [dit à un enfant qui vous manque du respect pour dire que vous avez un enfant comme lui, et que donc il doit vous respecter]"
+518,Gɔ̀bú káa ɲɔ̀wíi hàa ɓâ,Gobu a peur de la mort,1.0,62konoshenko.pdf,103.0,Gɔ̀bú káa ɲɔ̀wíi hàa ɓâ Gobu a peur de la mort
+519,gàalei ɲɛ́i ŋwàná màáɲɔ̀wíâi,le venin de ce serpent est dangereux,1.0,62konoshenko.pdf,103.0,gàalei ɲɛ́i ŋwàná màáɲɔ̀wíâi le venin de ce serpent est dangereux
+520,zàlíkɔu ɲɛ́i ŋwánâai,ce comprimé est amer,1.0,62konoshenko.pdf,103.0,zàlíkɔu ↓ɲɛ́i ŋwánâai ce comprimé est amer ◘ nìi ɲɛ́ ~ bɔ̀ s’énerver contre qn 2 vt faire mal
+521,Pépèe kɔ́ɠɔ káa ŋwànâai,Pépé a mal à la jambe,1.0,62konoshenko.pdf,103.0,Pépèe kɔ́ɠɔ káa ŋwànâai Pépé a mal à la jambe
+522,kú tɔ̀ɔ ŋwɔ́nɔ làa ráŋ hù,"nous sommes arrêtés encore là-bas, dans les rangs",1.0,62konoshenko.pdf,104.0,"kú tɔ̀ɔ ŋwɔ́nɔ làa ráŋ hù nous sommes arrêtés encore là-bas, dans les rangs"
+523,nèɠi hée ŋwɛ̀a mets,la marmite sur le feu 2 lumière,1.0,62konoshenko.pdf,104.0,nèɠi hée ŋwɛ̀a mets la marmite sur le feu 2 lumière ◘ ~ léŋ allumer la lumière
+524,gwíi ŋwùnu,la banane crue,0.8625,62konoshenko.pdf,104.0,gwíi ŋwùnu la banane crue (opposé à cuite) • Dist. -adv
+525,gwɛ̀i yíli hèe é ŋwúɔ̂ met,le fagot de bois sur ta tête,1.0,62konoshenko.pdf,104.0,gwɛ̀i yíli hèe é ŋwúɔ̂ met le fagot de bois sur ta tête
+526,"ɲɔ̀u hwó kɛ̀á zù, ɛ́lɛɛ ŋwùŋmɛ hwó kɛ̀á zù","il n’y a plus de peur, ni de honte",1.0,62konoshenko.pdf,104.0,"ɲɔ̀u hwó kɛ̀á zù, ɛ́lɛɛ ŋwùŋmɛ hwó kɛ̀á zù il n’y a plus de peur, ni de honte"
+527,"ŋàa Pépèe màakpɔ́ŋ màaɓó, màáhɔ̀lɔɓó ŋà ŋwúŋmɛ","mà j’ai aidé Pépé, parce que je le respecte",1.0,62konoshenko.pdf,104.0,"ŋàa Pépèe màakpɔ́ŋ màaɓó, màáhɔ̀lɔɓó ŋà ŋwúŋmɛ mà j’ai aidé Pépé, parce que je le respecte"
+528,ŋwùɔ̂ai il,est voleur 2) vt voler,0.9625,62konoshenko.pdf,104.0,ŋwùɔ̂ai il est voleur 2) vt voler (dérober)
+529,àa ɓɛ́laa ŋwúɔ,il a volé un mouton,1.0,62konoshenko.pdf,104.0,àa ɓɛ́laa ŋwúɔ il a volé un mouton
+530,pá ɓɛ́,viens ici,0.8625,62konoshenko.pdf,105.0,pá ɓɛ́ viens ici
+531,tínaa gáa pái kólo kɛ̂i,je vais travailler demain,1.0,62konoshenko.pdf,105.0,tínaa gáa pái ↓kólo ↓kɛ̂i je vais travailler demain
+532,ŋàa ɓɛ́laa páa,j’ai tué un mouton,1.0,62konoshenko.pdf,105.0,ŋàa ɓɛ́laa páa j’ai tué un mouton
+533,gáa hàɠa pàlâi,je suis en train de tresser une natte,1.0,62konoshenko.pdf,105.0,gáa hàɠa pàlâi je suis en train de tresser une natte • Syn. hɔ̌ɠɔ
+534,gáa bámai Hèhee ɓà,je lance un ultimatum à Hehee,1.0,62konoshenko.pdf,105.0,gáa bámai Hèhee ɓà je lance un ultimatum à Hehee (de ne pas faire qch)
+535,àa mɛ̀láa pǎta,il a battu ses camarades,1.0,62konoshenko.pdf,105.0,àa mɛ̀láa pǎta il a battu ses camarades
+536,pálayà púai làa lɔ́ pàtapata,la boue est versée excessivement,1.0,62konoshenko.pdf,105.0,pálayà púai làa lɔ́ pàtapata la boue est versée excessivement
+537,ɲɛ̀íya káa púi lɔ́ pàtapata,il pleure à chaudes larmes,1.0,62konoshenko.pdf,105.0,ɲɛ̀íya ↓káa púi ↓lɔ́ pàtapata il pleure à chaudes larmes
+538,yàa kɛ́nɛ pátapata,tu as grossi de façon démesurée,1.0,62konoshenko.pdf,105.0,yàa kɛ́nɛ pátapata tu as grossi de façon démesurée • Syn. pótopoto
+539,"kú lɛ́ɛ lìî bèléi, ŋé hìlení","tà káa en route j’ai vu un monsieur 2 manière , façon",1.0,62konoshenko.pdf,106.0,"kú lɛ́ɛ lìî bèléi, ŋé hìlení tà káa en route j’ai vu un monsieur 2 manière , façon"
+540,pèle ɓé kú kú kée kɔ̀lɔŋ nà,c’est comme ça que nous nous sommes connus,1.0,62konoshenko.pdf,106.0,pèle ɓé kú kú kée kɔ̀lɔŋ nà c’est comme ça que nous nous sommes connus
+541,è lì è péne è pá,il est parti et il est revenu,1.0,62konoshenko.pdf,106.0,è lì è péne è pá il est parti et il est revenu
+542,é káa lìí pènêi ?,tu t’en vas et tu reviens ?,1.0,62konoshenko.pdf,106.0,"é káa lìí pènêi ? tu t’en vas et tu reviens ? • Dist. +tr 2 vi refaire, répéter"
+543,gwèlɛ́ɛi kpɔ́ pépe,c’est très blanc,1.0,62konoshenko.pdf,106.0,gwèlɛ́ɛi ↓kpɔ́ pépe c’est très blanc
+544,lɔ́ bɛ̀lɛ̂ŋ entre,dans la maison,1.0,62konoshenko.pdf,106.0,lɔ́ bɛ̀lɛ̂ŋ entre dans la maison
+545,"pɛ̌lɛ, ŋé làŋîŋ couche-toi,",je vais sauter 2 1) vi s’étendre,1.0,62konoshenko.pdf,106.0,"pɛ̌lɛ, ŋé làŋîŋ couche-toi, je vais sauter 2 1) vi s’étendre ◊ kpíni àá p ɛ̌lɛ il fait nuit 2) vt étendre, mettre à plat"
+546,zèɠe pɛ́lɛ dàɓáli ɲɛ́ mets,le tissu sur la table,1.0,62konoshenko.pdf,106.0,zèɠe pɛ́lɛ dàɓáli ↓ɲɛ́ mets le tissu (nappe) sur la table
+547,ŋàa ɲée pɛ́lɛ gwɛ̀lilóu ɓà,j’ai touché la marmite,1.0,62konoshenko.pdf,106.0,ŋàa ɲée pɛ́lɛ gwɛ̀lilóu ɓà j’ai touché la marmite
+548,gáa lìí bɛ̀lɛ́laalèe,je vais à la maison,1.0,62konoshenko.pdf,106.0,gáa lìí bɛ̀lɛ́laalèe je vais à la maison
+549,ŋwɛ́i àá pɛ̌li,"pour moi c’est bon, ça suffit, ça convient",1.0,62konoshenko.pdf,107.0,"ŋwɛ́i àá pɛ̌li pour moi c’est bon, ça suffit, ça convient • Dist. -tr, -subst"
+550,ŋàá ŋwɛ̀ni pɛ́li,j’ai fabriqué un oiseau,1.0,62konoshenko.pdf,107.0,"ŋàá ŋwɛ̀ni pɛ́li j’ai fabriqué un oiseau (par ex., en papier) • Syn. kp ɛ̌tɛ 2 vt réparer"
+551,ŋwɔ́ k ɔ̀lɔi p ɛ́li répare,ma chaussure,1.0,62konoshenko.pdf,107.0,ŋwɔ́ k ɔ̀lɔi p ɛ́li répare ma chaussure
+552,"kúo mɔ̀ɓílii àá k ǎla, dì káa b ɛ̀lîi notre véhicule","est tombé en panne, ils sont en train de le réparer",1.0,62konoshenko.pdf,107.0,"kúo mɔ̀ɓílii àá k ǎla, dì káa b ɛ̀lîi notre véhicule est tombé en panne, ils sont en train de le réparer • Syn. kpɛ̌tɛ"
+553,kà bɛ̀nɛ yɛ́ɠɛ ramassez,les résidus,0.925,62konoshenko.pdf,107.0,kà bɛ̀nɛ yɛ́ɠɛ ramassez les résidus
+554,lókòlo pɛ̀nɛpɛnɛ lɔ́ ká tíi,ce n’est qu’un tout petit enfant,1.0,62konoshenko.pdf,107.0,lókòlo pɛ̀nɛpɛnɛ lɔ́ ká tíi ce n’est qu’un tout petit enfant
+555,péneŋ gáa mínɛ ? gáa bɔ̀ ŋé gbɔ́ɠɔ káa zù où,est le miroir ? je veux me regarder dedans 2 lunettes,1.0,62konoshenko.pdf,107.0,péneŋ gáa mínɛ ? gáa bɔ̀ ŋé gbɔ́ɠɔ káa zù où est le miroir ? je veux me regarder dedans 2 lunettes
+556,àá màná ŋ zí ɠe kpɔ́ àa kɛ́ pìinɛɛ,il a pilé le manioc jusqu’à le rendre mou,1.0,62konoshenko.pdf,107.0,àá màná ŋ zí ɠe kpɔ́ àa kɛ́ pìinɛɛ il a pilé le manioc jusqu’à le rendre mou ◘ yèlewála ~ très tôt le matin • Dist. +adv
+557,ŋàá pìle kpɔ́ tóitoi,"je suis très rassasié, j’ai mangé trop",1.0,62konoshenko.pdf,107.0,"ŋàá pìle kpɔ́ tóitoi je suis très rassasié, j’ai mangé trop"
+558,àá pìle lɔ̀ɔ hû,"il a trop bu, il est ivre",1.0,62konoshenko.pdf,107.0,"àá pìle lɔ̀ɔ hû il a trop bu, il est ivre"
+559,ŋàá pìle é wóo hû,je suis rassasié de ta parole,1.0,62konoshenko.pdf,107.0,"ŋàá pìle é wóo hû je suis rassasié de ta parole • Dist. +tr, -subst"
+560,àa gbɔ́ŋ bǐli,il a lancé un bâton,1.0,62konoshenko.pdf,107.0,àa gbɔ́ŋ bǐli il a lancé un bâton ◘ ŋ̀wóo ~ saluer (qn – ɓà) ◊ gwèí àá pìlí mà il a été étonné
+561,"ŋàá mɔ̀núŋ bíli, pá é zìŋ","j’ai semé le riz à la volée , viens gratter maintenant 3 1) vi se perdre",1.0,62konoshenko.pdf,107.0,"ŋàá mɔ̀núŋ bíli, pá é zìŋ j’ai semé le riz à la volée (pour la semence), viens gratter maintenant [dans les régions au climat plus sec, e.g. Beyla et Kankan, on pioche le sol et a près on jette la semence ; mais en Guinée forestière on jette d’abord la semence et puis on gratte le sol] 3 1) vi se perdre"
+562,gwɛ̀lí àá pìli,Pépèe yêi Pépé a perdu la clef 2) vt perdre,1.0,62konoshenko.pdf,107.0,gwɛ̀lí àá pìli Pépèe yêi Pépé a perdu la clef 2) vt perdre
+563,ɲɛ̀li hóŋ gbɔ́ píŋ attrape,la corde solidement,1.0,62konoshenko.pdf,108.0,ɲɛ̀li hóŋ gbɔ́ píŋ attrape la corde solidement
+564,númaatɛ̀ɠinɛa dǎ dì lóŋníì pòmo,les femmes africaines portent leurs enfants au dos,1.0,62konoshenko.pdf,108.0,númaatɛ̀ɠinɛa dǎ dì lóŋníì pòmo les femmes africaines portent leurs enfants au dos
+565,kɛ̀ɛ́ àá pòno,"l’aube est venue, il fait jour",1.0,62konoshenko.pdf,108.0,"kɛ̀ɛ́ àá pòno l’aube est venue, il fait jour"
+566,gɔ̀lɔ́i àá pòno,il est guéri,1.0,62konoshenko.pdf,108.0,"gɔ̀lɔ́i àá pòno il est guéri ◊ é kɔ̀lɔi pɔ̀nɔɔ̂i ? tu te portes bien ? • Dist. -tr, +subst?"
+567,yàa kɛ́nɛ pótopoto,tu as grossi de façon démesurée,1.0,62konoshenko.pdf,108.0,yàa kɛ́nɛ pótopoto tu as grossi de façon démesurée • Syn. pátapata
+568,ŋwùŋ́ àá pǒwa,ses cheveux sont devenus blancs,1.0,62konoshenko.pdf,108.0,ŋwùŋ́ àá pǒwa ses cheveux sont devenus blancs
+569,ŋàá màgóloŋ dɛ̀ɠɛ́ ǹókòlo pɔ́,j’ai donné une mangue à l’enfant,1.0,62konoshenko.pdf,108.0,ŋàá màgóloŋ dɛ̀ɠɛ́ ǹókòlo pɔ́ j’ai donné une mangue à l’enfant
+570,dì káa mɔ̀núŋ bɔ́lâi,ils sont en train de battre le riz,1.0,62konoshenko.pdf,108.0,dì káa mɔ̀núŋ bɔ́lâi ils sont en train de battre le riz
+571,é nàa kɔ́lɔŋ bɔ̀lɔ ɓâ ?,tu connais l’endroit depuis longtemps ? 2) vt mettre à la retraite,1.0,62konoshenko.pdf,109.0,é nàa kɔ́lɔŋ bɔ̀lɔ ɓâ ? tu connais l’endroit depuis longtemps ? 2) vt mettre à la retraite • Dist. +subst 2 vi être mûr
+572,Antoine pɔ̀lɔpɔlɔɔi dɛ̀ɛ Francis ɓà,Antoine est plus âgé que Francis,1.0,62konoshenko.pdf,109.0,"Antoine pɔ̀lɔpɔlɔɔi dɛ̀ɛ Francis ɓà Antoine est plus âgé que Francis • Dist. +subst, -adv"
+573,pɔ́naa káa gǔ lǒwai,"nous sommes en querelle, rivalité",1.0,62konoshenko.pdf,109.0,"pɔ́naa ↓káa gǔ lǒwai nous sommes en querelle, rivalité ◘ dǐ lǒwai ~ kpɛ̌ɛ faire la réconciliation ◘ ~ kǔlo réconcilier (surtout entre les vivants et les ancêtres)"
+574,pá bɔ́ɔli,viens chez moi,0.8,62konoshenko.pdf,109.0,pá bɔ́ɔli viens chez moi
+575,"ŋàá kwɛ̀ni píli, àa lí àá tòo kp ɔ́ pɔ́ɔn",j’ai lancé un caillou qui est allé tomber très loin 2 vite,1.0,62konoshenko.pdf,109.0,"ŋàá kwɛ̀ni píli, àa lí àá tòo kp ɔ́ pɔ́ɔn j’ai lancé un caillou qui est allé tomber très loin 2 vite"
+576,tɔ̀ŋwa káa líi pɔ́ɔn,la flèche vole vite,1.0,62konoshenko.pdf,109.0,tɔ̀ŋwa káa líi ↓pɔ́ɔn la flèche vole vite
+577,wúlo àa pú,l’huile s’est répandue,0.8625,62konoshenko.pdf,109.0,"wúlo àa pú l’huile s’est répandue ◊ zǔ àa pú mà il a été troublé 2) vt verser, répandre"
+578,Hwáahuɠu àá lɔ̀ɔkwéle pú ŋwɔ̀ kpèlekɔ́ɠɔ hù,Fassou a mis du vin blanc dans sa tasse,1.0,62konoshenko.pdf,109.0,Hwáahuɠu àá lɔ̀ɔkwéle ↓pú ŋwɔ̀ kpèlekɔ́ɠɔ hù Fassou a mis du vin blanc dans sa tasse
+579,dɛ̀ŋɛ́ŋ bú zèetí hû mets,l’arachide dans l’assiette,1.0,62konoshenko.pdf,109.0,dɛ̀ŋɛ́ŋ ↓bú zèetí hû mets l’arachide dans l’assiette
+580,ŋwúɔmuŋ àa pú,le voleur a fui 3 1) vt détruire,1.0,62konoshenko.pdf,109.0,ŋwúɔmuŋ àa pú le voleur a fui 3 1) vt détruire
+581,dàá bɛ̀lɛ́ŋaa kélee pú,ils ont détruit toutes les maisons 2) vi se détruire,1.0,62konoshenko.pdf,109.0,dàá bɛ̀lɛ́ŋaa ↓kélee pú ils ont détruit toutes les maisons 2) vi se détruire
+582,ɲɛ́i àa pú,je suis devenu aveugle,1.0,62konoshenko.pdf,109.0,ɲɛ́i àa pú je suis devenu aveugle
+583,ŋwɔ̀ŋ gáa púlâi,le feu éclate,0.8,62konoshenko.pdf,109.0,ŋwɔ̀ŋ gáa púlâi le feu éclate
+584,gù káa gù kée púlû,on est l’un derriere l’autre,1.0,62konoshenko.pdf,110.0,gù káa gù kée ↓púlû on est l’un derriere l’autre
+585,pùlu káa mîi,j’ai faim,0.8625,62konoshenko.pdf,110.0,pùlu káa mîi j’ai faim
+586,gɛ̀nɛ́i lɔ́ / kpɔ́ púŋ,il est très grand,1.0,62konoshenko.pdf,110.0,gɛ̀nɛ́i ↓lɔ́ / kpɔ́ púŋ il est très grand (difficile à imaginer)
+587,nùí tíi àá t ɛ̀ɛ kp ɔ́ sùaa,cette personne est passée d’une façon prudente,1.0,62konoshenko.pdf,110.0,nùí tíi àá t ɛ̀ɛ kp ɔ́ sùaa cette personne est passée d’une façon prudente
+588,dì pá tàâi,ils sont venus au village,1.0,62konoshenko.pdf,110.0,dì pá tàâi ils sont venus au village
+589,ŋàa yíleɠàa táɠa dì kée ɓà,j’ai séparé les chiens,1.0,62konoshenko.pdf,110.0,ŋàa yíleɠàa táɠa dì kée ɓà j’ai séparé les chiens
+590,ǹókòlo káa tàlâi,l’enfant marche à quatre pattes,1.0,62konoshenko.pdf,111.0,ǹókòlo káa tàlâi l’enfant marche à quatre pattes
+591,Hɛ́ni àa tɛ́laaŋ bàláyài,Heni a glissé dans la boue,1.0,62konoshenko.pdf,111.0,Hɛ́ni àa tɛ́laaŋ bàláyài Heni a glissé dans la boue
+592,màgóloŋ àa táma,les mangues sont devenues nombreuses,1.0,62konoshenko.pdf,111.0,"màgóloŋ àa táma les mangues sont devenues nombreuses • Syn. kɛ́nɛ • Dist. +tr, -subst"
+593,dì káa mɔ̀núŋ dáŋzî,ils foulent le riz aux pieds,1.0,62konoshenko.pdf,111.0,dì káa mɔ̀núŋ dáŋzî ils foulent le riz aux pieds (pour l’égrener)
+594,bèlé è tǎŋa kú pɔ́ tàâi kwɛ̀lɛ,la route bifurque près de mon village,1.0,62konoshenko.pdf,111.0,bèlé è tǎŋa kú pɔ́ tàâi kwɛ̀lɛ la route bifurque près de mon village
+595,dàŋáŋ dɛ́ɛ bɛ̀lɛ̂ŋ balaie,la maison,0.925,62konoshenko.pdf,111.0,dàŋáŋ dɛ́ɛ bɛ̀lɛ̂ŋ balaie la maison
+596,"lɔ̀ɔ́ àá gɛ̀lɛ̂, gàá hìêi tàpítàpi","il est soûl, il marche en se dandinant",1.0,62konoshenko.pdf,111.0,"lɔ̀ɔ́ àá gɛ̀lɛ̂, gàá hìêi tàpítàpi il est soûl, il marche en se dandinant"
+597,ŋwɔ́ hè ɠeí tèêi éw ɛ̀i ɓâ,ma chemise est différente de la tienne,1.0,62konoshenko.pdf,111.0,"ŋwɔ́ hè ɠeí tèêi éw ɛ̀i ɓâ ma chemise est différente de la tienne • Dist. -dyn, -subst"
+598,dǐ tèetée ká tíi,c’est entre eux,1.0,62konoshenko.pdf,111.0,dǐ tèetée ↓ká tíi c’est entre eux
+599,fláɠaa tèetée lɔ́ ká tíi hwáa kɛ̂i,ce ne sont rien que des Peuls qui se battent entre eux,1.0,62konoshenko.pdf,111.0,fláɠaa tèetée ↓lɔ́ ká tíi hwáa kɛ̂i ce ne sont rien que des Peuls qui se battent entre eux
+600,Ɲàákwɛ̀i àá hùyo téɠe,Niakwei a découpé le corps,1.0,62konoshenko.pdf,111.0,Ɲàákwɛ̀i àá hùyo téɠe Niakwei a découpé le corps (la carcasse)
+601,kpɛ̀lɛɛwòo téɠelee,la vraie langue kpele,0.925,62konoshenko.pdf,111.0,kpɛ̀lɛɛwòo téɠelee la vraie langue kpele
+602,gàáni àá kp ɔ̀lu kpɔ́ téɠelee,les oranges sont devenues complètement mûres,1.0,62konoshenko.pdf,111.0,gàáni àá kp ɔ̀lu kpɔ́ téɠelee les oranges sont devenues complètement mûres
+603,yàa téɠelee lí,c’est vraiment lui,1.0,62konoshenko.pdf,111.0,"yàa téɠelee lí c’est vraiment lui • Dist. hybride, +adv • Syn. kpɔ̀kpɔɔ"
+604,ŋàa téɠeŋ ɲǎ mɛ̌i,j’ai sauté par-dessus le marigot,1.0,62konoshenko.pdf,112.0,ŋàa téɠeŋ ɲǎ mɛ̌i j’ai sauté par-dessus le marigot • Syn. lâŋ
+605,dèɠéŋ àá kpɛ̌ɛ,la démangeaison est finie,1.0,62konoshenko.pdf,112.0,dèɠéŋ àá kpɛ̌ɛ la démangeaison est finie
+606,ɲée káa déɠeŋzî,ma main me démange,1.0,62konoshenko.pdf,112.0,ɲée káa déɠeŋzî ma main me démange
+607,ŋàá bèle téɠeŋ,j’ai traversé la route 2) vi s’arrêter,1.0,62konoshenko.pdf,112.0,ŋàá bèle téɠeŋ j’ai traversé la route 2) vi s’arrêter (pour la pluie)
+608,dùló àa téɠeŋ,la pluie s’est arrêtée,0.8625,62konoshenko.pdf,112.0,dùló àa téɠeŋ la pluie s’est arrêtée
+609,tèlimólàa l ɛ́lɛɛi ɓɛ́ yɛ́nɛɛ,la justice ou l’honnêteté est une bonne chose dans cette vie,1.0,62konoshenko.pdf,112.0,tèlimólàa l ɛ́lɛɛi ↓ɓɛ́ yɛ́nɛɛ la justice ou l’honnêteté est une bonne chose dans cette vie
+610,"nú tèlimóa, tèlimómùŋ",un homme juste,0.8,62konoshenko.pdf,112.0,"nú tèlimóa, tèlimómùŋ un homme juste • Dist. +tr, -subst"
+611,àa tɛ́ mòtó m ɛ̌i,il est monté sur la moto,1.0,62konoshenko.pdf,112.0,àa tɛ́ mòtó m ɛ̌i il est monté sur la moto
+612,Tòkpa káa ŋwɔ̀ ɓɔ̀lɔi tɛ́i yèlêi,Tokpa lève son foulard,1.0,62konoshenko.pdf,112.0,Tòkpa káa ŋwɔ̀ ɓɔ̀lɔi tɛ́i yèlêi Tokpa lève son foulard • Dist. +tr ◘ pɛ́lɛ ~ mettre l’argile sur la case
+613,tɛ̀án ká tíi,c’est vrai,0.9875,62konoshenko.pdf,112.0,tɛ̀án ↓ká tíi c’est vrai ◘ ~ ɓó (mà) dire la vérité (à)
+614,láɠa tɛ̀ɛhwɛɛ ká,voici un van plat,1.0,62konoshenko.pdf,112.0,"láɠa tɛ̀ɛhwɛɛ ká voici un van plat • Dist. -tr, +subst"
+615,dɛ́ɠa lí,c’est mon totem,1.0,62konoshenko.pdf,112.0,dɛ́ɠa lí c’est mon totem
+616,gáa é tɛ̀ɠɛ́ tòôi,je veux me plaindre de toi,1.0,62konoshenko.pdf,112.0,gáa é tɛ̀ɠɛ́ tòôi je veux me plaindre de toi ◘ ~ ɓó zù mépriser
+617,ŋé gàa dɛ́yîi,je l’ai rencontré par hasard,1.0,62konoshenko.pdf,113.0,ŋé gàa dɛ́yîi je l’ai rencontré par hasard
+618,ŋé gàa dɛ̀yîi,"je l’ai vu, mais il ne le savait pas",1.0,62konoshenko.pdf,113.0,"ŋé gàa dɛ̀yîi je l’ai vu, mais il ne le savait pas"
+619,è kɛ̀ é tɛ̀yîi,c’était par hasard pour toi,1.0,62konoshenko.pdf,113.0,è kɛ̀ é tɛ̀yîi c’était par hasard pour toi
+620,"gbèlí è gɛ̀á bɛ̀lɛ́ŋnùa, núkpɛakpɛ̀a dɛ̀itɛ́iɠaa lɔ́ ɓé dà kɛ́ làa parfois",il y a seulement quelques notables de la famille qui sont là-bas,1.0,62konoshenko.pdf,113.0,"gbèlí è gɛ̀á bɛ̀lɛ́ŋnùa, núkpɛakpɛ̀a dɛ̀itɛ́iɠaa ↓lɔ́ ɓé dà kɛ́ làa parfois il y a seulement quelques notables de la famille qui sont là-bas"
+621,nàái kpɔ́ tɛ̀kpɛtɛkpɛ,il est complètement couché,1.0,62konoshenko.pdf,113.0,"nàái ↓kpɔ́ tɛ̀kpɛtɛkpɛ il est complètement couché (il est malade ou fatigué, il est faible)"
+622,ŋwùlú àa tɛ́liŋ gɛ́nɛ,l’arbre a beaucoup bourgeonné,1.0,62konoshenko.pdf,113.0,ŋwùlú àa tɛ́liŋ gɛ́nɛ l’arbre a beaucoup bourgeonné
+623,tɛ̀nɛ káa mâa,il me manque des vêtements,1.0,62konoshenko.pdf,113.0,tɛ̀nɛ káa mâa il me manque des vêtements
+624,kɔ̀lɔtɛ́nɛ káa mâa,je suis pauvre en chaussures,1.0,62konoshenko.pdf,113.0,kɔ̀lɔtɛ́nɛ ↓káa mâa je suis pauvre en chaussures
+625,ŋàa Pépèe t ɛ̌nɛ ŋwɔ̀ kóloi màam ɛ́ni ɓà,j’ai loué Pépé pour son travail,1.0,62konoshenko.pdf,113.0,ŋàa Pépèe t ɛ̌nɛ ŋwɔ̀ kóloi màam ɛ́ni ɓà j’ai loué Pépé pour son travail
+626,Jesu è kɛ́i hìe yɛ̀ lía núa téneŋ dɔ́ɔ,Jesus marchait et enseignait aux gens,1.0,62konoshenko.pdf,113.0,Jesu è kɛ́i hìe yɛ̀ lía ↓núa ↓téneŋ dɔ́ɔ Jesus marchait et enseignait aux gens
+627,pá g ǔ gù kéenì téne ŋ d ɔ́ɔ,viens on va se comprendre,1.0,62konoshenko.pdf,113.0,pá g ǔ gù kéenì téne ŋ d ɔ́ɔ viens on va se comprendre
+628,tɛ̀ŋnee mère qui,a des relations sexuelles avec son mari ou un autre homme pendant qu'elle nourrit encore son enfant au sein,1.0,62konoshenko.pdf,113.0,tɛ̀ŋnee mère qui a des relations sexuelles avec son mari ou un autre homme pendant qu'elle nourrit encore son enfant au sein
+629,"àa kpála kp ɔ́, àa t ɛ́ŋa","c’est tout à fait sec, s’est desséché 2) vt rendre trop sec",1.0,62konoshenko.pdf,114.0,"àa kpála kp ɔ́, àa t ɛ́ŋa c’est tout à fait sec, s’est desséché 2) vt rendre trop sec (en grillant un aliment) • Dist. +tr, +subst"
+630,ŋàá Pépèe tí yɛ̌ ŋwùlú ɓɛ́lâ,j’ai ordonné à Pépé de scier l’arbre,1.0,62konoshenko.pdf,114.0,ŋàá Pépèe tí yɛ̌ ŋwùlú ɓɛ́lâ j’ai ordonné à Pépé de scier l’arbre • Syn. tɔ̌ɔ
+631,àá g ɔ̀ɠɔ́ màawáa kp ɔ́ tíakpatiakpa,elle s’est lavé les pieds et les a rendus très propres,1.0,62konoshenko.pdf,114.0,àá g ɔ̀ɠɔ́ màawáa kp ɔ́ tíakpatiakpa elle s’est lavé les pieds et les a rendus très propres
+632,"Yálâ, é màáhè ɠɛ́ɛ́i kpɔ́ tíakpatiakpa Dieu,",tu es très saint,1.0,62konoshenko.pdf,114.0,"Yálâ, é màáhè ɠɛ́ɛ́i ↓kpɔ́ tíakpatiakpa Dieu, tu es très saint"
+633,dàá dìɛn hwɛ́ɛ,on a rempli son bagage,1.0,62konoshenko.pdf,114.0,dàá dìɛn hwɛ́ɛ on a rempli son bagage
+634,"dàá dìɛn tólo kpɔ́, dà gbòlotóŋ dɔ̀ɔ","on a rempli son bagage, jusqu’à former une petite montagne",1.0,62konoshenko.pdf,114.0,"dàá dìɛn tólo kpɔ́, dà gbòlotóŋ dɔ̀ɔ on a rempli son bagage, jusqu’à former une petite montagne"
+635,dìí àa kéle ŋ gb ɔ́ tì ɠítìɠí,le champ est complètement brûlé,1.0,62konoshenko.pdf,114.0,dìí àa kéle ŋ gb ɔ́ tì ɠítìɠí le champ est complètement brûlé
+636,dǎ nòo tíi,on l’enterre ainsi,1.0,62konoshenko.pdf,114.0,dǎ nòo tíi on l’enterre ainsi
+637,"dàá zùyo ɲáakwɛlɛ, dúwɛ̀í àa kɛ́ tíikpe",ils ont partagé la viande,1.0,62konoshenko.pdf,115.0,"dàá zùyo ɲáakwɛlɛ, dúwɛ̀í àa kɛ́ tíikpe ils ont partagé la viande"
+638,é yée tíliiŋ mîi caresse-moi,avec la main,1.0,62konoshenko.pdf,115.0,é yée tíliiŋ mîi caresse-moi avec la main
+639,gɔ́ɠɔ àa kɛ́ tìmaniŋ,ma jambe s’est engourdie,1.0,62konoshenko.pdf,115.0,"gɔ́ɠɔ àa kɛ́ tìmaniŋ ma jambe s’est engourdie • Dist. hybride, +adv"
+640,tínɛŋ é ɲɛ́i hée mîi ŋà kɛ́li hwàa é pɔ́ tourne-toi et,"regarde- moi lorsque je te parle 2) vt tourner, rouler",1.0,62konoshenko.pdf,115.0,"tínɛŋ é ɲɛ́i hée mîi ŋà kɛ́li hwàa é pɔ́ tourne-toi et regarde- moi lorsque je te parle 2) vt tourner, rouler"
+641,Tòkpa káa ŋwɔ̀ ɓɔ̀lɔi tínɛŋzî yèlêi,Tokpa roule son foulard en haut,1.0,62konoshenko.pdf,115.0,Tòkpa káa ŋwɔ̀ ɓɔ̀lɔi tínɛŋzî yèlêi Tokpa roule son foulard en haut
+642,dàá ŋwùŋ nɔ́ɠâ àa tíniŋ,"on l’a giflé́, il a perdu la tête",1.0,62konoshenko.pdf,115.0,"dàá ŋwùŋ nɔ́ɠâ àa tíniŋ on l’a giflé́, il a perdu la tête • Dist. +tr, -subst"
+643,"nɛ̀ɛnú káa nòŋ́ tìŋíliŋjì, ě gɛ̀ yíli è yɛ́lɛ",la femme est en train de chatouiller son enfant afin qu’il rie,1.0,62konoshenko.pdf,115.0,"nɛ̀ɛnú ↓káa nòŋ́ tìŋíliŋjì, ě gɛ̀ yíli è yɛ́lɛ la femme est en train de chatouiller son enfant afin qu’il rie"
+644,gɔ̀ɠɔ́ tíŋiniŋâai,sa jambe a été amputée,1.0,62konoshenko.pdf,115.0,"gɔ̀ɠɔ́ tíŋiniŋâai sa jambe a été amputée • Dist. +tr, +subst"
+645,ŋàá pìle kpɔ́ tóitoi,je suis complètement rassasié,1.0,62konoshenko.pdf,115.0,ŋàá pìle kpɔ́ tóitoi je suis complètement rassasié
+646,dòlɔ́ɔì il,est jaloux,0.9625,62konoshenko.pdf,116.0,dòlɔ́ɔì il est jaloux
+647,tóuwulû palmier,à huile,0.9,62konoshenko.pdf,116.0,tóuwulû palmier à huile ◘ ~ kɛ́ extraire l’huile rouge
+648,ŋàa ŋwɔ́ hèɠeyáa tɔ̀laa hée,j’ai mis mon habit en gage,1.0,62konoshenko.pdf,117.0,ŋàa ŋwɔ́ hèɠeyáa tɔ̀laa hée j’ai mis mon habit en gage
+649,ɓɛ́laa tɔ́nɔ káa ɲêi,j’ai un mouton,1.0,62konoshenko.pdf,117.0,ɓɛ́laa tɔ́nɔ ↓káa ɲêi j’ai un mouton
+650,kwèléŋ àá tɔ̌ŋ,les escargots se sont accouplés,1.0,62konoshenko.pdf,117.0,kwèléŋ àá tɔ̌ŋ les escargots se sont accouplés
+651,ŋàá kwèléŋ dɔ̀ŋaa héɠe,j’ai ramassé les escargots accouplés,1.0,62konoshenko.pdf,117.0,ŋàá kwèléŋ dɔ̀ŋaa héɠe j’ai ramassé les escargots accouplés
+652,dàá lɔ̀ɔ tɔ́ŋ dɔ̀ɔ mâa,il m'ont interdit de boire le vin 2 amende,1.0,62konoshenko.pdf,117.0,dàá lɔ̀ɔ tɔ́ŋ dɔ̀ɔ mâa il m'ont interdit de boire le vin 2 amende ◘ ~ pǐli mà infliger une amende à qn
+653,dàa tɔ́ŋ bìli mâa,ils m'ont infligé une amende,1.0,62konoshenko.pdf,117.0,dàa tɔ́ŋ bìli mâa ils m'ont infligé une amende
+654,nú tɔ́ɔ ká,c’est une personne puissante / riche,1.0,62konoshenko.pdf,117.0,"nú tɔ́ɔ ↓ká c’est une personne puissante / riche • Dist. +tr, +subst"
+655,àá tɔ̌ɔ,il s’est arrêté,1.0,62konoshenko.pdf,117.0,àá tɔ̌ɔ il s’est arrêté
+656,"tɔ̀ɔ́ nì, tɔ̀ɔ tóloo attends encore 3 vi barrer",la route,1.0,62konoshenko.pdf,117.0,"tɔ̀ɔ́ nì, tɔ̀ɔ tóloo attends encore 3 vi barrer la route (à – tɔ̌ ɠɔ)"
+657,àá tɔ̀ɔ dɔ́ɠɔ,il m'a barré la route,1.0,62konoshenko.pdf,117.0,àá tɔ̀ɔ dɔ́ɠɔ il m'a barré la route
+658,àa pɛ́lɛ tɔ́ɔ,il a construit une maison,1.0,62konoshenko.pdf,117.0,àa pɛ́lɛ tɔ́ɔ il a construit une maison
+659,née àa d ɔ́ɔ n ɔ̀ɠɔ́kpalaŋ ɲá,ma maman m'a envoyé au marché,1.0,62konoshenko.pdf,118.0,née àa d ɔ́ɔ n ɔ̀ɠɔ́kpalaŋ ↓ɲá ma maman m'a envoyé au marché
+660,née àa d ɔ́ɔ kwíitou yâi,ma maman m'a envoyé acheter de l’ananas,1.0,62konoshenko.pdf,118.0,née àa d ɔ́ɔ kwíitou ↓yâi ma maman m'a envoyé acheter de l’ananas • Syn. tí
+661,tɔ̀ɔhɛ́ŋ àa ɓɔ́,l’abcès a crevé,1.0,62konoshenko.pdf,118.0,tɔ̀ɔhɛ́ŋ àa ɓɔ́ l’abcès a crevé
+662,é túɠopèle ɲɔ́ŋɔ̂ɔi,tu as une mauvaise habitude,1.0,62konoshenko.pdf,118.0,é túɠopèle ɲɔ́ŋɔ̂ɔi tu as une mauvaise habitude
+663,tùlo káa dùɠôi,la pluie fait du bruit,1.0,62konoshenko.pdf,118.0,tùlo káa dùɠôi la pluie fait du bruit
+664,kólo àa túɠu pìlí zù,il a eu une douleur à cause d’un travail,1.0,62konoshenko.pdf,118.0,kólo àa túɠu pìlí zù il a eu une douleur à cause d’un travail • Syn. híma
+665,àá lì yá túluuŋ,elle est à la pêche,1.0,62konoshenko.pdf,118.0,àá lì yá túluuŋ elle est à la pêche
+666,"àá zèɠe túluuŋ, àá dɔ̀ɔ́",mà il a ramassé les habits et les a pris à bras-le-corps,1.0,62konoshenko.pdf,118.0,"àá zèɠe túluuŋ, àá dɔ̀ɔ́ mà il a ramassé les habits et les a pris à bras-le-corps"
+667,"gàla túluuŋ, é bǐli ramasse",les ordures et jette-les,0.9875,62konoshenko.pdf,118.0,"gàla túluuŋ, é bǐli ramasse les ordures et jette-les"
+668,"àá dùmó, gàá","à vùlú il a bougé, il est vivant",1.0,62konoshenko.pdf,118.0,"àá dùmó, gàá à vùlú il a bougé, il est vivant"
+669,pá gǔ tùyó kɛ́,viens on se salue,1.0,62konoshenko.pdf,119.0,pá gǔ tùyó ↓kɛ́ viens on se salue
+670,vàŋa káa tɛ̀ɠɛ́i kpɔ́ víŋvîŋ,le vent est en train de souffler fortement,1.0,62konoshenko.pdf,119.0,vàŋa káa tɛ̀ɠɛ́i ↓kpɔ́ víŋ↓vîŋ le vent est en train de souffler fortement
+671,gɛ́ ŋé ŋwáa,je veux me laver 2) vt laver,0.9875,62konoshenko.pdf,119.0,gɛ́ ↓ŋé ŋwáa je veux me laver 2) vt laver
+672,àá ŋwɔ̀ hɛ̀ɲáŋâai wǎa,il a lavé son plat,1.0,62konoshenko.pdf,119.0,àá ŋwɔ̀ hɛ̀ɲáŋâai wǎa il a lavé son plat
+673,ŋwàlâai tíi k ɛ̂i,"il est laborieux, fort dans les travaux champêtres",1.0,62konoshenko.pdf,119.0,"ŋwàlâai tíi k ɛ̂i il est laborieux, fort dans les travaux champêtres"
+674,ŋwàlâai làkwɛ́li kɛ̂i,"il est brave, fort, laborieux dans les études",1.0,62konoshenko.pdf,119.0,"ŋwàlâai làkwɛ́li ↓kɛ̂i il est brave, fort, laborieux dans les études • Dist. +tr, -subst • Ant. hwíɛn"
+675,yíli hwó wálawalalì,ce n’est pas grave,1.0,62konoshenko.pdf,119.0,yíli hwó wálawalalì ce n’est pas grave
+676,gáa wèlewóo mɛ̀ŋzî,j’entends une chanson,0.9625,62konoshenko.pdf,120.0,gáa wèlewóo mɛ̀ŋzî j’entends une chanson
+677,é wèláa màna káa,tu sais danser,0.925,62konoshenko.pdf,120.0,é wèláa màna káa tu sais danser
+678,wɛ́amɛ̀niwɛ́li káa,"mà il aime des choses injustes, incorrectes, incohérentes",1.0,62konoshenko.pdf,120.0,"wɛ́amɛ̀niwɛ́li káa mà il aime des choses injustes, incorrectes, incohérentes"
+679,kwíitou wɛ́li káa mîi,j’aime les ananas,1.0,62konoshenko.pdf,121.0,kwíitou ↓wɛ́li káa mîi j’aime les ananas
+680,wèle tòo wɛ́li káa mîi,j’aime chanter,1.0,62konoshenko.pdf,121.0,wèle tòo wɛ́li káa mîi j’aime chanter
+681,wáli tɛ̀ɠɛ wɛ́li káa míi núa pɔ́,j’aime donner de l’argent aux gens,1.0,62konoshenko.pdf,121.0,wáli tɛ̀ɠɛ wɛ́li káa míi ↓núa ↓pɔ́ j’aime donner de l’argent aux gens
+682,é wɛ́li hwó mîi,je ne t'aime pas,1.0,62konoshenko.pdf,121.0,é wɛ́li hwó mîi je ne t'aime pas
+683,Hɛ́ni wɛ́li àá tòo Pépèe ɓà,Pépé est tombé amoureux de Heni,1.0,62konoshenko.pdf,121.0,Hɛ́ni wɛ́li àá tòo Pépèe ɓà Pépé est tombé amoureux de Heni
+684,é wɛ́li káa zóŋzîi,"tu me manques 2 bien-aimé , bien-aimée",0.9875,62konoshenko.pdf,121.0,"é wɛ́li káa zóŋzîi tu me manques 2 bien-aimé , bien-aimée"
+685,"é mìhéɠe, é màna káa, é wíleŋ gbɛ̀lîŋ lève-toi, danse, remue",tes fesses,1.0,62konoshenko.pdf,121.0,"é mìhéɠe, é màna káa, é wíleŋ gbɛ̀lîŋ lève-toi, danse, remue tes fesses • Syn. kpǒŋo"
+686,ɲàlá àa wólo,mà le lion l’a attaqué,1.0,62konoshenko.pdf,121.0,ɲàlá àa wólo mà le lion l’a attaqué
+687,ŋǎ dà wólo ɓô,je parle un peu,1.0,62konoshenko.pdf,122.0,ŋǎ dà wólo ɓô je parle un peu (une langue)
+688,làɓíekwìiwoo la langue,"des Blancs du Libéria, c'est-à-dire l’anglais",1.0,62konoshenko.pdf,122.0,"làɓíekwìiwoo la langue des Blancs du Libéria, c'est-à-dire l’anglais ◘ ŋ̀~ láa"
+689,gáa gɔ́lɔ ɓà wɔ́lɔ̂i,je me gratte la peau,1.0,62konoshenko.pdf,122.0,gáa gɔ́lɔ ɓà wɔ́lɔ̂i je me gratte la peau
+690,ŋwàlí wɔ̌ɔ ? où,est l’argent ?,1.0,62konoshenko.pdf,122.0,ŋwàlí wɔ̌ɔ ? où est l’argent ?
+691,tóu àa wúlo,les noix de palmier ont donné beaucoup d’huile,1.0,62konoshenko.pdf,122.0,"tóu àa wúlo les noix de palmier ont donné beaucoup d’huile • Dist. -tr, +subst"
+692,yèlé àá wǔlu,la nuit est tombée,1.0,62konoshenko.pdf,122.0,yèlé àá wǔlu la nuit est tombée
+693,mánaa wúlɔɔì,les Manos sont des sorciers,1.0,62konoshenko.pdf,122.0,mánaa ↓wúlɔɔì les Manos sont des sorciers
+694,dàa Pépèe yàgálaŋ mó,ils ont humilié Pépé,1.0,62konoshenko.pdf,123.0,dàa Pépèe yàgálaŋ ↓mó ils ont humilié Pépé
+695,ékaa hìêi ɲɛ́i léi yàiyai ? comment marches-tu,avec les pieds qui s’entrechoquent ?,1.0,62konoshenko.pdf,123.0,ékaa hìêi ɲɛ́i léi yàiyai ? comment marches-tu avec les pieds qui s’entrechoquent ?
+696,pá é ɲála,viens me masser,0.8625,62konoshenko.pdf,123.0,pá é ɲála viens me masser
+697,náŋ ɲámaŋâai,"mon père est autoritaire, rigoureux",1.0,62konoshenko.pdf,124.0,"náŋ ↓ɲámaŋâai mon père est autoritaire, rigoureux • Dist. +tr, -subst"
+698,yáɲa àá gǔlo,il a été abattu par la faim,1.0,62konoshenko.pdf,124.0,yáɲa àá gǔlo il a été abattu par la faim
+699,hwókɛli yà é yéi wàa,tu dois te laver les mains,1.0,62konoshenko.pdf,124.0,"hwókɛli yà é yéi wàa tu dois te laver les mains (les paumes, par exemple, pour manger )"
+700,hwókɛli yà é yée wâa,tu dois te laver la main,1.0,62konoshenko.pdf,124.0,"hwókɛli yà é yée wâa tu dois te laver la main (par exemple, s’il y a une plaie )"
+701,ɲée tɛ̀ɛ́i yɛ̂,je suis plus fort que toi,1.0,62konoshenko.pdf,124.0,ɲée tɛ̀ɛ́i ↓yɛ̂ je suis plus fort que toi ◊ ɲée káa mù j’accepte ◘ ŋ̀~ tǒo ŋ̀~ hù faire ses condoléances ◘ ŋ̀~ hěe mù accepter qch [la forme locative est utilisée pour marquer une relation possessive]
+702,gáa ŋwɔ́ tíi yée t ɔ̀ɔ̂i tínaa d e m,a i n j e v a i s commencer à cultiver mon champ,1.0,62konoshenko.pdf,125.0,gáa ŋwɔ́ tíi yée t ɔ̀ɔ̂i tínaa d e m a i n j e v a i s commencer à cultiver mon champ
+703,é màahéɠeyàaŋaa púai yéɠetelee,tes habits sont jetés en désordre,1.0,62konoshenko.pdf,125.0,é màahéɠeyàaŋaa púai ↓yéɠetelee tes habits sont jetés en désordre
+704,é ŋwùŋnɛ́ɠa káa yéɠetelee,tes cheveux sont en désordre,1.0,62konoshenko.pdf,125.0,é ŋwùŋnɛ́ɠa ↓káa yéɠetelee tes cheveux sont en désordre
+705,yèlegbánaa káa yɛ́lɛ̂i,le tonnerre est en train de gronder,1.0,62konoshenko.pdf,125.0,yèlegbánaa ↓káa yɛ́lɛ̂i le tonnerre est en train de gronder
+706,yèlegbɛ́naa àá tòo bɛ̀lɛ́i ɲɛ́i hû,la foudre est tombée sur cette maison,1.0,62konoshenko.pdf,125.0,yèlegbɛ́naa àá tòo bɛ̀lɛ́i ɲɛ́i hû la foudre est tombée sur cette maison
+707,yèlewílii àá gɛ̀,le soir est venu,1.0,62konoshenko.pdf,125.0,yèlewílii àá gɛ̀ le soir est venu
+708,Hɛ́ni káa gwíi yèlíŋzì,Heni est en train de griller les bananes,1.0,62konoshenko.pdf,125.0,Hɛ́ni káa gwíi yèlíŋzì Heni est en train de griller les bananes (aloko)
+709,"è náaŋ̀ gùlo, yɛ̀ ɓó yɛ́ ŋà kɛ̀ làa bɔ̀lɔ ɓâ","il m'a logé, c’était comme si j’étais là-bas habituellement",1.0,62konoshenko.pdf,126.0,"è náaŋ̀ gùlo, yɛ̀ ɓó yɛ́ ŋà kɛ̀ làa bɔ̀lɔ ɓâ il m'a logé, c’était comme si j’étais là-bas habituellement"
+710,"yɛ́ kɛ̀â zɛ̀ŋáa hìɠe, yɛ́bèlee yàɓa káa lá, y ɛ́bèlee gbɔ́luŋàa káa lá","tu piles maintenant des choses comme les oignons, comme le poisson sec",1.0,62konoshenko.pdf,126.0,"yɛ́ kɛ̀â zɛ̀ŋáa hìɠe, yɛ́bèlee yàɓa káa lá, y ɛ́bèlee gbɔ́luŋàa káa lá tu piles maintenant des choses comme les oignons, comme le poisson sec"
+711,ŋàá gàtóo yɛ̀ɓɛ,j’ai aplati le gâteau,1.0,62konoshenko.pdf,126.0,ŋàá gàtóo yɛ̀ɓɛ j’ai aplati le gâteau • Dist. +tr
+712,é tìɛn yɛ́ɛ fais descendre,tes bagages,1.0,62konoshenko.pdf,126.0,é tìɛn yɛ́ɛ fais descendre tes bagages (qui sont sur ta tête / sur le véhi cule etc.) • Syn. hwílêŋ
+713,lí é gɛ̀ɛ́ yɛ́ɠɛ,va ramasser l’arachide versée,1.0,62konoshenko.pdf,126.0,lí é gɛ̀ɛ́ yɛ́ɠɛ va ramasser l’arachide versée
+714,dǐ vùlúlɔ péle kɛ̀ kpɔ́ yɛ́lɛtɛtɛ dǐ nàákulo,"ils ont suivi le processus de la cérémonie scrupuleusement, jusqu’à la fin",1.0,62konoshenko.pdf,126.0,"dǐ vùlúlɔ péle kɛ̀ kpɔ́ yɛ́lɛtɛtɛ dǐ nàákulo ils ont suivi le processus de la cérémonie scrupuleusement, jusqu’à la fin"
+715,yɛ́nɛɛ wálawalaaì,la vie est dure,1.0,62konoshenko.pdf,126.0,yɛ́nɛɛ wálawalaaì la vie est dure
+716,ɲɛ̀nɛ́ɛi ɲɛ́i wálawalaaì,ce monde est dur 2 monde extérieur,1.0,62konoshenko.pdf,126.0,ɲɛ̀nɛ́ɛi ɲɛ́i wálawalaaì ce monde est dur 2 monde extérieur [en fonction locative sans postposition ]
+717,yìi káa ɲɛ́i,j’ai sommeil,0.925,62konoshenko.pdf,126.0,yìi káa ɲɛ́i j’ai sommeil
+718,kú háa yìikpéliŋ zèɠe,nous avons veillé hier nuit,1.0,62konoshenko.pdf,126.0,kú háa yìikpéliŋ zèɠe nous avons veillé hier nuit ◘ ~ zù veiller • Dist. +tr
+719,ŋàa ɓá yíli,j’ai préparé le riz 2) vi être préparé,1.0,62konoshenko.pdf,127.0,ŋàa ɓá yíli j’ai préparé le riz 2) vi être préparé (du repas)
+720,ɓá àa yíli,le repas est préparé,1.0,62konoshenko.pdf,127.0,ɓá àa yíli le repas est préparé • Syn. kpɛ̌tɛ
+721,dì yíli ɓó Pépèe ɓà,ils ont dit cela à Pépé,1.0,62konoshenko.pdf,127.0,dì yíli ɓó ↓Pépèe ɓà ils ont dit cela à Pépé
+722,ɲóɠo ká,voici mon ennemi,1.0,62konoshenko.pdf,127.0,ɲóɠo ↓ká voici mon ennemi
+723,wúlutɛliŋ àá yǒhwa,le bourgeon de l’arbre a flétri,1.0,62konoshenko.pdf,127.0,wúlutɛliŋ àá yǒhwa le bourgeon de l’arbre a flétri • Dist. +tr
+724,"tùló hwǎ kɛ̀á kɛ̀ púi, yàáŋ nɔ̀í yɔ̀ɠɔɔ","il ne pleut pas, pourtant le sol est mouillé",1.0,62konoshenko.pdf,127.0,"tùló hwǎ kɛ̀á kɛ̀ púi, yàáŋ nɔ̀í yɔ̀ɠɔɔ il ne pleut pas, pourtant le sol est mouillé"
+725,ɲìléi ɲɛ́i káa l ɔ́ kèleé yɔ̀ɠɔɔ,ce chien est faible aujourdhui,1.0,62konoshenko.pdf,127.0,"ɲìléi ɲɛ́i káa l ɔ́ kèleé yɔ̀ɠɔɔ ce chien est faible aujourdhui • Dist. hybride, +adv"
+726,"ŋàá màɠá yɔ́ɠɔɔŋ, ŋé dɛ̀ɠɛ́ ǹókòlo pɔ́",j’ai brassé la bouillie pour la donner à l’enfant,1.0,62konoshenko.pdf,127.0,"ŋàá màɠá yɔ́ɠɔɔŋ, ŋé dɛ̀ɠɛ́ ǹókòlo pɔ́ j’ai brassé la bouillie pour la donner à l’enfant"
+727,é ŋwúɔ káa yɔ̀hɔ,tes cheveux sont mal soignés,1.0,62konoshenko.pdf,128.0,"é ŋwúɔ ↓káa yɔ̀hɔ tes cheveux sont mal soignés • Dist. hybride, +adv"
+728,vɛ̀lá àa yɔ́la,le champignon a flétri,1.0,62konoshenko.pdf,128.0,"vɛ̀lá àa yɔ́la le champignon a flétri • Dist. +tr, -subst"
+729,dàá yɔ̀lɔɔŋ dòo ŋwúɔmuŋ ɓà,ils ont enchaîné un voleur,1.0,62konoshenko.pdf,128.0,dàá yɔ̀lɔɔŋ dòo ŋwúɔmuŋ ɓà ils ont enchaîné un voleur • Syn. yɔ̀ɠɔŋ
+730,dì pá yɔ́lɔŋ,ils sont venus sains et saufs,1.0,62konoshenko.pdf,128.0,dì pá ↓yɔ́lɔŋ ils sont venus sains et saufs
+731,gwɛ̀i yíli yɔ̀ŋyɔŋ attache,le fagot légèrement,0.9875,62konoshenko.pdf,128.0,gwɛ̀i yíli yɔ̀ŋyɔŋ attache le fagot légèrement
+732,gàa lɔ́ yɔ̀ɔlaa,"il est lent à comprendre, timide, apathique",1.0,62konoshenko.pdf,128.0,"gàa lɔ́ yɔ̀ɔlaa il est lent à comprendre, timide, apathique • Dist. +adv • Syn. mɔ̀ɔnaa"
+733,"núkpulu káa ɓɛ́, dì támaai kpɔ́ yɔ̀ɔlíyɔ̀ɔlí","il y a ici de nombreuses personnes, ils sont très nombreux",1.0,62konoshenko.pdf,128.0,"núkpulu ↓káa ɓɛ́, dì támaai ↓kpɔ́ yɔ̀ɔlíyɔ̀ɔlí il y a ici de nombreuses personnes, ils sont très nombreux"
+734,gàá ɲéi / ŋwɔ́ɔ yúɓoì,c’est dans ma poche,1.0,62konoshenko.pdf,128.0,gàá ɲéi / ŋwɔ́ɔ yúɓoì c’est dans ma poche

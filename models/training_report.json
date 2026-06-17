@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-06-10T14:49:50.108972+00:00",
+  "dataset_rows": 5745,
+  "training_examples": 74667,
+  "metrics": {
+    "fr_to_kpele": {
+      "known_lookup": {
+        "test_size": 1000,
+        "top1_exact": 0.601,
+        "top3_exact": 0.902,
+        "mean_best_similarity": 1.0
+      },
+      "template_holdout": {
+        "test_size": 1000,
+        "top1_exact": 0.436,
+        "top3_exact": 0.734,
+        "mean_best_similarity": 0.6611
+      },
+      "unseen_pair_holdout": {
+        "test_size": 1149,
+        "top1_exact": 0.0531,
+        "top3_exact": 0.0688,
+        "mean_best_similarity": 0.8233
+      }
+    },
+    "kpele_to_fr": {
+      "known_lookup": {
+        "test_size": 1000,
+        "top1_exact": 0.606,
+        "top3_exact": 0.912,
+        "mean_best_similarity": 1.0
+      },
+      "template_holdout": {
+        "test_size": 1000,
+        "top1_exact": 0.616,
+        "top3_exact": 0.907,
+        "mean_best_similarity": 0.6656
+      },
+      "unseen_pair_holdout": {
+        "test_size": 1149,
+        "top1_exact": 0.0531,
+        "top3_exact": 0.0618,
+        "mean_best_similarity": 0.7785
+      }
+    }
+  },
+  "model_path": "C:\\ISGA 2CI\\DEEP LEARNING\\PROJET\\models\\chatbot_model.joblib"
+}
